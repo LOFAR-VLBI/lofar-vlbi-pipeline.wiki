@@ -52,7 +52,7 @@ This module selects the best calibrator sources, based on the images and solutio
 
 __Module 7A: WIDE-FIELD MODE: Intermediate resolution imaging__
 
-This model returns as a final product a wide-field image with a resolution of 1 arcsecond. This resolution allows extra averaging of the UV data, which speeds up imaging by a factor 4 compared to 0.3 arcsecond imaging. The intermediate resolution complements the regular LoTSS 6 arcsecond resolution and the sub-arcsecond resolution ([Ye et al. 2024](https://ui.adsabs.harvard.edu/abs/2023arXiv230916560Y/abstract); de Jong et al. in prep.)
+This model returns as a final product a wide-field image with a resolution of 1 arcsecond. This resolution allows extra averaging of the UV data, which speeds up imaging by a factor 4 compared to 0.3 arcsecond imaging ([Ye et al. 2024](https://ui.adsabs.harvard.edu/abs/2023arXiv230916560Y/abstract); de Jong et al. in prep.)
 
 __Module 7B: WIDE-FIELD MODE: High resolution imaging__
 
