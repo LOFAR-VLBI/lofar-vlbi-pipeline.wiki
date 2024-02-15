@@ -1,8 +1,11 @@
 The pipeline is built in a modular way, where the desired outcome can be achieved by stringing the different modules together. The modules should be interoperable, but this is still in development to ensure the "glue" between modules works every time.
 
-The setup and running of LINC and VLBI-cwl modules can be accomplished using the runners in https://github.com/tikk3r/flocs/runners although the submission scripts may need adjustments per cluster. 
+The setup and running of LINC and VLBI-cwl modules can be accomplished using the runners in https://github.com/tikk3r/flocs/tree/fedora-py3/runners although the submission scripts may need cluster-specific adjustments. 
 
- (README on https://github.com/lmorabit/lofar-vlbi/tree/master and flowchart from Jurjen?)
+Below is a flowchart showing the different modules. These are described individually below with an overview of each module.
+
+
+
 
 __Module 1: Pipeline preparation__
 
