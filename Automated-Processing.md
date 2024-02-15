@@ -3,7 +3,7 @@
 ### Main aim: To advance the automated post-processing of LoTSS at high res
 
 ---
-### James 
+## James 
 
 I started by getting the latest version of [`monitor_lbcals.py`](https://github.com/LOFAR-VLBI/lotss-hba-survey/blob/4c306dd6d5ac49ca25df1335e0e035ecccc0b8ac/monitor_lbcals.py) running on the dataweb login of cosma. 
 
