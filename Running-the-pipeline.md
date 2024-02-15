@@ -105,6 +105,6 @@ pipeline.steps = [ setup ]
 The resulting measurement set will be appropriate to start imaging.
 
 # Pipeline Block Diagram
-![](https://lofar-vlbi.readthedocs.io/en/latest/_images/LB_calibration-2.png width=100)
+![](https://lofar-vlbi.readthedocs.io/en/latest/_images/LB_calibration-2.png =1024x768)
 To aid the user, below is a block diagram of the pipeline.
 ![LB_calibration-2](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/9698029/4450de84-f91a-4904-86c2-30ca0e340a6b)
