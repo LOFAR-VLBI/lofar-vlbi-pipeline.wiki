@@ -5,11 +5,11 @@ Two of these are from [LINC](https://git.astron.nl/RD/LINC) and two are from the
 After you finish running the [LINC](https://git.astron.nl/RD/LINC) pipeline, you will need to assess the outputs before starting the [LOFAR-VLBI](https://github.com/lmorabit/lofar-vlbi) pipeline.
 These three sections are described in more detail below.
 
-## Running Prefactor
-* Pre-Facet-Calibrator
-* Pre-Facet-Target
+## Running LINC
+* LINC Calibrator
+* LINC Target
 
-# Assessment of Prefactor output
+# Assessment of LINC output
 
 * See guidance below
 
