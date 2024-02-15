@@ -23,7 +23,7 @@ Before you select a field, or begin any data processing, please follow these gui
   If you expect your 1 mJy/beam source to break equally into 4 components, each component will only be 250 μJy/beam and therefore only a 2.5σ detection for 100 μJy/beam RMS.
 * **Flux calibrator**:
   High resolution models of 3C295 and 3C196 have only been included in [LINC](https://git.astron.nl/RD/LINC) relatively recently.
-  If you are using the latest version of prefactor you should be fine.
+  If you are using the latest version of LINC you should be fine.
   If you haven’t pulled this repository in a while, we recommend you do so.
 * **Bandwidth**: The high-band antennas (HBA) have a strong bandpass roll-off at their lower frequency end.
   We recommend using the standard Surveys frequency range of 120–168 MHz.
@@ -39,9 +39,9 @@ The [LOFAR-VLBI](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline) pipeline, wh
 As the LOFAR software installation and maintenance can be quite complex, we also strongly recommend the use of [Apptainer](https://apptainer.org/) (also known as Singularity) for your data processing.
 Before you begin, please take some time to familiarise yourself with the following:
 
-* **Singularity** is the way we containerize the LOFAR software.
-  That means all the LOFAR software you need is included in one Singularity "image" which you invoke to run the pipeline.
-  You do not need to build your own image, but it is useful to understand how Singularity works: see the Singularity [documentation](https://apptainer.org/documentation/) for more details.
+* **Apptainer** is the way we containerize the LOFAR software.
+  That means all the LOFAR software you need is included in one Apptainer "image" which you invoke to run the pipeline.
+  You do not need to build your own image, but it is useful to understand how Apptainer works: see the Apptainer [documentation](https://apptainer.org/documentation/) for more details.
 * **LINC** is used for direction-independent calibration of the Dutch stations, prior to running the LOFAR-VLBI pipeline.
   It is useful to familiarise yourself with [LINC](https://git.astron.nl/RD/LINC) before using it.
   The LINC [documentation](https://linc.readthedocs.io/en/latest/) are helpful places to start.
