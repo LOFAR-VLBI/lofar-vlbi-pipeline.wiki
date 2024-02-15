@@ -22,10 +22,9 @@ A pre-dysco compression dataset will be around 20 TB and you will need about 50 
 > When you stage your data at the LTA you will get a summary of how big it will be.
 > You will need 2.5 times this size in disk space.
 
-# Software Requirements — with Singularity
+# Software Requirements — with Apptainer
 
-This is the recommended method to run the pipeline.
-You will need the following:
+This is the recommended method to run the pipeline. You will need the following:
 
 * An appropriate LOFAR container from: https://tikk3r.github.io/flocs/. You may use another one but be aware that there may be software compatibility issues.
   
@@ -33,7 +32,7 @@ You will need the following:
 ```
 $ git clone https://git.astron.nl/RD/VLBI-cwl
 ```
-* The LINC github repository (see note about aoflagger):
+* The LINC github repository:
 ```
 $ git clone https://git.astron.nl/RD/LINC
 ```
@@ -45,11 +44,7 @@ $ git clone https://github.com/rvweeren/lofar_facet_selfcal
 ```
 $ git clone https://github.com/jurjen93/lofar_helpers
 ```
-> [!WARNING]
-> NOTE ABOUT AOFLAGGER: the latest recommended Singularity version (listed above) has a newer version of aoflagger which does not work with the RFI flagging strategy included in [prefactor](https://github.com/lofar-astron/prefactor) and the [LOFAR-VLBI](https://github.com/lmorabit/lofar-vlbi) pipeline.
-> You will need to point your parsets to the RFI flagging strategy found here: https://git.astron.nl/eosc/prefactor3-cwl/-/blob/master/rfistrategies/lofar-default.lua .
-> Download this strategy and update the RFI strategy in your prefactor and LOFAR-VLBI parsets to point to your local copy.
 
-# Software Requirements — without Singularity
+# Software Requirements — without Apptainer
 
-If for some reason you are not able to use Singularity, please contact us for instructions.
+If for some reason you are not able to use Apptainer, please contact us for instructions.
