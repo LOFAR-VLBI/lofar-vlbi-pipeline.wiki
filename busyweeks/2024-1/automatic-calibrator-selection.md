@@ -1,13 +1,13 @@
-# Group members
+### Group members
 Emmy Escott
 Robert Jan Schlimbach
 Jonny Pierce
 Jurjen de Jong
 
-# Goals of the group
+### Goals of the group
 Implement automatic selection of the best direction-dependent (DD) calibrators before and after self-calibration.
 
-# Actions taken and results
+### Actions taken and results
 
 * Labelling of 2000 selfcal cycle images for 160 different sources for the Convolutional Neural Network (CNN) training input - Two Labels used:
 1. Continue - Further selfcal is still needed on the sources. Typically bright compact sources with remaining artefacts.
@@ -36,7 +36,7 @@ Example 5: Unstable self-calibration output post-selection --> RMS and dynamic r
 
 ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/517eff8b-6081-4737-bb4b-88c1db4927cc)
 
-# Future outlook
+### Future outlook
 
 * Short term:
 1. Add additional dropout layers to the CNN which will help determine the uncertainty on the label.
