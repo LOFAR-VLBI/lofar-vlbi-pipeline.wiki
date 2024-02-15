@@ -11,8 +11,31 @@ This busy week I tried a 'tweak' by applying a beam correction step in the DP3 s
 
 I also verified that the 'correct' solutions were being applied (the ddf DI corrections) in h5 format, and that the correct order of applying delay corrections is being used. 
 
+Facetselfcal command to calibrate delaycal with fulljones:
+
+`../../../pipeline/lofar_facet_selfcal/facetselfcal.py --imsize=1024 -i delaycal_L397957_facetselfcal_fulljones_noddf --pixelscale=0.075 --uvmin=40000 --robust=-1 --uvminim=0 --skymodelpointsource=1 --soltype-list="['scalarphasediff','scalarphase','scalarphase','scalarphase','scalarcomplexgain','fulljones']" --soltypecycles-list="[0,0,0,0,2,3]" --solint-list="['8min','32s','32s','2min','60min','20min']" --nchan-list="[1,1,1,1,1,1]" --smoothnessconstraint-list="[10.0,1.25,10.0,20.,7.5,5.0]" --normamps=False --smoothnessreffrequency-list="[120.,120.,120.,120,0.,0.]" --antennaconstraint-list="['core',None,None,None,None,None]" --forwidefield --avgfreqstep='97.656kHz' --avgtimestep='32s' --docircular --uvminscalarphasediff=0 --makeimage-ILTlowres-HBA --makeimage-fullpol --resetsols-list="[None,'alldutch','core',None,None,None]" --helperscriptspath=../../../pipeline/lofar_facet_selfcal/ --helperscriptspathh5merge=../../../pipeline/lofar_helpers/ --stop=15 L541947_concat_nophaseup_avgchan_avgtime.ms`
+
+This is the resulting final image: 
+<img width="519" alt="image" src="https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/77785349/f6f0033c-7ac9-4900-8f24-5aa93206d3a5">
+
+
+This is the DP3 command to apply corrections to target 
+
+`msin=L541949*.msdpppconcat msin.datacolumn=DATA msout=3C351_ep1_beamcor_delaycalfulljones_avg_noddf.ms msout.storagemanager=dysco msout.writefullresflag=False steps=[beam,ac,avg] #do beam correction, apply fj, average beam.type=applybeam beam.updateweights=True beam.direction=[] ac.type=applycal ac.parmdb=../Delay-Calibration_3C351_ep1_aoflag_no_tec_calpipeline_delaycal/facetselfcal/merged_selfcalcyle014_linearfulljones_L541947_concat_nophaseup_avgchan_avgtime.ms.copy.avg.h5 ac.correction=fulljones ac.soltab=[amplitude000,phase000] avg.type=averager avg.freqstep=2 avg.timestep=2`
+
+This is the DP3 command with beam corrections in the delay-cal direction
+
+`msin=L541949*.msdpppconcat msin.datacolumn=DATA msout=3C351_ep1_beamcor_delaycalfulljones_avg_noddf.ms msout.storagemanager=dysco msout.writefullresflag=False steps=[beam_cal,ac,beam_tgt,avg] #do beam correction, apply fj, average beam_cal.type=applybeam beam_cal.updateweights=True beam_cal.direction=[16h59m50.3999,60d07m14.404] ac.type=applycal ac.parmdb=../Delay- Calibration_3C351_ep1_aoflag_no_tec_calpipeline_delaycal/facetselfcal/merged_selfcalcyle014_linearfulljones_L541947_concat_nophaseup_avgchan_avgtime.ms.copy.avg.h5 ac.correction=fulljones ac.soltab=[amplitude000,phase000] beam_tgt.type=applybeam beam_tgt.updateweights=True beam_tgt.direction=[] avg.type=averager avg.freqstep=2 avg.timestep=2`
+
+
+Facetselfcal command for target after applying delaycal fulljones corrections:
+
+`../../../pipeline/lofar_facet_selfcal/facetselfcal.py -i 3C351_beamcor_fulljonesapply --skymodel=3C351.0.3.I.FITS.bbs --imsize=3200 --pixelscale=0.075 --robust=-1 --uvmin=20000 --soltype-list=['scalarphase','scalarphase','scalarcomplexgain'] --soltypecycles-list=[0,0,5] --solint-list=[5,1,30] --nchan-list=[1,1,1] --smoothnessconstraint-list=[20.0,5.0,10.0] --antennaconstraint-list=['alldutch',None,None] --forwidefield --stop=10 --multiscale --multiscale-start=2 --maskthreshold=[5] --helperscriptspath=../../../pipeline/lofar_facet_selfcal/ --helperscriptspathh5merge=../../../pipeline/lofar_helpers/ 3C351_ep1_beamcor_delaycalfulljones_avg_noddf.ms`
+
+Facetselfcal command for target after applying delaycal fulljones corrections with delaycal beam correction:
+
+`../../../pipeline/lofar_facet_selfcal/facetselfcal.py -i 3C351_delaybeamcor_fulljonesapply --skymodel=3C351.0.3.I.FITS.bbs --imsize=3200 --pixelscale=0.075 --uvmin=20000 --robust=-1 --uvminim=0 --soltype-list=['scalarphase','scalarphase','scalarphase','scalarcomplexgain'] --soltypecycles-list=[0,0,1,3] --solint-list=['5min','1min','1min','30min'] --nchan-list=[1,1,1,1] --smoothnessconstraint-list=[20.0,5.0,1.5,3.5] --antennaconstraint-list=['alldutch',None,None,None] --forwidefield --helperscriptspath=../../../pipeline/lofar_facet_selfcal/ --helperscriptspathh5merge=../../../pipeline/lofar_helpers/ --stop=10 --multiscale --multiscale-start=2 --maskthreshold=[5] 3C351_ep1_beamcor_delaycalfulljones_avg_noddf.ms`
+
 <img width="513" alt="image" src="https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/77785349/66fca363-58bd-4a26-9892-d4b4dc34f2f1"> 
 <img width="518" alt="image" src="https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/77785349/c4aa66af-11b6-43b1-9a50-07b4b14b3285">
 The source 3C351, with delay-cal fulljones corrections applied. Top: With fulljones corrections applied. Bottom: The same, but with beam corrections of in the delay-cal direction applied before the fulljones corrections. Note I did further scalarphase self-cal corrections of the dataset with the top-hand image, and the data-set does not converge to the lower RMS of the same self-cal with the dataset with the bottom-hand image.
-
-
