@@ -46,6 +46,8 @@ Container can be used in interactive mode:
 
 `apptainer shell <container>`
 
+Providing a Bash shell with the software and Python environment loaded.
+
 Or non-interactive mode, more suitable for pipelines or bash scripts that execute multiple commands:
 
 `apptainer exec <container> <command> <arguments>`
