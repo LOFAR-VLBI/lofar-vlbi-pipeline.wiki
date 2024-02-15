@@ -106,4 +106,5 @@ The resulting measurement set will be appropriate to start imaging.
 
 # Pipeline Block Diagram
 To aid the user, below is a block diagram of the pipeline.
-![LB_calibration-2](https://lofar-vlbi.readthedocs.io/en/latest/_images/LB_calibration-2.png)
+
+<img src="https://lofar-vlbi.readthedocs.io/en/latest/_images/LB_calibration-2.png" width="800" height="500">
