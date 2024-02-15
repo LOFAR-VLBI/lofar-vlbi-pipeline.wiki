@@ -1,4 +1,4 @@
-Welcome to the lofar-vlbi-pipeline wiki!
+# Welcome to the lofar-vlbi-pipeline wiki!
 
 Here you will find information on how to run workflows to produce high-resolution (sub-arcsecond) images with the International LOFAR Telescope (ILT).
 
@@ -14,7 +14,8 @@ The delay solutions are applied back to the original data, and from there the pi
 * [Running the pipeline](Running-the-pipeline).
 * Validating the outputs
 
-Long Baseline Working Group Documentation
+# Long Baseline Working Group Documentation
+
 * [Busy weeks](Busy-weeks)
 * [LB memo series](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/LB%E2%80%90memos)
 
