@@ -1,8 +1,8 @@
 ### Group members
-Emmy Escott
-Robert Jan Schlimbach
-Jonny Pierce
-Jurjen de Jong
+* Emmy Escott
+* Robert Jan Schlimbach
+* Jonny Pierce
+* Jurjen de Jong
 
 ### Goals of the group
 Implement automatic selection of the best direction-dependent (DD) calibrators before and after self-calibration.
