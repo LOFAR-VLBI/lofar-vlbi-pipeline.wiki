@@ -48,7 +48,7 @@ This module splits out target directions, applies the DI delay calibrator soluti
 
 __Module 6: WIDE-FIELD MODE: select and merge directions__
 
-This module selects the best calibrator sources, based on the images and solutions from all performed self-calibration cycles, after which the phase and (optionally) amplitude solutions from all selected calibrators are merged together into one giant h5parm, using [h5_merger](https://github.com/jurjen93/lofar_helpers/blob/master/h5_merger.py).
+This module selects the best calibrator sources, based on the images and solutions from all performed self-calibration cycles, after which the phase and (optionally) amplitude solutions from all selected calibrators are merged together into one giant h5parm.
 
 __Module 7A: WIDE-FIELD MODE: Intermediate resolution imaging__
 
