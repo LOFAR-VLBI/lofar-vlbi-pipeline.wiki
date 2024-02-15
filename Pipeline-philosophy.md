@@ -4,19 +4,15 @@ The setup and running of LINC and VLBI-cwl modules can be accomplished using the
 
 Below is a flowchart showing the different modules. These are described individually below with an overview of each module.
 
+![lofar-vlbi-pipeline](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/7126374/1ec84fc4-e8bf-4ffd-b305-cb715a3fa89a)
 
-
-
-__Module 1: Pipeline preparation__
+__Module 0: Pipeline preparation__
 
 ***Required** before any pipeline run.*
-- Script: plot_field.py 
-- Dependencies: VLASS_dyn_summary.php
-- Requirements: pyvo, casacore.tables, astropy, numpy, time, requests
 
-What it does: Queries online databases for LotSS and LBCS to construct catalogues of sources in the field, and provide an initial graphical representation. The catalogues that this step generates are **required** for the pipeline to run, so this step cannot be skipped. It will also provide a short summary of the observation parameters, to help the user understand if the data is suitable for LOFAR-VLBI processing. *This step can and should be run before downloading the data to avoid wasting time and resources on an unsuitable dataset!*
+Run the [plot_field.py](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/blob/master/plot_field.py) script, which queries online databases for LotSS and LBCS to construct catalogues of sources in the field, and provides an initial graphical representation. The catalogues that this step generates are **required** for VLBI-cwl to run, so this step cannot be skipped. It will also provide a short summary of the observation parameters, to help the user understand if the data is suitable for LOFAR-VLBI processing. *This step can and should be run before downloading the data to avoid wasting time and resources on an unsuitable dataset!*
 
-__Module 2: LINC/Prefactor__
+__Module 1: LINC__
 
 ***Required** before any pipeline run.*
 
@@ -24,42 +20,32 @@ __Module 2: LINC/Prefactor__
 
 *Option 2:* Suitable calibrator / target solutions do not already exist. You need to run LINC (https://git.astron.nl/RD/LINC) for the calibrator and the target to generate the final cal_solutions.h5 from the target run (which contains the calibrator solutions). Do not change any of the default settings for either the calibrator or target, but please do check that your solutions are good before proceeding.
 
-__Module 3: ddf-pipeline__
+__Module 1A: WIDE-FIELD MODE: ddf-pipeline__
 
-***Required** if you are planning on doing widefield processing.*
-
-***Not required** if you are only processing individual postage stamps.*
+***Required** if you are planning on doing widefield processing, otherwise optional.*
 
 What it does: This is the direction-dependent processing for the Dutch array. Solutions from this are used to subtract sources outside the field of view of the international stations when performing widefield, high resolution imaging.  If you are only processing "postage stamp" images of individual targets in the field, this step is not required.
 
-__Module 4: VLBI-cwl__
+__Module 2: VLBI-cwl: setup__
 
-***Required** if you are planning on doing widefield processing.*
+This module applies all relevant solutions from the previous modules and performs A-team clipping. It is a sub-workflow of the delay-calibration.cwl workflow but does not need to be run separately. This is the longest-running step of the VLBI-CWL workflow. 
 
-This module applies all relevant solutions from the previous modules, carries out the initial in-field calibration on a delay calibrator, and splits out individual target directions for further self-calibration. There are two main workflows:
+__Module 3: VLBI-cwl: concatenate-flag__
 
-- delay-calibration.cwl
-- split-directions.cwl
+This module concatenates subbands into bands of 10 (2 MHz bandwidth) and performs aoflagging. 
 
-The first of these workflows prepares the data and the end result is the first in-field calibration on a calibrator source from the Long Baseline Calibrator Survey (LBCS).  It runs several sub-workflows:
+__Module 3A: WIDE-FIELD MODE: subtract__
 
-- setup.cwl
-- concatenate-flag.cwl
-- phaseup-concat.cwl
+__Module 4: VLBI-cwl: phsaeup-concat__
 
-These can be run directly, with some book-keeping to gather the results of one sub-workflow to input to the next sub-workflow. This is advantageous when submitting jobs to a queuing system with limits on the walltime for jobs, as the entire workflow takes about a week to run. The setup step is the longest. 
+This module splits out and performs self-calibration on an in-field calibrator to correct the bulk (direction independent) phases and delays on the international stations.
 
-The second workflow splits out directions of interest for further self-calibration. 
+__Module 5: VLBI-cwl: split-directions__
 
-__Module 5a: full FoV, intermediate resolution (1-2 arcsec) imaging__
+This module splits out target directions, applies the DI delay calibrator solutions, and performs self-calibration.
 
-PIPELINES STILL UNDER CONSTRUCTION.
+__Module 6: WIDE-FIELD MODE: select and merge directions__
 
-__Module 5b: full FoV, high resolution (sub-arcsec) imaging__
+__Module 7A: WIDE-FIELD MODE: Intermediate resolution imaging__
 
-PIPELINES STILL UNDER CONSTRUCTION.
-
-
-
-
-
+__Module 7B: WIDE-FIELD MODE: High resolution imaging__
