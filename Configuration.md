@@ -34,13 +34,21 @@ The [prefactor](https://github.com/lofar-astron/prefactor) parsets consist of:
 
 * Pre-Facet-Calibrator.parset
 * Pre-Facet-Target.parset
-
 And the [LOFAR-VLBI](https://github.com/lmorabit/lofar-vlbi) parsets are:
 
 * Delay-Calibration.parset
 * Split-Directions.parset (still under development)
 
 These can all use the same configuration file (see next section).
+
+# Running a LINC pipeline
+The inputs for LINC are provided in the JSON format. At the beginning, the only required input is a list of the data you want to process.
+There are [runner scripts](https://github.com/tikk3r/flocs/blob/fedora-py3/runners/create_ms_list.py) available for LINC and VLBI-cwl pipelines. 
+The required JSON configuration file can be generated via [runners/create_ms_list.py](https://github.com/tikk3r/flocs/blob/fedora-py3/runners/create_ms_list.py). This script generates the JSON configuration file with all the pipeline related settings initialised to their respective default settings.
+
+
+
+
 
 # Pipeline configuration file
 
