@@ -59,4 +59,4 @@ It is a good idea to check whether or not there is coverage of your field before
   If LoTSS does not cover your field, you will have to manually produce a catalogue at 6” resolution using the Dutch array before you run the LOFAR-VLBI pipeline.
   The catalogue can be queried through the [LoTSS catalogue server](https://vo.astron.nl/lofartier1/lofartier1.xml/cone/form).
 
-Additionally, the LOFAR-VLBI pipeline uses the self-calibration script [facetselfcal](https://github.com/rvweeren/lofar_facet_selfcal) ([Van Weeren et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021A&A...651A.115V/abstract), which in turn requires some functionality from [lofar_helpers](https://github.com/jurjen93/lofar_helpers) (developed by Jurjen de Jong).
+Additionally, the LOFAR-VLBI pipeline uses the self-calibration script [facetselfcal](https://github.com/rvweeren/lofar_facet_selfcal) ([Van Weeren et al. (2021)](https://ui.adsabs.harvard.edu/abs/2021A&A...651A.115V/abstract)), which in turn requires some functionality from [lofar_helpers](https://github.com/jurjen93/lofar_helpers) (developed by Jurjen de Jong).
