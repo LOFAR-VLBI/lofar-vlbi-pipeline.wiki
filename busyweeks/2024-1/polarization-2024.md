@@ -45,3 +45,18 @@ The source 3C351, with delay-cal fulljones corrections applied. Top: With fulljo
 In either case, this is the resulting Faraday Depth spectrum. Pure leakage. This is the case with AND without applying ddf corrections, with and without fulljones corrections for the international stations:
 
 <img width="367" alt="image" src="https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/77785349/f81e0278-7857-420d-b6b6-da1a5ae8fa8e">
+
+
+Below is a promising source, that is polarized with LoTSS DR2 
+
+<img width="293" alt="image" src="https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/77785349/2a9e31cb-2352-4ee2-ba9c-f177a07005fd">
+<img width="371" alt="image" src="https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/77785349/b2620914-e4be-45f2-bcd5-afd3397222eb">
+
+
+
+However the RM at a Faraday Depth of ~90 rad/m^2 is different to LoTSS, which is around 10 rad/m^2. This represents an issue as it's the same data...
+
+To do next time:
+* Tweak calibration parameters for the above source
+* Understand to what extend leakage is beam dependent
+* Apply knowledge to other targets in LoTSS
