@@ -40,6 +40,16 @@ And the [LOFAR-VLBI](https://github.com/lmorabit/lofar-vlbi) parsets are:
 * Split-Directions.parset (still under development)
 
 These can all use the same configuration file (see next section).
+# Using containers
+
+Container can be used in interactive mode:
+
+`apptainer shell <container>`
+
+Or non-interactive mode, more suitable for pipelines or bash scripts that execute multiple commands:
+
+`apptainer exec <container> <command> <arguments>`
+
 
 # Running a LINC pipeline
 The inputs for LINC are provided in the JSON format. At the beginning, the only required input is a list of the data you want to process.
