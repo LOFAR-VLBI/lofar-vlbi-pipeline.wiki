@@ -27,15 +27,15 @@ A pre-dysco compression dataset will be around 20 TB and you will need about 50 
 This is the recommended method to run the pipeline.
 You will need the following:
 
-* An appropriate LOFAR container can be found here: https://tikk3r.github.io/flocs/. You may use another one but be aware that there may be software compatibility issues.
+* An appropriate LOFAR container from: https://tikk3r.github.io/flocs/. You may use another one but be aware that there may be software compatibility issues.
   
 * The lofar-vlbi github repository (master branch):
 ```
-$ git clone https://github.com/lmorabit/lofar-vlbi
+$ git clone https://git.astron.nl/RD/VLBI-cwl
 ```
-* The prefactor github repository (see note about aoflagger):
+* The LINC github repository (see note about aoflagger):
 ```
-$ git clone https://github.com/lofar-astron/prefactor
+$ git clone https://git.astron.nl/RD/LINC
 ```
 * The facet self-cal github repository:
 ```
