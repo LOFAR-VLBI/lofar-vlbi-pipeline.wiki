@@ -39,3 +39,9 @@ Facetselfcal command for target after applying delaycal fulljones corrections wi
 <img width="513" alt="image" src="https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/77785349/66fca363-58bd-4a26-9892-d4b4dc34f2f1"> 
 <img width="518" alt="image" src="https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/77785349/c4aa66af-11b6-43b1-9a50-07b4b14b3285">
 The source 3C351, with delay-cal fulljones corrections applied. Top: With fulljones corrections applied. Bottom: The same, but with beam corrections of in the delay-cal direction applied before the fulljones corrections. Note I did further scalarphase self-cal corrections of the dataset with the top-hand image, and the data-set does not converge to the lower RMS of the same self-cal with the dataset with the bottom-hand image.
+
+
+
+In either case, this is the resulting Faraday Depth spectrum. Pure leakage. This is the case with AND without applying ddf corrections, with and without fulljones corrections for the international stations:
+
+<img width="367" alt="image" src="https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/77785349/f81e0278-7857-420d-b6b6-da1a5ae8fa8e">
