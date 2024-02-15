@@ -13,7 +13,6 @@ I also verified that the 'correct' solutions were being applied (the ddf DI corr
 
 <img width="513" alt="image" src="https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/77785349/66fca363-58bd-4a26-9892-d4b4dc34f2f1"> 
 <img width="518" alt="image" src="https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/77785349/c4aa66af-11b6-43b1-9a50-07b4b14b3285">
-
-The source 3C351, with delay-cal fulljones corrections applied. Left: With fulljones corrections applied. Right: The same, but with beam corrections of in the delay-cal direction applied before the fulljones corrections. Note I did further scalarphase self-cal corrections of the dataset with the right-hand image, and the data-set does not converge to the lower RMS of the same self-cal with the dataset with the left-hand image.
+The source 3C351, with delay-cal fulljones corrections applied. Top: With fulljones corrections applied. Bottom: The same, but with beam corrections of in the delay-cal direction applied before the fulljones corrections. Note I did further scalarphase self-cal corrections of the dataset with the top-hand image, and the data-set does not converge to the lower RMS of the same self-cal with the dataset with the bottom-hand image.
 
 
