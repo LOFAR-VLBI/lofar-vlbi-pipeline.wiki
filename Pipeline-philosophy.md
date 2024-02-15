@@ -36,6 +36,8 @@ This module concatenates subbands into bands of 10 (2 MHz bandwidth) and perform
 
 __Module 3A: WIDE-FIELD MODE: subtract__
 
+This module subtracts the 6 arcsecond wide-field image produced with the DDF-pipeline (see Module 1A) outside the 2.5 by 2.5 degrees field-of-view.
+
 __Module 4: VLBI-cwl: phsaeup-concat__
 
 This module splits out and performs self-calibration on an in-field calibrator to correct the bulk (direction independent) phases and delays on the international stations.
@@ -50,4 +52,8 @@ This module selects the best calibrator sources, based on the images and solutio
 
 __Module 7A: WIDE-FIELD MODE: Intermediate resolution imaging__
 
+This model returns as a final product a wide-field image with a resolution of 1 arcsecond. This resolution allows extra averaging of the UV data, which speeds up imaging by a factor 4 compared to 0.3 arcsecond imaging. The intermediate resolution complements the regular LoTSS 6 arcsecond resolution and the sub-arcsecond resolution ([Ye et al. 2024](https://ui.adsabs.harvard.edu/abs/2023arXiv230916560Y/abstract); de Jong et al. in prep.)
+
 __Module 7B: WIDE-FIELD MODE: High resolution imaging__
+
+This model returns as a final product a wide-field image with a sub-arcsecond resolution. The highest resolution with the current available LOFAR stations is 0.3 arcseconds ([Sweijen et al. 2022](https://ui.adsabs.harvard.edu/abs/2022NatAs...6..350S/abstract); de Jong et al. in prep). To complement the intermediate resolution, it is also possible to go for a 0.6 arcsecond resolution, which speeds up the the imaging by a factor 4 compared to 0.3 arcsecond imaging.
