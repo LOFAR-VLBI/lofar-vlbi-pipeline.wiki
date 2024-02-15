@@ -8,9 +8,7 @@ These three sections are described in more detail below.
 ## Running LINC
 For excessive information on how to setup a LINC pipeline visit [the LINC documentation](https://linc.readthedocs.io/en/latest/index.html)
 
-### LINC Calibrator
-
-
+* LINC Calibrator
 
 
 * LINC Target
