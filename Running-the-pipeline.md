@@ -1,8 +1,8 @@
 # Overview
 
-To produce high resolution images, there are four parameter sets (parsets) you need to run.
-Two of these are from [prefactor](https://github.com/lofar-astron/prefactor) and two are from the [LOFAR-VLBI](https://github.com/lmorabit/lofar-vlbi) pipeline.
-After you finish running the [prefactor](https://github.com/lofar-astron/prefactor) parsets you will need to assess the outputs before starting the [LOFAR-VLBI](https://github.com/lmorabit/lofar-vlbi) parsets.
+To produce high resolution images, there are four workflows you need to run.
+Two of these are from [LINC](https://git.astron.nl/RD/LINC) and two are from the [LOFAR-VLBI](https://git.astron.nl/RD/VLBI-cwl) pipeline.
+After you finish running the [LINC](https://git.astron.nl/RD/LINC) pipeline, you will need to assess the outputs before starting the [LOFAR-VLBI](https://github.com/lmorabit/lofar-vlbi) pipeline.
 These three sections are described in more detail below.
 
 ## Running Prefactor
