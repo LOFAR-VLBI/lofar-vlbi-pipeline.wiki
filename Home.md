@@ -16,6 +16,6 @@ The delay solutions are applied back to the original data, and from there the pi
 
 Long Baseline Working Group Documentation
 * [Busy weeks](Busy-weeks)
-* [LB memo series](LB-memos)
+* [LB memo series](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/LB%E2%80%90memos)
 
 [Footer: acknowledgements]
