@@ -56,4 +56,4 @@ This model returns as a final product a wide-field image with a resolution of 1 
 
 __Module 7B: WIDE-FIELD MODE: High resolution imaging__
 
-This model returns as a final product a wide-field image with a sub-arcsecond resolution. The highest resolution with the current available LOFAR stations is 0.3 arcseconds ([Sweijen et al. 2022](https://ui.adsabs.harvard.edu/abs/2022NatAs...6..350S/abstract); de Jong et al. in prep). To complement the intermediate resolution, it is also possible to go for a 0.6 arcsecond resolution, which speeds up the the imaging by a factor 4 compared to 0.3 arcsecond imaging.
+This model returns as a final product a wide-field image with a sub-arcsecond resolution. The highest resolution with the current available LOFAR stations is 0.3 arcseconds ([Sweijen et al. 2022](https://ui.adsabs.harvard.edu/abs/2022NatAs...6..350S/abstract); de Jong et al. in prep). To complement the intermediate resolution, it is also possible to go for a 0.6 arcsecond resolution, which speeds up the the imaging by a factor 2 compared to 0.3 arcsecond imaging.
