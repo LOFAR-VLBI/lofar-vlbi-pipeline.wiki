@@ -6,7 +6,13 @@ After you finish running the [LINC](https://git.astron.nl/RD/LINC) pipeline, you
 These three sections are described in more detail below.
 
 ## Running LINC
-* LINC Calibrator
+For excessive information on how to setup a LINC pipeline visit [the LINC documentation](https://linc.readthedocs.io/en/latest/index.html)
+
+### LINC Calibrator
+
+
+
+
 * LINC Target
 
 # Assessment of LINC output
