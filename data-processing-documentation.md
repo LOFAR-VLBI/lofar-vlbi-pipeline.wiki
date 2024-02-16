@@ -8,8 +8,11 @@ Centralise and update the documentation
 # Actions
 * Set up the pipeline for people who haven’t run it yet
 * Moved old documentation to this new wiki :tada:
-* Updating documentation for current pipeline 
+* Updating documentation for current CWL version
 
-# To-do
-* 'Submission guidebook' for editing the wiki? 'Common errors and solutions'?
+# Future outlook
+* 'Submission guidebook' for editing the wiki? 
+* 'Common errors and solutions'?
 * More updating remains!
+* Tutorials?
+
