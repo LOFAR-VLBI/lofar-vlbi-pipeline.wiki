@@ -35,6 +35,8 @@ After deriving the calibration solutions, a problem was revealed where a signifi
 
 [CALIBRATION SOLUTIONS WITH AND WITHOUT FLAGGING]
 
+![noisyweights](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/26470519/e25bb450-8fcd-4803-affa-6f8532e1228d)
+
 With the calibration solutions applied to the original data, we see the improvement we expect from self-calibration.
 
 [3C295 BEFORE AND AFTER ONE CALIBRATION CYCLE]
