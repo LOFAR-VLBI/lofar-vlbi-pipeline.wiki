@@ -69,7 +69,8 @@ For comparison, the images of the normalized self-cal runs are shown below:
 
 Left column: normal self-cal; right column: normalised self-cal
 
-![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/2464769/41163108-c226-45fa-98de-79a2d7f42927)
+![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/2464769/0626e5eb-94e9-4a76-a54d-422850115919)
+
 
 
 **Normalised self-cal on LBCS2**
