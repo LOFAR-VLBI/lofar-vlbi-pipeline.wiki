@@ -43,10 +43,46 @@ With the calibration solutions applied to the original data, we see the improvem
 
 Next, we attempted to stack three different calibrator sources from within the Lockman hole (area D). Aggravated by the ionospheric conditions, these relatively faint sources had proven to be challenging delay calibrators prior to the busy week. We performed multiple experiments to thoroughly evaluate the performance of this stacked approach.
 
-First of all, we performed the self-cal using the standard approach on each source individually. Next, we perform the self-cal using the normalized visiblities on each source individually. Finally, we perform the self-cal on the stacked normalized sources. The images of the individual sources using standard self-cal are shown below:
+First of all, we performed the self-cal using the standard approach on each source individually. Next, we perform the self-cal using the normalized visiblities on each source individually to confirm that this strategy performs similarly. Finally, we perform the self-cal on the stacked normalized sources to check if the strategy as a whole works. The images of the individual sources using standard self-cal are shown below:
 
 [SET OF IMAGES OF REGULAR SELF-CAL ON LBCS1]
 [SET OF IMAGES OF REGULAR SELF-CAL ON LBCS2]
 [SET OF IMAGES OF REGULAR SELF-CAL ON LBCS3]
 
+[FINAL CALIBRATION SOLUTIONS OF REGULAR SELF-CAL ON LBCS1]
+[FINAL CALIBRATION SOLUTIONS OF REGULAR SELF-CAL ON LBCS2]
+[FINAL CALIBRATION SOLUTIONS OF REGULAR SELF-CAL ON LBCS3]
+
+For comparison, the images of the normalized self-cal runs are shown below:
+
+[SET OF IMAGES OF NORMALIZED SELF-CAL ON LBCS1]
+[SET OF IMAGES OF NORMALIZED SELF-CAL ON LBCS2]
+[SET OF IMAGES OF NORMALIZED SELF-CAL ON LBCS3]
+
+[FINAL CALIBRATION SOLUTIONS OF NORMALIZED SELF-CAL ON LBCS1]
+[FINAL CALIBRATION SOLUTIONS OF NORMALIZED SELF-CAL ON LBCS2]
+[FINAL CALIBRATION SOLUTIONS OF NORMALIZED SELF-CAL ON LBCS3]
+
+Finally, below are the images of the stacked normalized self-cal run:
+
+[SET OF IMAGES OF REGULAR SELF-CAL ON STACKED MS]
+
+[FINAL CALIBRATION SOLUTIONS OF NORMALIZED SELF-CAL ON STACKED MS]
+
+From the image above, we conclude that at the moment, the normalized self-cal is consistent though not exactly equivalent to the regular self-cal, with small variations in the images visible. This is likely caused by the fact that in the normalized approach - even though the data visibilities are equivalent - we adjust the weights according to the model of our source. This has a slightly negative effect on the calibration quality.
+
+Next, when we stack the different images, we find that the total peak flux in each of the images decreases as the self-cal proceeds. This is problematic, and may be caused by the ionospheric solutions being too unrelated between the different sources, causing the calibration solutions to be sub-optimal for each individual source and resulting in the leakage of flux away from the central compact component. This would be reinforced every cycle again. It is likely that the same would not be the case for calibrator sources which are located closer together, as then the ionospheric solutions would be more similar. On our current test field, the different sources are located relatively far apart.
+
+# Conclusions and future outlook
+
+We have written and tested a different approach to self-calibration whereby we normalize the data visibilities to a point source and use that normalization to stack different calibrators sources and boost the SNR available for self-calibration. Based on our results this week, we conclude the following:
+
+- The normalized approach is valid and works within our implementation. However, the adjusting of the weights can result in small variations in the final image.
+- The stacking of Measurement Sets after normalization works, resulting in a valid MS that is dominated by the higher-SNR sources of the constituent Measurement Sets. However, the self-calibration on this stacked MS has not yet been proven to be able to improve the calibration quality in low-SNR scenarios. This is in part due to the fact that this time we have only managed to test on a single field.
+
+In the near future, we aim and suggest to do the following:
+
+- It should be investigated how the stacking performs on a set of targets located relatively closely together. It is likely that this will result in better performance, as then the ionospheric conditions are more similar. However, we also note that if this is done on sources which are too bright/close together, this may result in self-interference, making this not a guaranteed improvement. In the meantime, we will also be on the lookout for any potential bugs remaining in the code.
+- The stacking approach should be tested on simulated data, as this will allow us to narrow down on the cause of issues more precisely.
+- If proven functional, the stacking approach should be implemented within `facetselfcal.py` to make this accessible to the community.
 
