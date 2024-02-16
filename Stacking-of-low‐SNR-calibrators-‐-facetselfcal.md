@@ -87,9 +87,9 @@ Left column: normal self-cal; right column: normalised self-cal
 
 [FINAL CALIBRATION SOLUTIONS OF NORMALIZED SELF-CAL ON LBCS3]
 
-Finally, below are the images of the stacked normalized self-cal run:
+Finally, below are the images of the stacked normalized self-cal run. The left column shows the images obtained through regular self-cal. The other columns show the progression of the self-calibration. Each row is a different source.
 
-![norm_selfcal_progression](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/26470519/5c743237-9e87-4513-ae0a-d663eb715a44)
+![norm_selfcal_progression](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/26470519/a485a7c0-71a7-423f-857b-7e06d9107f5b)
 
 [FINAL CALIBRATION SOLUTIONS OF NORMALIZED SELF-CAL ON STACKED MS]
 
