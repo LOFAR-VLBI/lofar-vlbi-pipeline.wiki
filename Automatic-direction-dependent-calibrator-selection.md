@@ -68,7 +68,8 @@ We use a imagenet1k pretrained ResNet 50 backbone as feature extractor, and a 2-
 
 
 ### Soft-/Hardware implementation
-We make use of PyTorch as the main backbone of the Neural Network training, and we use PyTorch Lightning to remove as much boilerplate and make the implementation as general as possible.
+We make use of PyTorch as the main backbone of the Neural Network training, and we use PyTorch Lightning to remove as much boilerplate and make the implementation as general as possible. Using PyTorch lightning, running on various devices and machines should be straightforward.
+We calculate the BCE loss, accuracy, and mean average precision, and log these in tensorboard. 
 
 We use a Nvidia A100 SXM 40GB GPU, and with a batch-size of 32 we use 12GB of VRAM. We are mainly bottlenecked by the CPU/dataloading as the GPU is idle ~75% of the time. The CPU we use is a Intel ICX, and we have an allocation of 18 cores.
 
@@ -77,10 +78,11 @@ We use a Nvidia A100 SXM 40GB GPU, and with a batch-size of 32 we use 12GB of VR
 
 ### Input data
 
-The original .fits dataset has the following marginal distribution of pixel values: 
+The original .fits dataset has an exponential decay marginal distribution of pixel values: 
 
+The issues are that 1. since this is an exponential decay function, meaning the displayed values around x=0 occur orders of magnitudes more often than values further away from x=0, which is something that Neural Networks usually cannot handle well, as they expect marginal distributions of pixel values which are in the same order of magnitude, and 2: the image has a single channel, whereas the pretrained models we want to use as feature extractors expect an RedGreenBlue (RGB) input.  
 
-The issues are that 1. this is an exponential decay function, meaning the displayed values around x=0 occur orders of magnitudes more often than values further away from x=0, which is something that Neural Networks usually cannot handle well, as they expect marginal distributions of pixel values which are in the same order of magnitude, and 2: the image has a single channel, whereas the pretrained models we want to use as feature extractors expect an RedGreenBlue (RGB) input.  
+Therefore we first apply a logarithmic transformation to the data, with a linear section close to `x=0` (SymLogNorm with linear threshold), then we convert the data to RGB with the matplotlib `RdBu_r` colormap.
 
 | Original | ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/57bac632-e526-4f69-a0d4-d6bafdb8bf4a)|
 |---------------------|------|
@@ -99,15 +101,22 @@ Clearly the model is overfitting on the training data, as it is at some point re
 
 
 ### Future improvements
+- Training:
+  - Fix data-preprocessing CPU bottleneck
 - Inference:
   - Implement script to enable simple single-image inference (model loading -> data preprocessing -> output)
+  - Integrate inference script in selfcal pipeline
 - Model improvements:
   - Add input data augmentation such as through albumentations https://github.com/albumentations-team/albumentations to make the model more robust to slightly different input data. The augmentations do not necessarily need to be limited to those actually found in nature, since the main goal is to make the model more robust, not necessarily 'better' from a absolute performance perspective.
   - Add variational dropout https://arxiv.org/pdf/1506.02557.pdf to 1. make the model more robust, 2. be able to quantify uncertainty in the model output, 3. check the dataset for the training samples that the model is the most uncertain about and verify whether these samples are correctly labelled.
   Practically this means adding dropout probably after the feature extractor, and after the first linear layer.
-  - Try more aggressive data-normalization. Right now the input distribution is a pseudo log-normal distribution, which is _alright_ for model training, but converting the data to a true normal distribution should be better since NNs perform best if the input data is normally distributed.
+  - Try more aggressive data-normalization. Right now the input distribution is a pseudo log-normal distribution, which is _alright_ for model training, but converting the data to a true normal distribution should be better since NNs perform best if the input data is normally distributed. This normalization should be per-channel.
 Sanity checks:  
-- Check the data distributions of the training and validation sets. We cannot be sure that the distributions of the two sets match; neither the marginal distribution of pixel values nor marginal distribution of classes.
+- Check the data distributions of the training and validation sets. We cannot be sure that the distributions of the two sets match; neither the marginal distribution of pixel values nor marginal distribution of classes. To be checked:
+  - What are the distributions of 'continue' and 'stop'?
+      - What are the distributions of the various types of 'continue' and 'stop'? E.g. empty field, point-source, non-point-source, etc. 
+  - What are the distributions of 'train' and 'validation'?
+
 
 
 
