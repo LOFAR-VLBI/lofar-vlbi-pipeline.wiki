@@ -19,3 +19,7 @@ The delay solutions are applied back to the original data, and from there the pi
 * [LB memo series](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/LB%E2%80%90memos)
 
 
+
+### Acknowledgements
+The LOFAR VLBI pipeline and its scripts were developed by:
+
