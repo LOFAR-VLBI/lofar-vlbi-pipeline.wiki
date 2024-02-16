@@ -70,6 +70,10 @@ Below is a promising source, that is polarized with LoTSS DR2
 
 However the RM at a Faraday Depth of ~90 rad/m^2 is different to LoTSS, which is around 10 rad/m^2. This represents an issue as it's the same data...
 
+Delay-cal processing for 3C34:
+<img width="504" alt="image" src="https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/77785349/1cd7aedc-c75f-45ae-b46d-cbe0fe6d747e">
+
+
 To do next time:
 * Tweak calibration parameters for the above source
 * Understand to what extend leakage is beam dependent
