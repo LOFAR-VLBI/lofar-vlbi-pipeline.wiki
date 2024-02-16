@@ -74,7 +74,12 @@ Left column: normal self-cal; right column: normalised self-cal
 ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/2464769/a1f36105-f212-45b0-87d0-aa3d6b5afe61)
 
 
-[SET OF IMAGES OF NORMALIZED SELF-CAL ON LBCS3]
+**Normalised self-cal on LBCS2**
+
+Left column: normal self-cal; right column: normalised self-cal
+
+![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/2464769/ad375c68-0226-48ca-8d7e-3ce2daf6f0e0)
+
 
 [FINAL CALIBRATION SOLUTIONS OF NORMALIZED SELF-CAL ON LBCS1]
 
