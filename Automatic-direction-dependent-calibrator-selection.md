@@ -85,15 +85,11 @@ The issues are that 1. this is an exponential decay function, meaning the displa
 ## Output data
 Clearly the model is overfitting on the training data, as it is at some point regularly hitting 100% accuracy, and we can see the validation curves getting worse after a while.
 
-Train data:
-![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/be236277-1707-4dcf-8071-52a5b1e31729)
-![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/4cb84635-1afe-49b2-900b-7f4a70558e25)
-![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/3668a932-6bb9-47b5-ad03-ef37fb8d8818)
+Train data:  
+![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/be236277-1707-4dcf-8071-52a5b1e31729) ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/4cb84635-1afe-49b2-900b-7f4a70558e25) ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/3668a932-6bb9-47b5-ad03-ef37fb8d8818)
 
-Validation data:
-![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/34bb5e68-41a4-47de-bf48-3d50dac97513)
-![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/7ac8b2a4-3865-4e18-80d8-5e74cca17ac5)
-![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/3d9a57f8-da9b-48c3-9cd7-a09b178d3a8a)
+Validation data:  
+![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/34bb5e68-41a4-47de-bf48-3d50dac97513) ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/7ac8b2a4-3865-4e18-80d8-5e74cca17ac5) ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/3d9a57f8-da9b-48c3-9cd7-a09b178d3a8a)
 
 
 
