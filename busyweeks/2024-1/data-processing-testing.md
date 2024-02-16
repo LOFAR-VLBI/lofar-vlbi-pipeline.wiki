@@ -2,6 +2,8 @@
 
 ## Group members
 
+Matthijs, Mateusz, Nadia, Emmanuel, Hrishi, Emanuele, Gulay
+
 ## Goal
 
 Test CWL implementation of the VLBI pipeline (delay calibration & split directions) on different infrastructures & different datasets.
@@ -89,5 +91,5 @@ Inspection plots of target
 ## Leftovers
 
 * Issue with new A-team clipper
-* `np.int` depracation issue in facet_selfcal?
+* `np.int` depracation issue in facet_selfcal during self-calibration in `delay-calibration` workflow?
 * redundant A-team clipping for fields unaffected by the A-team sources 
