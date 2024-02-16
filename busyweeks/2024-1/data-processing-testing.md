@@ -89,3 +89,4 @@ Inspection plots of target
 ## Leftovers
 
 * Issue with new A-team clipper
+* `np.int` depracation issue in facet_selfcal?
