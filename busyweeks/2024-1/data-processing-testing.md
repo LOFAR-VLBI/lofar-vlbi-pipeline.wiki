@@ -58,6 +58,12 @@ Delay calibrator
 Inspection plots
 
 ### 3: P216+37
+![6b06356a-7b39-4896-85a4-0e4da76d2867](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/9698029/50295d61-3a63-430e-a3c8-01288a0ac774)
+delay calibration
+
+![df99c395-05ed-4227-9f65-c3584962797b](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/9698029/f6ba86ab-5f91-44a5-9128-4d6d50a251a4)
+![f1ae9224-8d1b-4b7d-8288-9a252da17ae3](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/9698029/acd71e18-6864-4797-a7eb-00c46e9ab3a4)
+inspection plots
 
 ### 4: Abell 2255
 
