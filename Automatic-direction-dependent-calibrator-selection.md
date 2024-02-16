@@ -63,4 +63,39 @@ The ultimate goal corresponds to this flowchart:
 
 ![Untitled Diagram drawio(1)](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/99ffe1b1-a5a2-41a8-8216-2e1f198c57fb)
 
+# Model description:
+We use 
+
+# Software implementation
+We make use of PyTorch as the main backbone of the Neural Network training, and we use PyTorch Lightning to remove as much boilerplate and make the implementation as general as possible.
+
+## Input data
+
+The original .fits dataset has the following marginal distribution of pixel values: 
+![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/57bac632-e526-4f69-a0d4-d6bafdb8bf4a)
+
+The issues are that 1. this is an exponential decay function, meaning the displayed values around x=0 occur orders of magnitudes more often than values further away from x=0, which is something that Neural Networks usually cannot handle well, as they expect marginal distributions of pixel values which are in the same order of magnitude, and 2: the image has a single channel, whereas the pretrained models we want to use as feature extractors expect an RedGreenBlue (RGB) input.  
+
+![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/a3c2821d-e4b2-4cd5-8566-b225efb7140d)
+
+
+## Output data
+Train data:
+![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/be236277-1707-4dcf-8071-52a5b1e31729)
+![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/4cb84635-1afe-49b2-900b-7f4a70558e25)
+![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/3668a932-6bb9-47b5-ad03-ef37fb8d8818)
+
+Validation data:
+![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/34bb5e68-41a4-47de-bf48-3d50dac97513)
+![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/7ac8b2a4-3865-4e18-80d8-5e74cca17ac5)
+![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/3d9a57f8-da9b-48c3-9cd7-a09b178d3a8a)
+
+
+
+## Future improvements
+- Add input data augmentation such as through albumentations https://github.com/albumentations-team/albumentations to make the model more robust to slightly different input data. The augmentations do not necessarily need to be limited to those actually found in nature, since the main goal is to make the model more robust, not necessarily 'better' from a absolute performance perspective.
+- Add variational dropout https://arxiv.org/pdf/1506.02557.pdf to 1. make the model more robust, 2. be able to quantify uncertainty in the model output, 3. check the dataset for the training samples that the model is the most uncertain about and verify whether these samples are correctly labelled.
+  Practically this means adding dropout
+- Try more aggressive data-normalization. Right now the input distribution is a pseudo log-normal distribution, which is _alright_ for model training, but converting the data to a true normal distribution should be better since NNs perform best if the input data is normally distributed.  
+
 
