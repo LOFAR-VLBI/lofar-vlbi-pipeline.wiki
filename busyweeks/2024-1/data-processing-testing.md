@@ -90,6 +90,9 @@ Inspection plots of target
 
 ## Leftovers
 
-* Issue with new A-team clipper
-* `np.int` depracation issue in facet_selfcal during self-calibration in `delay-calibration` workflow?
-* redundant A-team clipping for fields unaffected by the A-team sources 
+* Issue with new A-team clipper: The workflow fails for some subbands (reported by Leah)
+* `np.int` deprecation issue in facet_selfcal during self-calibration in `delay-calibration` workflow?
+* Redundant A-team clipping for fields unaffected by the A-team sources.
+* Some issues were discovered with `create_ms_list.py` if you use the VLBI runner scripts?
+    * Missing frequencies in TGSSphase LINC calibration table not recognised.
+    * The script adds LINC parameters to the VLBI input JSON.
