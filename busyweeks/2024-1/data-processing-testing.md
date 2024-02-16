@@ -50,12 +50,12 @@ Zoomed in delay calibration
 inspection plots
 
 ### 2: MS0735.6+7421
+![66308460-d273-47c9-b859-c90a00141af0](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/9698029/92331b93-824f-4498-b0ca-5c1d47ec561c)
+Delay calibrator
 
 ![2bb37c59-cc61-43e0-81b2-0658cdc41525](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/9698029/f7ca0128-92ca-4171-bdce-6f29bd2ea43d)
 ![4ab69aae-bfe0-468b-8b5a-89de4e9660be](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/9698029/c6ce0806-c095-40ba-83d8-af81bf52b292)
-![66308460-d273-47c9-b859-c90a00141af0](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/9698029/92331b93-824f-4498-b0ca-5c1d47ec561c)
-![bc564afd-4e81-4ce8-8bda-b379d7940adb](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/9698029/989081c5-caed-49dc-9b6d-5b209f0bdc3e)
-![f7e1673a-d0c2-4810-bb9c-be3602cdd11f](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/9698029/0c25d4c6-2a32-42a2-b2de-c98f0d9e0b05)
+Inspection plots
 
 ### 3: P216+37
 
