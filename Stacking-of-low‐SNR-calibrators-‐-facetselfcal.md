@@ -108,5 +108,6 @@ In the near future, we aim and suggest to do the following:
 
 - It should be investigated how the stacking performs on a set of targets located relatively closely together. It is likely that this will result in better performance, as then the ionospheric conditions are more similar. However, we also note that if this is done on sources which are too bright/close together, this may result in self-interference, making this not a guaranteed improvement. In the meantime, we will also be on the lookout for any potential bugs remaining in the code.
 - The stacking approach should be tested on simulated data, as this will allow us to narrow down on the cause of issues more precisely.
+- We likely still need a primary beam correction to be considered in the weighting. This needs to be verified and implemented.
 - If proven functional, the stacking approach should be implemented within `facetselfcal.py` to make this accessible to the community.
 
