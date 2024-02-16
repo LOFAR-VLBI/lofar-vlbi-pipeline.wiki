@@ -46,21 +46,29 @@ Next, we attempted to stack three different calibrator sources from within the L
 First of all, we performed the self-cal using the standard approach on each source individually. Next, we perform the self-cal using the normalized visiblities on each source individually to confirm that this strategy performs similarly. Finally, we perform the self-cal on the stacked normalized sources to check if the strategy as a whole works. The images of the individual sources using standard self-cal are shown below:
 
 [SET OF IMAGES OF REGULAR SELF-CAL ON LBCS1]
+
 [SET OF IMAGES OF REGULAR SELF-CAL ON LBCS2]
+
 [SET OF IMAGES OF REGULAR SELF-CAL ON LBCS3]
 
 [FINAL CALIBRATION SOLUTIONS OF REGULAR SELF-CAL ON LBCS1]
+
 [FINAL CALIBRATION SOLUTIONS OF REGULAR SELF-CAL ON LBCS2]
+
 [FINAL CALIBRATION SOLUTIONS OF REGULAR SELF-CAL ON LBCS3]
 
 For comparison, the images of the normalized self-cal runs are shown below:
 
 [SET OF IMAGES OF NORMALIZED SELF-CAL ON LBCS1]
+
 [SET OF IMAGES OF NORMALIZED SELF-CAL ON LBCS2]
+
 [SET OF IMAGES OF NORMALIZED SELF-CAL ON LBCS3]
 
 [FINAL CALIBRATION SOLUTIONS OF NORMALIZED SELF-CAL ON LBCS1]
+
 [FINAL CALIBRATION SOLUTIONS OF NORMALIZED SELF-CAL ON LBCS2]
+
 [FINAL CALIBRATION SOLUTIONS OF NORMALIZED SELF-CAL ON LBCS3]
 
 Finally, below are the images of the stacked normalized self-cal run:
