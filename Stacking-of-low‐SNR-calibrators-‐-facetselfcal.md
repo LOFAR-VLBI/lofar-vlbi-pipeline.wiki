@@ -65,7 +65,12 @@ First of all, we performed the self-cal using the standard approach on each sour
 
 For comparison, the images of the normalized self-cal runs are shown below:
 
-[SET OF IMAGES OF NORMALIZED SELF-CAL ON LBCS1]
+**Normalised self-cal on LBCS1**
+
+Left column: normal self-cal; right column: normalised self-cal
+
+![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/2464769/41163108-c226-45fa-98de-79a2d7f42927)
+
 
 **Normalised self-cal on LBCS2**
 
