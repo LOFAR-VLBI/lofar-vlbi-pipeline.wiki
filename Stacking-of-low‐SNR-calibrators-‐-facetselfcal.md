@@ -43,6 +43,7 @@ After deriving the calibration solutions, a problem was revealed where a signifi
 
 With the calibration solutions applied to the original data, we see the improvement we expect from self-calibration.
 
+![3C295_beforeafter](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/26470519/d8b20c4e-852c-4af6-9564-6d33b1b31aba)
 
 ## Stacking
 
