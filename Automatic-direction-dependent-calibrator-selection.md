@@ -63,11 +63,11 @@ The ultimate goal corresponds to this flowchart:
 
 ![Untitled Diagram drawio(1)](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/99ffe1b1-a5a2-41a8-8216-2e1f198c57fb)
 
-# Model description:
+### Model description:
 We use a imagenet1k pretrained ResNet 50 backbone as feature extractor, and a 2-layer Linear(2048,2048)-ReLU-Linear(2048,1) classifier.
 
 
-# Soft-/Hardware implementation
+### Soft-/Hardware implementation
 We make use of PyTorch as the main backbone of the Neural Network training, and we use PyTorch Lightning to remove as much boilerplate and make the implementation as general as possible.
 
 We use a Nvidia A100 SXM 40GB GPU, and with a batch-size of 32 we use 12GB of VRAM. We are mainly bottlenecked by the CPU/dataloading as the GPU is idle ~75% of the time. The CPU we use is a Intel ICX, and we have an allocation of 18 cores.
@@ -75,7 +75,7 @@ We use a Nvidia A100 SXM 40GB GPU, and with a batch-size of 32 we use 12GB of VR
 ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/f22d893d-7bfa-41c7-a6e8-42b29cf75c60)
 
 
-## Input data
+### Input data
 
 The original .fits dataset has the following marginal distribution of pixel values: 
 
@@ -88,7 +88,7 @@ The issues are that 1. this is an exponential decay function, meaning the displa
 
 
 
-## Output data
+### Output data
 Clearly the model is overfitting on the training data, as it is at some point regularly hitting 100% accuracy, and we can see the validation curves getting worse after a while.
 
 |            | Accuracy                                                                                                        | Average Precision                                                                                               | BCE loss                                                                                                        |
@@ -98,7 +98,7 @@ Clearly the model is overfitting on the training data, as it is at some point re
 
 
 
-## Future improvements
+### Future improvements
 - Add input data augmentation such as through albumentations https://github.com/albumentations-team/albumentations to make the model more robust to slightly different input data. The augmentations do not necessarily need to be limited to those actually found in nature, since the main goal is to make the model more robust, not necessarily 'better' from a absolute performance perspective.
 - Add variational dropout https://arxiv.org/pdf/1506.02557.pdf to 1. make the model more robust, 2. be able to quantify uncertainty in the model output, 3. check the dataset for the training samples that the model is the most uncertain about and verify whether these samples are correctly labelled.
   Practically this means adding dropout probably after the feature extractor, and after the first linear layer.
