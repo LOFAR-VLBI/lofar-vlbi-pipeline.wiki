@@ -64,7 +64,8 @@ The ultimate goal corresponds to this flowchart:
 ![Untitled Diagram drawio(1)](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/99ffe1b1-a5a2-41a8-8216-2e1f198c57fb)
 
 # Model description:
-We use 
+We use a imagenet1k pretrained ResNet 50 backbone as feature extractor, and a 2-layer Linear(2048,2048)-ReLU-Linear(2048,1) classifier.
+
 
 # Soft-/Hardware implementation
 We make use of PyTorch as the main backbone of the Neural Network training, and we use PyTorch Lightning to remove as much boilerplate and make the implementation as general as possible.
@@ -82,6 +83,8 @@ The issues are that 1. this is an exponential decay function, meaning the displa
 
 
 ## Output data
+Clearly the model is overfitting on the training data, as it is at some point regularly hitting 100% accuracy, and we can see the validation curves getting worse after a while.
+
 Train data:
 ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/be236277-1707-4dcf-8071-52a5b1e31729)
 ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/4cb84635-1afe-49b2-900b-7f4a70558e25)
@@ -97,7 +100,8 @@ Validation data:
 ## Future improvements
 - Add input data augmentation such as through albumentations https://github.com/albumentations-team/albumentations to make the model more robust to slightly different input data. The augmentations do not necessarily need to be limited to those actually found in nature, since the main goal is to make the model more robust, not necessarily 'better' from a absolute performance perspective.
 - Add variational dropout https://arxiv.org/pdf/1506.02557.pdf to 1. make the model more robust, 2. be able to quantify uncertainty in the model output, 3. check the dataset for the training samples that the model is the most uncertain about and verify whether these samples are correctly labelled.
-  Practically this means adding dropout
+  Practically this means adding dropout probably after the feature extractor, and after the first linear layer.
 - Try more aggressive data-normalization. Right now the input distribution is a pseudo log-normal distribution, which is _alright_ for model training, but converting the data to a true normal distribution should be better since NNs perform best if the input data is normally distributed.  
+- Check the data distributions of the training and validation sets. We cannot be sure that the distributions of the two sets match; neither the marginal distribution of pixel values nor marginal distribution of classes.
 
 
