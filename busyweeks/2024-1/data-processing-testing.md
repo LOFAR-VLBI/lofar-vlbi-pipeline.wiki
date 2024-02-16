@@ -90,3 +90,4 @@ Inspection plots of target
 
 * Issue with new A-team clipper
 * `np.int` depracation issue in facet_selfcal?
+* redundant A-team clipping for fields unaffected by the A-team sources 
