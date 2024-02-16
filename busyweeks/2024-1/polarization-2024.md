@@ -2,7 +2,7 @@
 
 ### Main aim: To be able to routinely detect linearly polarized sources with LOFAR at 0.3" resolution, and have it as a processing option in the LOFAR-VLBI pipeline
 
-##Processing strategy for postage-stamp images
+##Processing strategy for postage-stamp images (note parsets/scripts to do this for wide-field available -- Jurjen, Reinout)
 1. Process through LINC
 2. Process through ddf-pipeline
 3. Run first few steps of Delay-Calibration pipeline to apply all previous solutions, and concatenate SBs to a single MS corrected for Dutch stations
