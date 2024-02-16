@@ -8,7 +8,7 @@ Some difficulty is occassionally experienced with obtaining a sufficiently high 
 
 # Brief description of method
 
-In order to gain signal-to-noise, it is key that whatever calibration solution is being derived is constrained by all sources at the same time. While `facetselfcal.py`/`DP3` can accept multiple measurement sets already, this is intended to be used for different time intervals on a single source, and therefore the self-cal will derive separate solutions per MS. To circumvent this, it is necessary to stack the different measurement sets in the uv domain and feed it into the self-cal as if it were a single MS. However, due to the different source structure contained within each MS, it is not possible to simply average these. Instead, we first divide the `DATA` column by the `MODEL` column to normalize every MS to a point source. As these then agree on the source structure, they can be averaged and fed into the self-cal. Finally, the derived calibration solutions (h5) then need to be applied to the original data sets in order to update the `MODEL` column and proceed to the next self-cal cycle. In summary, starting with a number of separate Measurement Sets, the following steps need to be performed:
+In order to gain signal-to-noise, it is key that whatever calibration solution is being derived is constrained by all sources at the same time. While `facetselfcal.py`/`DP3` can accept multiple measurement sets already, this is intended to be used for different time intervals on a single source, and therefore the self-cal will derive separate solutions per MS. To circumvent this, it is necessary to stack the different measurement sets in the uv domain and feed it into the self-cal as if it were a single MS. However, due to the different source structure contained within each MS, it is not possible to simply average these. Instead, we first divide the `DATA` column by the `MODEL` column to normalize every MS to a point source. As these then agree on the source structure, they can be averaged and fed into the self-cal. This also circumvents the issue that the different sources would otherwise have a different uv-coverage. Finally, the derived calibration solutions (h5) then need to be applied to the original data sets in order to update the `MODEL` column and proceed to the next self-cal cycle. In summary, starting with a number of separate Measurement Sets, the following steps need to be performed:
 
 1. Divide `DATA` by `MODEL` and write to `DATA_NORM`. In case of a lack of `MODEL`, assume a point-source model (`MODEL`=1), so copy `DATA` to `DATA_NORM`.
 2. Update the visibility weights as `WEIGHT_SPECTRUM_PM` = `WEIGHT_SPECTRUM` * (abs(`MODEL`))^2.
@@ -41,5 +41,12 @@ With the calibration solutions applied to the original data, we see the improvem
 
 ## Stacking
 
-Next, we attempted to stack three different calibrator sources from within the Lockman hole (area D). Aggravated by the ionospheric conditions, these relatively faint sources had proven to be challenging delay calibrators prior to the busy week. Upon normalizing and stacking
+Next, we attempted to stack three different calibrator sources from within the Lockman hole (area D). Aggravated by the ionospheric conditions, these relatively faint sources had proven to be challenging delay calibrators prior to the busy week. We performed multiple experiments to thoroughly evaluate the performance of this stacked approach.
+
+First of all, we performed the self-cal using the standard approach on each source individually. Next, we perform the self-cal using the normalized visiblities on each source individually. Finally, we perform the self-cal on the stacked normalized sources. The images of the individual sources using standard self-cal are shown below:
+
+[SET OF IMAGES OF REGULAR SELF-CAL ON LBCS1]
+[SET OF IMAGES OF REGULAR SELF-CAL ON LBCS2]
+[SET OF IMAGES OF REGULAR SELF-CAL ON LBCS3]
+
 
