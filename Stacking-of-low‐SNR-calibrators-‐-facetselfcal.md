@@ -36,7 +36,9 @@ After deriving the calibration solutions, a problem was revealed where a signifi
 |Solutions with proper weights| Solutions with clipped weights|
 |--|--|
 |<img src='https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/2464769/0125a73a-c623-4be6-8e8c-a01cfda4d71a' width='512px'>|<img src='https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/2464769/68fd551f-1b3b-4c3a-8e99-f43140bdfb20' width='512px'>|
+
 |Artifacts introduced by clipped weights|Noise introduced by low model values|
+|--|--|
 |<img src='https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/26470519/e25bb450-8fcd-4803-affa-6f8532e1228d' width='512px'>|<img src='https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/2464769/82635e64-66fd-40df-8b7e-453d1c47a45b' width='512px'>|
 
 With the calibration solutions applied to the original data, we see the improvement we expect from self-calibration.
