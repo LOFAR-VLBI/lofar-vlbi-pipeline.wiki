@@ -29,10 +29,10 @@ Implement automatic selection of the best direction-dependent (DD) calibrators b
 
 ### Future outlook
 
-
-| Short term:<br> 1. Add additional dropout layers to the CNN which will help determine the uncertainty on the label.<br> 2. Increase sample size of labelled data for training CNN.<br> 3. Test pre-and post-selection on sources from other LOFAR observations.<br> 4. Write CWL step for post-selection.<br> 5. Add pre-and post selection steps to VLBI CWL<br> Our result of the busy week corresponds to this flowchart: | ![firstversionDDcal-pipeline drawio](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/880c1dd5-4cc1-4ca2-8981-06bf95f00cc3) |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
-| Long term:<br> 1. Implement initial facetselfcal calibration parameters based on pre-selection scores.<br> 2. Implement a feedback loop that adjusts the facetselfcal parameters during self-calibration, based on CNN model scores.<br> 3. Implement a feedback loop that adjusts the facetselfcal parameters (or re-runs facetselfcal) based on post-selection output.<br>The ultimate goal corresponds to this flowchart: | ![Untitled Diagram drawio(1)](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/99ffe1b1-a5a2-41a8-8216-2e1f198c57fb) |
+| Goal | Flowchart |
+| --------- | ------- |
+| **Short term**:<br> 1. Add additional dropout layers to the CNN which will help determine the uncertainty on the label.<br> 2. Increase sample size of labelled data for training CNN.<br> 3. Test pre-and post-selection on sources from other LOFAR observations.<br> 4. Write CWL step for post-selection.<br> 5. Add pre-and post selection steps to VLBI CWL<br> Our result of the busy week corresponds to this flowchart: | ![firstversionDDcal-pipeline drawio](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/880c1dd5-4cc1-4ca2-8981-06bf95f00cc3) |
+| **Long term**:<br> 1. Implement initial facetselfcal calibration parameters based on pre-selection scores.<br> 2. Implement a feedback loop that adjusts the facetselfcal parameters during self-calibration, based on CNN model scores.<br> 3. Implement a feedback loop that adjusts the facetselfcal parameters (or re-runs facetselfcal) based on post-selection output.<br>The ultimate goal corresponds to this flowchart: | ![Untitled Diagram drawio(1)](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/99ffe1b1-a5a2-41a8-8216-2e1f198c57fb) |
 
 
 ### Model description:
