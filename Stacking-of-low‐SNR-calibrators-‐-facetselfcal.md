@@ -85,8 +85,7 @@ Left column: normal self-cal; right column: normalised self-cal
 
 ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/2464769/ad375c68-0226-48ca-8d7e-3ce2daf6f0e0)
 
-
-[FINAL CALIBRATION SOLUTIONS OF NORMALIZED SELF-CAL ON LBCS1]
+![scalarphase1_LBCS1_norm](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/26470519/7dfe4467-f9da-429c-bdaa-ae99841b9d8e)
 
 ![scalarphase1_LBCS2_norm](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/26470519/8ade3df1-a4a7-4273-8b30-e52b88ef007e)
 
