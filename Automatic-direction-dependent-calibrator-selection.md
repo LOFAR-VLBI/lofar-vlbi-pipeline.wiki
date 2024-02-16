@@ -18,27 +18,13 @@ Implement automatic selection of the best direction-dependent (DD) calibrators b
 * Tested post-selection for 100 brightest sources in Bootes and 80 brightest sources in ELAIS-N1 with a metric-based Python [script](https://github.com/jurjen93/lofar_helpers/blob/master/source_selection/selfcal_selection.py). This script compares the RMS and dynamic range of the self-calibration images and verifies the solutions converges (see Examples 4 and 5). It selects sources that are stably improved during self-calibration and selects for each source the best self-calibration cycle. On top of the time the automatic selection saves a user, after additional improvements during testing, we found the script to perform similarly to (and sometimes better than) visual inspection - “better than” in the sense that it quantifies the quality of the self-calibration based on multiple metrics at the same time, which cannot be done properly by eye.
 * All selection steps will be able to remove human interaction with the direction-dependent calibrator selection. On top of that, will the CNN help to reduce self-calibration time due to the addition of an early stopping when self-calibration output is ‘good enough’. We expect here a speedup by a factor 2, which is for an average 8h LOFAR dataset about 1.5 hours reduction per source. This is more than what is added by the additional selection steps (pre-selection takes about 15 minutes, the post-selection takes about 1 minute, CNN is just a few seconds).
 
-
-Example 1: Bright compact source considered good enough to **continue** self-calibration:
-
-![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/65e3be24-9ca6-48f5-9004-268bd86631fb)
-
-Example 2: Source considered to be too faint to calibrate on and therefore needs to **stop** self-calibration at cycle 0:
-
-![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/cbc8ae71-c24d-409b-88c8-88850e7cccd7)
-
-Example 3: Source considered to be ‘good enough’ after several rounds of self-calibration and strong calibration improvements. This source can therefore **stop** self-calibration:
-
-![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/8709d573-b3b9-43cb-b261-6fb9f0ce1608)
-
-Example 4: Stable self-calibration output post-selection --> RMS and dynamic range are going down:
-
-![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/519bcc34-df9b-48bd-937e-3e4d386bd70f)
-
-Example 5: Unstable self-calibration output post-selection --> RMS and dynamic range are going up:
-
-![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/517eff8b-6081-4737-bb4b-88c1db4927cc)
-
+| Description | Example |
+| --------- | ------- |
+| Bright compact source considered good enough to **continue** self-calibration | ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/65e3be24-9ca6-48f5-9004-268bd86631fb) |
+| Source considered to be too faint to calibrate on and therefore needs to **stop** self-calibration at cycle 0 | ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/cbc8ae71-c24d-409b-88c8-88850e7cccd7) |
+| Source considered to be ‘good enough’ after several rounds of self-calibration and strong calibration improvements. This source can therefore **stop** self-calibration: | ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/8709d573-b3b9-43cb-b261-6fb9f0ce1608) |
+| Stable self-calibration output post-selection --> RMS and dynamic range are going down | ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/519bcc34-df9b-48bd-937e-3e4d386bd70f) |
+| Unstable self-calibration output post-selection --> RMS and dynamic range are going up  | ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/18346230/517eff8b-6081-4737-bb4b-88c1db4927cc) |
 ### Future outlook
 
 #### Short term:
