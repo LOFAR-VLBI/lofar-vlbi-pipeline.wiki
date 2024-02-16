@@ -1,1 +1,1 @@
-Exploring the combination of calibrators in the low(er) SNR regime.
+Some fields may not have great SNR on any particular delay calibrator. Here we explore the combination of calibrators in the low(er) SNR regime by trying to incorporate a stacking technique in the uv domain.
