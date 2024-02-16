@@ -52,13 +52,13 @@ First of all, we performed the self-cal using the standard approach on each sour
 
 ![regular_selfcal_LBCS1](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/26470519/dd1ae60a-b03b-4f44-96ac-c91a847d6fb8)
 
-[SET OF IMAGES OF REGULAR SELF-CAL ON LBCS2]
+![regular_selfcal_LBCS2](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/26470519/59e66ec6-a051-486f-b4be-af49848b170d)
 
 [SET OF IMAGES OF REGULAR SELF-CAL ON LBCS3]
 
-[FINAL CALIBRATION SOLUTIONS OF REGULAR SELF-CAL ON LBCS1]
+![scalarphase1_LBCS1](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/26470519/2396615d-9862-4a4b-81ec-740c18e301b8)
 
-[FINAL CALIBRATION SOLUTIONS OF REGULAR SELF-CAL ON LBCS2]
+![scalarphase1_LBCS2](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/26470519/e6f38742-1227-4e90-ab77-52c9bf9133af)
 
 [FINAL CALIBRATION SOLUTIONS OF REGULAR SELF-CAL ON LBCS3]
 
