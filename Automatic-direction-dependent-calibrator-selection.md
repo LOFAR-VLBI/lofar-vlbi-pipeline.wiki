@@ -66,8 +66,10 @@ The ultimate goal corresponds to this flowchart:
 # Model description:
 We use 
 
-# Software implementation
+# Soft-/Hardware implementation
 We make use of PyTorch as the main backbone of the Neural Network training, and we use PyTorch Lightning to remove as much boilerplate and make the implementation as general as possible.
+
+We use a Nvidia A100 SXM 40GB GPU, and with a batch-size of 32 we use 12GB of VRAM. We are mainly bottlenecked by the CPU/dataloading as the GPU is idle ~75% of the time. The CPU we use is a Intel ICX, and we have an allocation of 18 cores.
 
 ## Input data
 
