@@ -89,7 +89,7 @@ Left column: normal self-cal; right column: normalised self-cal
 
 Finally, below are the images of the stacked normalized self-cal run:
 
-[SET OF IMAGES OF REGULAR SELF-CAL ON STACKED MS]
+![norm_selfcal_progression](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/26470519/5c743237-9e87-4513-ae0a-d663eb715a44)
 
 [FINAL CALIBRATION SOLUTIONS OF NORMALIZED SELF-CAL ON STACKED MS]
 
