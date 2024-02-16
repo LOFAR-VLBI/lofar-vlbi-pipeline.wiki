@@ -91,7 +91,7 @@ Finally, below are the images of the stacked normalized self-cal run. The left c
 
 ![norm_selfcal_progression](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/26470519/a485a7c0-71a7-423f-857b-7e06d9107f5b)
 
-[FINAL CALIBRATION SOLUTIONS OF NORMALIZED SELF-CAL ON STACKED MS]
+![scalarphase1_stack](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/26470519/14747b28-f0f9-40c0-aff2-b5ad92683cb5)
 
 From the image above, we conclude that at the moment, the normalized self-cal is consistent though not exactly equivalent to the regular self-cal, with small variations in the images visible. This is likely caused by the fact that in the normalized approach - even though the data visibilities are equivalent - we adjust the weights according to the model of our source. This has a slightly negative effect on the calibration quality.
 
