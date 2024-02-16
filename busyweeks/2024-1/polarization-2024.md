@@ -2,6 +2,20 @@
 
 ### Main aim: To be able to routinely detect linearly polarized sources with LOFAR at 0.3" resolution, and have it as a processing option in the LOFAR-VLBI pipeline
 
+##Processing strategy for postage-stamp images
+1. Process through LINC
+2. Process through ddf-pipeline
+3. Run first few steps of Delay-Calibration pipeline to apply all previous solutions, and concatenate SBs to a single MS corrected for Dutch stations
+4. Phaseshift MS to suitable delay calibrator and average
+5. Process resulting MS through facetselfcal with fulljones soltype (see example commands below) until self-cal has converged.
+6. Get merged*linearfulljones*.h5 parm from above.
+7. Go back to original MS from step 3, phase-shift to target direction, apply beam corrections in the direction of delay calibrator, apply h5 parm from step 6, apply beam direction in direction of target (to undo previous beam correction), and average, to output a new MS with delay and fulljones corrections applied.
+8. Process resulting MS through facetselfcal for 'residual' corrections (scalarphase and scalarcomplexgain; see below).
+9. On final calibrated MS from step 8, run WSClean with fine-channel QU imaging.
+10. Combine QU images for each channel into a QU cube.
+11. Process QUcube through RMsynthesis to check for de-rotated polarization signal.
+
+
 ***
 ## Vijay
 
@@ -60,3 +74,4 @@ To do next time:
 * Tweak calibration parameters for the above source
 * Understand to what extend leakage is beam dependent
 * Apply knowledge to other targets in LoTSS
+* Get comparable plots to LoTSS processing by running RMsynthesis on ddf-pipeline QU cubes
