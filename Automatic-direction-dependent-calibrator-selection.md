@@ -99,10 +99,15 @@ Clearly the model is overfitting on the training data, as it is at some point re
 
 
 ### Future improvements
-- Add input data augmentation such as through albumentations https://github.com/albumentations-team/albumentations to make the model more robust to slightly different input data. The augmentations do not necessarily need to be limited to those actually found in nature, since the main goal is to make the model more robust, not necessarily 'better' from a absolute performance perspective.
-- Add variational dropout https://arxiv.org/pdf/1506.02557.pdf to 1. make the model more robust, 2. be able to quantify uncertainty in the model output, 3. check the dataset for the training samples that the model is the most uncertain about and verify whether these samples are correctly labelled.
+- Inference:
+  - Implement script to enable simple single-image inference (model loading -> data preprocessing -> output)
+- Model improvements:
+  - Add input data augmentation such as through albumentations https://github.com/albumentations-team/albumentations to make the model more robust to slightly different input data. The augmentations do not necessarily need to be limited to those actually found in nature, since the main goal is to make the model more robust, not necessarily 'better' from a absolute performance perspective.
+  - Add variational dropout https://arxiv.org/pdf/1506.02557.pdf to 1. make the model more robust, 2. be able to quantify uncertainty in the model output, 3. check the dataset for the training samples that the model is the most uncertain about and verify whether these samples are correctly labelled.
   Practically this means adding dropout probably after the feature extractor, and after the first linear layer.
-- Try more aggressive data-normalization. Right now the input distribution is a pseudo log-normal distribution, which is _alright_ for model training, but converting the data to a true normal distribution should be better since NNs perform best if the input data is normally distributed.  
+  - Try more aggressive data-normalization. Right now the input distribution is a pseudo log-normal distribution, which is _alright_ for model training, but converting the data to a true normal distribution should be better since NNs perform best if the input data is normally distributed.
+Sanity checks:  
 - Check the data distributions of the training and validation sets. We cannot be sure that the distributions of the two sets match; neither the marginal distribution of pixel values nor marginal distribution of classes.
+
 
 
