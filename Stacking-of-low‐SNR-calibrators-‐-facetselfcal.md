@@ -27,7 +27,7 @@ In order to gain signal-to-noise, it is key that whatever calibration solution i
 
 For the purpose of this busy week, a separate wrapper script has been written to manage the steps described above until these are integrated within `facetselfcal.py`. This script calls functions which have already been included in `facetselfcal.py`, such as `stackwrapper()`, `create_weight_spectrum()`, `create_weight_spectrum_taqL()`, `normalize_data_bymodel()`, `stackMS()`, and `stackMS_taql()`.
 
-To verify the normalization function, we started testing on 3C295, for which the model is well-known. From a data set for which only the Dutch stations had received direction-independent (DI) solutions, we divided by the model and imaged the result. As shown below, we indeed obtain a point source.
+To verify the normalization function, we started testing on 3C295, for which the model is well-known. From a data set for which only the Dutch stations had received direction-independent (DI) solutions, we divided by the model and imaged the result. As shown below, we indeed obtain a point source. Note that the scale of this point source is wider than usual due to the modified weights, which are lower on the international baselines.
 
 ![3C295_data_vs_norm](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/26470519/3612d464-aacb-483b-8562-dec72bb070a8)
 
