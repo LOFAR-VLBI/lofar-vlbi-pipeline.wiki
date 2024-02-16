@@ -12,7 +12,7 @@ In order to gain signal-to-noise, it is key that whatever calibration solution i
 
 1. Divide `DATA` by `MODEL` and write to `DATA_NORM`. In case of a lack of `MODEL`, assume a point-source model (`MODEL`=1), so copy `DATA` to `DATA_NORM`.
 2. Update the visibility weights as `WEIGHT_SPECTRUM_PM` = `WEIGHT_SPECTRUM` * (abs(`MODEL`))^2.
-3. Average the `DATA_NORM` columns weighted by `WEIGHT_SPECTRUM_PM` and write into a stacked MS. (PM for point source)
+3. Average the `DATA_NORM` columns weighted by `WEIGHT_SPECTRUM_PM` and write into a stacked MS. (PM for point model.)
 4. Sum `WEIGHT_SPECTRUM_PM` for each MS and write into `WEIGHT_SPECTRUM` of the stacked MS.
 5. Derive calibration solutions as you wish against a point-source model.
 6. Apply these solutions to the original data sets to create a `CORRECTED_DATA` column.
