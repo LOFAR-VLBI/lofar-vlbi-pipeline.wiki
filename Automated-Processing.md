@@ -35,7 +35,7 @@ This is ongoing and indivudals are at different states in the process. We use a 
 
 ***
 
-## James 
+### James Notes 
 
 I started by getting the latest version of [`monitor_lbcals.py`](https://github.com/LOFAR-VLBI/lotss-hba-survey/blob/4c306dd6d5ac49ca25df1335e0e035ecccc0b8ac/monitor_lbcals.py) running on the dataweb login of cosma. 
 
