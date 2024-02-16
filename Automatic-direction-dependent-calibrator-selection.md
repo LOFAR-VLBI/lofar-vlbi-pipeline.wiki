@@ -72,6 +72,9 @@ We make use of PyTorch as the main backbone of the Neural Network training, and 
 
 We use a Nvidia A100 SXM 40GB GPU, and with a batch-size of 32 we use 12GB of VRAM. We are mainly bottlenecked by the CPU/dataloading as the GPU is idle ~75% of the time. The CPU we use is a Intel ICX, and we have an allocation of 18 cores.
 
+![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/f22d893d-7bfa-41c7-a6e8-42b29cf75c60)
+
+
 ## Input data
 
 The original .fits dataset has the following marginal distribution of pixel values: 
