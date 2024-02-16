@@ -29,7 +29,8 @@ For the purpose of this busy week, a separate wrapper script has been written to
 
 To verify the normalization function, we started testing on 3C295, for which the model is well-known. From a data set for which only the Dutch stations had received direction-independent (DI) solutions, we divided by the model and imaged the result. As shown below, we indeed obtain a point source.
 
-[IMAGE SHOWING 3C295 BOTH NORMAL AND AS A POINT SOURCE]
+![Screenshot from 2024-02-13 18-37-07](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/2464769/d3c866e9-20ed-4d00-ab4d-9d1a0849a280)
+
 
 After deriving the calibration solutions, a problem was revealed where a significant amount of data on the long baseline was flagged. This problem was narrowed down to `dysco` compression being unable to accommodate the dynamic range in the weights created by dividing by existing weights by `MODEL` squared. This can be resolved by giving `dysco` more bits to store each weight (e.g., 16 instead of the standard 12).
 
