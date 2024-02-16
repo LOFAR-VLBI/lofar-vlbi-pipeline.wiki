@@ -75,11 +75,14 @@ We use a Nvidia A100 SXM 40GB GPU, and with a batch-size of 32 we use 12GB of VR
 ## Input data
 
 The original .fits dataset has the following marginal distribution of pixel values: 
-![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/57bac632-e526-4f69-a0d4-d6bafdb8bf4a)
+
 
 The issues are that 1. this is an exponential decay function, meaning the displayed values around x=0 occur orders of magnitudes more often than values further away from x=0, which is something that Neural Networks usually cannot handle well, as they expect marginal distributions of pixel values which are in the same order of magnitude, and 2: the image has a single channel, whereas the pretrained models we want to use as feature extractors expect an RedGreenBlue (RGB) input.  
 
-![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/a3c2821d-e4b2-4cd5-8566-b225efb7140d)
+| Original | ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/57bac632-e526-4f69-a0d4-d6bafdb8bf4a)|
+|---------------------|------|
+| After preprocessing | ![image](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/5969044/a3c2821d-e4b2-4cd5-8566-b225efb7140d) |
+
 
 
 ## Output data
