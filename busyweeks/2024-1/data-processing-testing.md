@@ -49,6 +49,10 @@ Zoomed in delay calibration
 ![image (3)](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/9698029/30c0ce08-ab2c-441a-a8e1-2b9a8b39c576)
 inspection plots
 
+The split directions workflow ran to completion.
+However, the imaging target is the delay calibrator itself.
+The resulting image, therefore, is the same as above and has been omitted here.
+
 ### 2: MS0735.6+7421
 ![66308460-d273-47c9-b859-c90a00141af0](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/9698029/92331b93-824f-4498-b0ca-5c1d47ec561c)
 Delay calibrator
@@ -83,3 +87,5 @@ Inspection plots of target
 
 
 ## Leftovers
+
+* Issue with new A-team clipper
