@@ -15,4 +15,5 @@ Apologies: Marco B., Cristiana, Deepika, Jurjen
     * CWL creates a fresh environment every time it runs so need to pass paths etc. to cwltool every time you run it (--preserve-environment flag)
 * AOB
   * Gulay: are there any plans to keep data scheduled for deletion that have >10 international stations?
+    * Nothing is really decided yet, but the (informal) feeling from discussions with Tim is that this is a really small amount of data and not worth keeping. But there is the larger issue that we need to decide how data deletion will work going forward, so the discussion, which is still ongoing, revolves around more than just this specific set of data.
   * Next meeting 14 March
