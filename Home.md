@@ -15,6 +15,7 @@ The delay solutions are applied back to the original data, and from there the pi
 
 # Long Baseline Working Group Documentation
 
+* [Telecon minutes](telecon-minutes)
 * [Busy weeks](Busy-weeks)
 * [LB memo series](LB-memos)
 
