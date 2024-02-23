@@ -18,6 +18,7 @@ We **_strongly_** recommend that you read all of the documentation before starti
 * [Getting started with singularity/apptainer](singularity)
 * [Help yourself by using a queue](batch-jobs)
 * [Checking on your jobs](checking-jobs)
+* [Running the pipeline](Running-the-pipeline)
 * [Validating the outputs](validating-outputs)
 * [Common gotchas and errors](troubleshooting)
 
