@@ -19,6 +19,7 @@ We **_strongly_** recommend that you read all of the documentation before starti
 * [Help yourself by using a queue](batch-jobs)
 * [Checking on your jobs](checking-jobs)
 * [Validating the outputs](validating-outputs)
+* [Common gotchas and errors](troubleshooting)
 
 ## I already know how to run LINC in a container using a batch job on a queue
 
