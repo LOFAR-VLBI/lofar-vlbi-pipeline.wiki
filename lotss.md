@@ -1,0 +1,1 @@
+stuff about how to check if your field is covered by lotss and what to do if it's not
