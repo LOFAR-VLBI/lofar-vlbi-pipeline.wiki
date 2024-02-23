@@ -1,5 +1,0 @@
-* [Selecting a field](selecting-a-field)
-* [Long Baseline Calibrator Survey](lbcs)
-* [Getting started with singularity/apptainer](singularity)
-* [Help yourself by using a queue](batch-jobs)
-* [Skip to: Pipeline philosophy](pipeline-philosophy)
