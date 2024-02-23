@@ -4,18 +4,31 @@ Here you will find information on how to run workflows to produce high-resolutio
 
 We **_strongly_** recommend that you read all of the documentation before starting. 
 
-## Start here: [Pipeline philosophy](Pipeline-philosophy)
+## Start here (required reading): [Pipeline philosophy](Pipeline-philosophy)
+
+## Before you begin: things to keep in mind
+
+* [Selecting a field](selecting-a-field)
+* [Long Baseline Calibrator Survey](lbcs)
+* [LoTSS coverage](lotss)
 
 ## Help! I've never run a LOFAR pipeline
 
-* [Before you begin](Before-you-begin)
+* [Software and installation](Software-and-installation)
+* [Getting started with singularity/apptainer](singularity)
+* [Help yourself by using a queue](batch-jobs)
+* [Checking on your jobs](checking-jobs)
+* [Validating the outputs](validating-outputs)
+
+## I already know how to run LINC in a container using a batch job on a queue
+
 * [Software and installation](Software-and-installation)
 * [Running the pipeline](Running-the-pipeline)
-* Validating the outputs
+* [Validating the outputs](validating-outputs)
 
-## I already know how to run LINC
+***
 
-# Long Baseline Working Group Documentation
+### Long Baseline Working Group Documentation
 
 * [Telecon minutes](telecon-minutes)
 * [Busy weeks](Busy-weeks)
