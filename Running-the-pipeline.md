@@ -2,9 +2,24 @@
 You will need to run workflows from [LINC](https://git.astron.nl/RD/LINC) and from [LOFAR-VLBI](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline) pipeline. Please assess the quality of the LINC outputs before starting the LOFAR-VLBI pipeline. 
 
 ## Running workflows
-We strongly recommend using the runners from [flocs](https://github.com/tikk3r/flocs) to set up and run your workflows. This can be used with both LINC and LOFAR-VLBI workflows. 
+We strongly recommend using the runners from [flocs](https://github.com/tikk3r/flocs) to set up and run your workflows. This can be used with both LINC and LOFAR-VLBI workflows. More detailed information about them can be found on the [FLoCs homepage](https://tikk3r.github.io/flocs/), but in short the runners manage the environment, create the required JSON input configuration file and deal with CWL on your behalf.
 
-FRITS TO FILL IN.
+### Generating input configurations with FLoCs
+If you are only interested in generating the input JSON file, then `runners/create_ms_list.py` suffices. Its input arguments are all the settings that the main CWL workflows of the pipelines take as well, with the addition of a data directory pointing to where the input data is stored. As an example, generating an input JSON for LINC Target would look like this:
+
+```bash
+export LINC_DATA_ROOT=/path/to/LINC
+python create_ms_list.py LINC target --cal_solutions /path/to/linc/calibrator/cal_solutions.h5 /path/to/my/data/
+```
+The `LINC_DATA_ROOT` environment variable has to be set.
+
+### Running full pipelines with FLoCs
+All of the runners are available [here](https://github.com/tikk3r/flocs/tree/fedora-py3/runners) and come included in the container as well. To do a full run of e.g. LINC Target in its most basic form, you can do:
+
+```bash
+bash run_LINC_target_HBA.sh -d /path/to/my/data/ -c /path/to/linc/calibrator/cal_solutions.h5 -s /path/to/container.sif
+```
+This will run the LINC Target workflow on data in `/path/to/my/data/`, using the container at `/path/to/container.sif`. If you are already in a container or don't want to use one, the `-s` flag can be ommitted.
 
 ## Running LINC
 For excessive information on how to setup a LINC pipeline visit [the LINC documentation](https://linc.readthedocs.io/en/latest/index.html)
