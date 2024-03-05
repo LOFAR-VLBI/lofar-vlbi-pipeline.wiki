@@ -14,7 +14,7 @@ python create_ms_list.py LINC target --cal_solutions /path/to/linc/calibrator/ca
 The `LINC_DATA_ROOT` environment variable has to be set.
 
 ### Running full pipelines with FLoCs
-All of the runners are available [here](https://github.com/tikk3r/flocs/tree/fedora-py3/runners) and come included in the container as well. To do a full run of e.g. LINC Target in its most basic form, you can do:
+All of the runners are available [here](https://github.com/tikk3r/flocs/tree/fedora-py3/runners) and come included in the FLoCs containers as well. To do a full run of e.g. LINC Target in its most basic form, you can do:
 
 ```bash
 bash run_LINC_target_HBA.sh -d /path/to/my/data/ -c /path/to/linc/calibrator/cal_solutions.h5 -s /path/to/container.sif
