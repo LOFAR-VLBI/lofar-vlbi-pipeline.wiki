@@ -1,9 +1,10 @@
 # Selecting a field
 
-Before beginning any data processing, it is important to keep several things in mind.
-First, the pipeline assumes that you are giving it something sensible, and it does not (yet) make any quality checks.
-That means if you give it data which it cannot handle, you will not get quality results.
-Before you select a field, or begin any data processing, please follow these guidelines:
+Below are some guidelines for selecting a field, before beginning any data processing. As datasets containing international stations are quite large, it is best to check that the data is suitable before downloading everything.  In the [Pipeline philosophy](Pipeline-philosophy) you can see that **Module 0: Pipeline Preparation** sits at the beginning.  This is a stand-alone python script that you can run using either the pointing centre RA, Dec (if known) or a single measurement set from your target pointing. It will check many of the items from the list of considerations below, although it cannot check data quality.
+
+**You should run the preparation step (plot_field.py) before downloading your entire dataset.**  Instructions can be found [here](here). 
+
+## Considerations for International station processing:
 
 * **Ionosphere**:
   should not be particularly bad. 
