@@ -1,3 +1,5 @@
+![logo](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline.wiki.git/images/final_logo_smaller.png)
+
   * [Home](./Home)
   * [Automated Processing](./Automated-Processing)
   * [Automatic direction dependent calibrator selection](./Automatic-direction-dependent-calibrator-selection)
