@@ -1,9 +1,10 @@
 # Overview
+You will need to run workflows from [LINC](https://git.astron.nl/RD/LINC) and from [LOFAR-VLBI](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline) pipeline. Please assess the quality of the LINC outputs before starting the LOFAR-VLBI pipeline. 
 
-To produce high resolution images, there are four workflows you need to run.
-Two of these are from [LINC](https://git.astron.nl/RD/LINC) and two are from the [LOFAR-VLBI](https://git.astron.nl/RD/VLBI-cwl) pipeline.
-After you finish running the [LINC](https://git.astron.nl/RD/LINC) pipeline, you will need to assess the outputs before starting the [LOFAR-VLBI](https://github.com/lmorabit/lofar-vlbi) pipeline.
-These sections are described in more detail below.
+## Running workflows
+We strongly recommend using the runners from [flocs](https://github.com/tikk3r/flocs) to set up and run your workflows. This can be used with both LINC and LOFAR-VLBI workflows. 
+
+FRITS TO FILL IN.
 
 ## Running LINC
 For excessive information on how to setup a LINC pipeline visit [the LINC documentation](https://linc.readthedocs.io/en/latest/index.html)
@@ -18,15 +19,13 @@ NEEDS TO BE UPDATED: EXAMPLE GOOD AND BAD SOLUTIONS FOR LINC-CAL and LINC-TARGET
 
 ## Running the LOFAR-VLBI pipeline
 
+### Module 0: pipeline preparation
+
+### Module 1 .... 
+
 Before running the pipeline, you should check:
 
-* If there are any bad stations flagged by prefactor.
-  These will need to be manually input into the parsets.
-  Follow exactly the syntax for the example given in the parset.
-* Check the rest of the "Please update these parameters" section.
-  Comments in the parset(s) describe what they are.
-* Optional: if you have run the ddf-pipeline, please update the DDF options as well.
-  If you are only using the catalogue, update the `lotss_skymodel` parameter to point to your output file.
+* If there are any bad stations flagged by LINC Target (or identified from LINC Target as needing to be flagged). FRITS TO UPDATE `create_ms_list.py` has the `XXXX` flag to do this.
 
 ## Trying a different Delay Calibrator
 
