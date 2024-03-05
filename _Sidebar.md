@@ -1,7 +1,7 @@
 ![](images/final_logo_smaller.png)
 
   * [Home](./Home)
-  ** [Pipeline philosophy](./Pipeline-philosophy)
+    * [Pipeline philosophy](./Pipeline-philosophy)
   * [Busy weeks](./Busy-weeks)
   * [Configuration](./Configuration)
   * [LB memos](./LB-memos)
