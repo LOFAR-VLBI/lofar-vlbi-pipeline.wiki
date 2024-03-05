@@ -17,7 +17,7 @@ The `LINC_DATA_ROOT` environment variable has to be set.
 All of the runners are available [here](https://github.com/tikk3r/flocs/tree/fedora-py3/runners) and come included in the FLoCs containers as well. To do a full run of e.g. LINC Target in its most basic form, you can do:
 
 ```bash
-bash run_LINC_target_HBA.sh -d /path/to/my/data/ -c /path/to/linc/calibrator/cal_solutions.h5 -s /path/to/container.sif
+run_LINC_target_HBA.sh -d /path/to/my/data/ -c /path/to/linc/calibrator/cal_solutions.h5 -s /path/to/container.sif
 ```
 This will run the LINC Target workflow on data in `/path/to/my/data/`, using the container at `/path/to/container.sif`. If you are already in a container or don't want to use one, the `-s` flag can be ommitted.
 
