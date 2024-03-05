@@ -18,7 +18,7 @@
     * [Software and installation](./Software-and-installation)
     * [Running the pipeline](./Running-the-pipeline)
     * [Validating outputs](./validating-outputs)
-  * Long Baseline Working Group Documentation
+  * LBWG Documentation
     * [Telecon minutes](./telecon-minutes)
     * [Busy weeks](./Busy-weeks)
     * [LB memo series](./LB-memos)
