@@ -22,37 +22,26 @@ A pre-dysco compression dataset will be around 20 TB and you will need about 50 
 > When you stage your data at the LTA you will get a summary of how big it will be.
 > You will need 2.5 times this size in disk space.
 
-# Software Requirements — with Apptainer
+# Software Requirements
 
-This is the recommended method to run the pipeline. You will need the following:
+The recommended way to run the pipeline is with singularity/apptainer. Please see the [singularity](singularity) page for more information and what you need to download.
 
-* An appropriate LOFAR container from: https://tikk3r.github.io/flocs/. You may use another one but be aware that there may be software compatibility issues.
+You will also need a way to run the CWL workflows, either [https://pypi.org/project/cwltool/](cwltool) or [https://pypi.org/project/toil-cwl-runner/](toil-cwl-runner). They are installable using `pip` but please see their webpages for more information. 
+
+In addition, you will need the following github repostitories:
+* [https://git.astron.nl/RD/VLBI-cwl](https://git.astron.nl/RD/VLBI-cwl)
+* [https://git.astron.nl/RD/LINC](https://git.astron.nl/RD/LINC)
+* [https://github.com/rvweeren/lofar_facet_selfcal](https://github.com/rvweeren/lofar_facet_selfcal)
+* [https://github.com/jurjen93/lofar_helpers](https://github.com/jurjen93/lofar_helpers)
+
+We recommend that you install these in a single software directory, to make referencing their location easier when using singularity/apptainer. For example, the set of commands below creates a software directory in your home directory and clones the repositories inside it:
   
-* The lofar-vlbi github repository (master branch):
 ```
-$ git clone https://git.astron.nl/RD/VLBI-cwl
+cd ${HOME}
+mkdir Software
+cd Software
+git clone https://git.astron.nl/RD/VLBI-cwl
+git clone https://git.astron.nl/RD/LINC
+git clone https://github.com/rvweeren/lofar_facet_selfcal
+git clone https://github.com/jurjen93/lofar_helpers
 ```
-* The LINC github repository:
-```
-$ git clone https://git.astron.nl/RD/LINC
-```
-* The facet self-cal github repository:
-```
-$ git clone https://github.com/rvweeren/lofar_facet_selfcal
-```
-* The lofar_helpers github repository:
-```
-$ git clone https://github.com/jurjen93/lofar_helpers
-```
-
-
-As the LOFAR software installation and maintenance can be quite complex, we also strongly recommend the use of [Apptainer](https://apptainer.org/) (also known as Singularity) for your data processing.
-Before you begin, please take some time to familiarise yourself with the following:
-
-* **Apptainer** is the way we containerize the LOFAR software.
-  That means all the LOFAR software you need is included in one Apptainer "image" which you invoke to run the pipeline.
-  You do not need to build your own image, but it is useful to understand how Apptainer works: see the Apptainer [documentation](https://apptainer.org/documentation/) for more details.
-
-# Software Requirements — without Apptainer
-
-If for some reason you are not able to use Apptainer, please contact us for instructions.
