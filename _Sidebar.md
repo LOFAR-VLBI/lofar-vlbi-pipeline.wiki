@@ -1,8 +1,7 @@
 ![](images/final_logo_smaller.png)
 
   * [Home](./Home)
-  * [Automated Processing](./Automated-Processing)
-  * [Automatic direction dependent calibrator selection](./Automatic-direction-dependent-calibrator-selection)
+  ** [Pipeline philosophy](./Pipeline-philosophy)
   * [Busy weeks](./Busy-weeks)
   * [Configuration](./Configuration)
   * [LB memos](./LB-memos)
