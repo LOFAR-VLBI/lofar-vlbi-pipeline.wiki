@@ -19,7 +19,13 @@ All of the runners are available [here](https://github.com/tikk3r/flocs/tree/fed
 ```bash
 run_LINC_target_HBA.sh -d /path/to/my/data/ -c /path/to/linc/calibrator/cal_solutions.h5 -s /path/to/container.sif
 ```
-This will run the LINC Target workflow on data in `/path/to/my/data/`, using the container at `/path/to/container.sif`. If you are already in a container or don't want to use one, the `-s` flag can be ommitted.
+
+This will run the LINC Target workflow on data in `/path/to/my/data/`, using the container at `/path/to/container.sif`. If you are already in a container or don't want to use one, the `-s` flag can be ommitted. Extra options that you would normally pass to `create_ms_list.py` can be specified through the `-e` flag. These are directly passed to `create_ms_list.py`. If you want to lower the allowed fraction of unflagged data, for example, you can run
+
+```bash
+run_LINC_target_HBA.sh -d /path/to/my/data/ -c /path/to/linc/calibrator/cal_solutions.h5 -s /path/to/container.sif -e"--min_unflaggged_fraction=0.05"
+```
+
 
 ## Running LINC
 For excessive information on how to setup a LINC pipeline visit [the LINC documentation](https://linc.readthedocs.io/en/latest/index.html)
