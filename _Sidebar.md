@@ -1,24 +1,24 @@
 ![](images/final_logo_smaller.png)
 
-[Home](./Home)
-  * [Pipeline philosophy](./Pipeline-philosophy)
-**Before you begin**
-  * [Selecting a field](./selecting-a-field)
-  * [Long Baseline Calibrator Survey](./lbcs)
-  * [LoTSS coverage](./lotss)
-Help! I'm a beginner
-  * [Software and installation](./Software-and-installation)
-  * [singularity](./singularity)
-  * [Help yourself by using a queue](./batch-jobs)
-  * [Checking on your jobs](./checking-jobs)
-  * [Running the pipeline](./Running-the-pipeline)
-  * [Validating outputs](./validating-outputs)
-  * [Common gotchas and errors](./troubleshooting)
-Get me started quickly
-  * [Software and installation](./Software-and-installation)
-  * [Running the pipeline](./Running-the-pipeline)
-  * [Validating outputs](./validating-outputs)
-LBWG Documentation
+  * [Home](./Home)
+    * [Pipeline philosophy](./Pipeline-philosophy)
+  * Before you begin
+    * [Selecting a field](./selecting-a-field)
+    * [Long Baseline Calibrator Survey](./lbcs)
+    * [LoTSS coverage](./lotss)
+  * Help! I'm a beginner
+    * [Software and installation](./Software-and-installation)
+    * [singularity](./singularity)
+    * [Help yourself by using a queue](./batch-jobs)
+    * [Checking on your jobs](./checking-jobs)
+    * [Running the pipeline](./Running-the-pipeline)
+    * [Validating outputs](./validating-outputs)
+    * [Common gotchas and errors](./troubleshooting)
+  * Get me started quickly
+    * [Software and installation](./Software-and-installation)
+    * [Running the pipeline](./Running-the-pipeline)
+    * [Validating outputs](./validating-outputs)
+  * LBWG Documentation
     * [Telecon minutes](./telecon-minutes)
     * [Busy weeks](./Busy-weeks)
     * [LB memo series](./LB-memos)
