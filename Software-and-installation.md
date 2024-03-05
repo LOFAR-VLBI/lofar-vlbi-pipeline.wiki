@@ -26,7 +26,7 @@ A pre-dysco compression dataset will be around 20 TB and you will need about 50 
 
 The recommended way to run the pipeline is with singularity/apptainer. Please see the [singularity](singularity) page for more information and what you need to download.
 
-You will also need a way to run the CWL workflows, either [https://pypi.org/project/cwltool/](cwltool) or [https://pypi.org/project/toil-cwl-runner/](toil-cwl-runner). They are installable using `pip` but please see their webpages for more information. 
+You will also need a way to run the CWL workflows, either [cwltool](https://pypi.org/project/cwltool/) or [toil-cwl-runner](https://pypi.org/project/toil-cwl-runner/). They are installable using `pip` but please see their webpages for more information. 
 
 In addition, you will need the following github repostitories:
 * [https://git.astron.nl/RD/VLBI-cwl](https://git.astron.nl/RD/VLBI-cwl)
