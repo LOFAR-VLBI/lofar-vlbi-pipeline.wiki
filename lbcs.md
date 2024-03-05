@@ -4,6 +4,6 @@
 
 
 
-References: Jackson et al. 2016, A&A 595, 86 [https://arxiv.org/abs/1608.02133](arXiv link) ; Jackson et al. 2022, A&A 658, 13 [https://arxiv.org/abs/2108.07284](arXiv link)
+References: Jackson et al. 2016, A&A 595, 86 [arXiv link](https://arxiv.org/abs/1608.02133) ; Jackson et al. 2022, A&A 658, 13 [arXiv link](https://arxiv.org/abs/2108.07284)
 
 
