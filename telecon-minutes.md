@@ -1,7 +1,26 @@
-Telecons happen at 13:30 UK / 14:30 Europe on Zoom, at a cadence of once every three weeks. Please contact Leah Morabito to get added to the email list if you wish to get notifications. 
+Telecons happen at 13:30 UK / 14:30 Europe on Zoom, at a cadence of once every three weeks. Please contact Leah Morabito to get added to the email list if you wish to get notifications.
+
+## Minutes
 
 * [2024-05-16](2024-05-16)
 * [2024-04-25](2024-04-25)
 * [2024-04-04](2024-04-04)
 * [2024-03-14](2024-03-14)
 * [2024-02-22](2024-02-22)
+
+## Standing Agenda
+
+**Software updates**
+ * _pipelines:_
+ * _facetselfcal:_
+ * _lofar_helpers:_
+ * _containers:_
+
+**Polarisation**  
+
+**LoTSS reprocessing**
+
+**Technical Round Table**  
+
+**AOB**
+* date of next meeting
