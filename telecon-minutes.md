@@ -2,6 +2,7 @@ Telecons happen at 13:30 UK / 14:30 Europe on Zoom, at a cadence of once every t
 
 ## Minutes
 
+* [2024-06-13](2024-06-13)
 * [2024-05-16](2024-05-16)
 * [2024-04-25](2024-04-25)
 * [2024-04-04](2024-04-04)
