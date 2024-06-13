@@ -4,6 +4,7 @@
     * [Pipeline philosophy](./Pipeline-philosophy)
   * Before you begin
     * [Selecting a field](./selecting-a-field)
+        * [Plot Field](./Plot-Field)
     * [Long Baseline Calibrator Survey](./lbcs)
     * [LoTSS coverage](./lotss)
   * Help! I'm a beginner
