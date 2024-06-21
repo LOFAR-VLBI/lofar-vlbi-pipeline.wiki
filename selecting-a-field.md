@@ -2,7 +2,7 @@
 
 Below are some guidelines for selecting a field, before beginning any data processing. As datasets containing international stations are quite large, it is best to check that the data is suitable before downloading everything.  In the [Pipeline philosophy](Pipeline-philosophy) you can see that **Module 0: Pipeline Preparation** sits at the beginning.  This is a stand-alone python script that you can run using either the pointing centre RA, Dec (if known) or a single measurement set from your target pointing. It will check many of the items from the list of considerations below, although it cannot check data quality.
 
-**You should run the preparation step (plot_field.py) before downloading your entire dataset.**  Instructions can be found [here](here). 
+**You should run the preparation step (plot_field.py) before downloading your entire dataset.**  Instructions can be found [here](Plot-Field). 
 
 ## Considerations for International station processing:
 
