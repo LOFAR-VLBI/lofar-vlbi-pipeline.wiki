@@ -18,6 +18,13 @@ After this, it cross-matches LBCS and LoTSS information to produce the `delay_ca
 
 All of the previous radius limits and flux limits can be changed via command line options specific to your need. The defaults are chosen to align with the goals of the high-resolution reprocessing of LoTSS.
 
+The script will print some summary information to the command line. An example is shown below.
+
+```
+There are 10 delay calibrators within 1.24 degrees of the pointing centre
+There are 153.0 sources above 10.0 mJy within 1.24 degrees of the phase centre.
+Assumed averaging - nchannels: 16; time averaging: 1.0
+```
 
 ***
 
@@ -30,3 +37,21 @@ With the creation of these catalogues, the script continues by plotting a summar
 ![Standard Output](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/53266085/96924b1c-b31a-47a8-ad4c-df45b1204c3e)
 
 The plot also indicates the distance between the pointing centre and the closest potential delay calibrator. The shaded regions indicate the loss of flux with radius based on standard frequency and time averaging used in the pipeline. 
+
+If you are interested in seeing information regarding a different delay calibrator, you can simply place the calibrator of interest as the first entry in `delay_calibrators.csv` and re-run the script. It will ask you whether you intend to re-download the catalogues, if you enter `n` the plot should update with your change. 
+
+
+### Adding a Target 
+
+Depending on your science case, you may either be interested in several sources within a field or just one in particular. In the latter case, there is an option to view the relation between your target, pointing centre and the delay calibrator within the image.
+
+For example, if one runs the following: 
+
+`python3 plot_field.py --RA 38.599 --DEC 36.276 --targRA 39.2 --targDEC 36.9`
+
+Then the plot will update with the target direction
+
+![output](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/53266085/56d30726-c710-49d2-bef5-c959f181ccdd)
+
+
+ 
