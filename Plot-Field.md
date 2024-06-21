@@ -54,4 +54,16 @@ Then the plot will update with the target direction
 ![output](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/53266085/56d30726-c710-49d2-bef5-c959f181ccdd)
 
 
- 
+ *** 
+
+## VLASS Images 
+
+Using a script developed by R. Timmerman, you can now also optionally download VLASS fits cutouts and convert to `png` for inspection. This may be helpful in identifying suitable calibrators as typically the brightest but also compact sources are best for calibration.
+
+This can be done via:
+
+`python3 plot_field.py --RA 38.599 --DEC 36.276 --vlass`
+
+In this case, cutouts will be downloaded for all 8 calibrators in the `delay_calibrators.csv` file. The quick look image for the primary delay calibrator `L449628` is shown below
+
+![L449628_vlass](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/53266085/3f29fb99-223e-4eef-a55c-b7246b1d232a)
