@@ -67,3 +67,10 @@ This can be done via:
 In this case, cutouts will be downloaded for all 8 calibrators in the `delay_calibrators.csv` file. The quick look image for the primary delay calibrator `L449628` is shown below
 
 ![L449628_vlass](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/53266085/3f29fb99-223e-4eef-a55c-b7246b1d232a)
+
+The second closest calibrator the pointing centre is shown below. This source is far brighter which may make it appealing but it does show some structure in VLASS. If we select it instead, having this VLASS image can verify that our LOFAR calibration is proceeding well as we expect to observe a similar structure.
+
+![L396323_vlass](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/53266085/a399d00c-0120-47b3-a9d2-4c53dfb2a1ae)
+
+
+
