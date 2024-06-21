@@ -19,6 +19,14 @@ After this, it cross-matches LBCS and LoTSS information to produce the `delay_ca
 All of the previous radius limits and flux limits can be changed via command line options specific to your need. The defaults are chosen to align with the goals of the high-resolution reprocessing of LoTSS.
 
 
+***
+
+
 ## Standard Plot
 
 With the creation of these catalogues, the script continues by plotting a summary figure displaying information about the field, delay calibrators, bright sources and the direction of extreme sources outside the field that may affect results. 
+
+
+![Standard Output](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/53266085/96924b1c-b31a-47a8-ad4c-df45b1204c3e)
+
+The plot also indicates the distance between the pointing centre and the closest potential delay calibrator. The shaded regions indicate the loss of flux with radius based on standard frequency and time averaging used in the pipeline. 
