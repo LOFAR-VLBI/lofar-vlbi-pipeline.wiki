@@ -5,3 +5,20 @@ Below is an introduction to the `plot_field.py` script which should be run at th
 ## Running the script 
 
 The script requires a direction in which to query various catalogues. This can either provided by the `--RA` and `--DEC` command line arguments or by providing a measurement set with a phase center of your field of interest via the `--MS` argument. 
+
+I will present various options using the pointing `P038+36` from the LoTSS DR2 release.
+
+The minimal version of the script to run would be: 
+
+`python3 plot_field.py --RA 38.599 --DEC 36.276`
+
+This will download the LBCS catalogue within 1.5 degrees (`lbcs_catalogue.csv`), the LoTSS catalogue within 1.5 degrees (`lotss_catalogue.csv`) and any sources greater than 5Jy within 10 degrees (`extreme_catalogue.csv`). 
+
+After this, it cross-matches LBCS and LoTSS information to produce the `delay_calibrators.csv` file and filters all LoTSS sources within 1.24 degrees and above 10mJy for the `image_catalogue.csv`. 
+
+All of the previous radius limits and flux limits can be changed via command line options specific to your need. The defaults are chosen to align with the goals of the high-resolution reprocessing of LoTSS.
+
+
+## Standard Plot
+
+With the creation of these catalogues, the script continues by plotting a summary figure displaying information about the field, delay calibrators, bright sources and the direction of extreme sources outside the field that may affect results. 
