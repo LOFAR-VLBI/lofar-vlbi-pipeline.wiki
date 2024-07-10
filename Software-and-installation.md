@@ -18,7 +18,7 @@ If the data is [dysco compressed](https://github.com/aroffringa/dysco) ([A. Offr
 A pre-dysco compression dataset will be around 20 TB and you will need about 50 TB of available disk space.
 
 > [!Note]
-> Do not forget to check whether your data is dysco compressed!
+> Do not forget to check whether your data is dysco compressed! You can see this on the LTA by selecting Averaging Pipeline, clicking the All Dataproducts column, and looking for DyscoStorage Manager in the last column of the Interferometric Data page.
 > When you stage your data at the LTA you will get a summary of how big it will be.
 > You will need 2.5 times this size in disk space.
 
