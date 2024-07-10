@@ -10,9 +10,8 @@ __Module 0: Pipeline preparation__
 
 ***Required** before any pipeline run.*
 
-Run the [plot_field.py](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/blob/master/plot_field.py) script, which queries online databases for LotSS and LBCS to construct catalogues of sources in the field, and provides an initial graphical representation. The catalogues that this step generates are **required** for VLBI-cwl to run, so this step cannot be skipped. It will also provide a short summary of the observation parameters, to help the user understand if the data is suitable for LOFAR-VLBI processing. *This step can and should be run before downloading the data to avoid wasting time and resources on an unsuitable dataset!*
+Run the [plot_field.py](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/blob/master/plot_field.py) script using [instructions here](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Plot-Field), which queries online databases for LotSS and LBCS to construct catalogues of sources in the field, and provides an initial graphical representation. The catalogues that this step generates are **required** for VLBI-cwl to run, so this step cannot be skipped. It will also provide a short summary of the observation parameters, to help the user understand if the data is suitable for LOFAR-VLBI processing. *This step can and should be run before downloading the data to avoid wasting time and resources on an unsuitable dataset!*
 
-See the [instructions here](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Plot-Field) for how to run plot_field.
 
 __Module 1: LINC__
 
