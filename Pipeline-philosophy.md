@@ -12,7 +12,7 @@ __Module 0: Pipeline preparation__
 
 Run the [plot_field.py](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/blob/master/plot_field.py) script, which queries online databases for LotSS and LBCS to construct catalogues of sources in the field, and provides an initial graphical representation. The catalogues that this step generates are **required** for VLBI-cwl to run, so this step cannot be skipped. It will also provide a short summary of the observation parameters, to help the user understand if the data is suitable for LOFAR-VLBI processing. *This step can and should be run before downloading the data to avoid wasting time and resources on an unsuitable dataset!*
 
-The script can be run using e.g. `python3 plot_field.py --RA 100.0 --DEC 50.0` to specify the field coordinates, or `python3 plot_field.py --MS L700000_SB001_uv.MS` if you have downloaded one of the subbands, from which the field coordinates will be got. Five .csv files should be generated, which you should inspect. The `delay_calibrators.csv` file indicates the available [LBCS calibrators](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/lbcs) in the field in order of distance (=Radius) from the field centre, ideally with at least one calibrator with 'P' quality flags on all or most stations and within 0.7-0.8 degrees of the target.
+See the [instructions here](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Plot-Field) for how to run plot_field.
 
 __Module 1: LINC__
 
