@@ -5,7 +5,11 @@ Group members: Leah, Neal
 **Goal for the day:** get split-directions working with toil. 
 
 _Progress:_  
-* Neal has gotten toil-cwl-runner to work on galahad. Doing this can be quite cluster-specific, and dependent on python setup/environment (toil-cwl-runner is pip-installed)
+* Neal has gotten toil-cwl-runner to work on galahad. Doing this can be quite cluster-specific, and dependent on python setup/environment (toil-cwl-runner is pip-installed). Current kludges needed:
+> Use python3.12, will need urllib3 downgrade by pip3 to 1.26.2; conda install nodejs
+> Needs the _ddsel directories manually deleting between runs
+> Needs the vlbi-cwl.sif and node_alpine.sif copying back into the main singularity directory from the ../pull directory
+> Needs everything in real directories for the software directories, *soft links do not work*
 
 * Leah has been using Jurjen's alternative workflow `split-directions-toil.cwl` after resolving a couple issues:
   > apptainer appears to have a bug where it will accept `APPTAINERENV_PREPEND_PATH` but it is not used correctly; the env variable `SINGULARITYENV_PREPEND_PATH` _**does**_ work with apptainer and should be used instead.
