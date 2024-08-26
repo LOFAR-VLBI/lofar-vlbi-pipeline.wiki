@@ -6,7 +6,6 @@ Group members: Leah, Neal
 
 _Progress:_  
 * Neal has gotten toil-cwl-runner to work on galahad. Doing this can be quite cluster-specific, and dependent on python setup/environment (toil-cwl-runner is pip-installed). Current kludges needed:
-
 > Use python3.12, will need urllib3 downgrade by pip3 to 1.26.2; conda install nodejs
 
 > Needs the _ddsel directories manually deleting between runs
