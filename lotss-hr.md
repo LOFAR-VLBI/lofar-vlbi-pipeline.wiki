@@ -10,7 +10,7 @@ _Progress:_
 
 > Needs the _ddsel directories manually deleting between runs
 
-> Needs the vlbi-cwl.sif and node_alpine.sif copying back into the main singularity directory from the ../pull directory
+> Needs the vlbi-cwl.sif and node_alpine.sif copying back into the main singularity directory from the ../pull directory (after the first time when they are created and the pipeline crashes because they exist)
 
 > Needs everything in real directories for the software directories, *soft links do not work*
 
