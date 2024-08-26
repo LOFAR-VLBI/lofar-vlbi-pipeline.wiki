@@ -13,5 +13,7 @@ Monday: tidied raw offsets into field by rejecting outliers and taking exponenti
 
 Working on deriving absolute astrometric accuracy from this....
 
+(preliminary 65mas - cf x2 larger in paper)
+
 
 
