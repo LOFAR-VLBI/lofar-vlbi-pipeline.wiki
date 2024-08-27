@@ -6,13 +6,13 @@ Group members: Leah, Neal
 
 _Progress:_  
 * Neal has got toil-cwl-runner to work on galahad. Doing this can be quite cluster-specific, and dependent on python setup/environment (toil-cwl-runner is pip-installed). Current kludges needed on galahad:
-> Use python3.12 and set it up in an environment; will need urllib3 downgrade by pip3 to 1.26.6; conda install nodejs
+  > Use python3.12 and set it up in an environment; will need urllib3 downgrade by pip3 to 1.26.6; conda install nodejs
 
-> Needs the _ddsel directories manually deleting between runs
+  > Needs the _ddsel directories manually deleting between runs
 
-> Needs the vlbi-cwl.sif and node_alpine.sif copying back into the main singularity directory from the ../pull directory (after the first time when they are created and the pipeline crashes because they exist)
+  > Needs the vlbi-cwl.sif and node_alpine.sif copying back into the main singularity directory from the ../pull directory (after the first time when they are created and the pipeline crashes because they exist)
 
-> Needs everything in real directories for the software directories, *soft links do not work*
+  > Needs everything in real directories for the software directories, *soft links do not work*
 
 * Leah has been using Jurjen's alternative workflow `split-directions-toil.cwl` after resolving a couple issues:
   > apptainer appears to have a bug where it will accept `APPTAINERENV_PREPEND_PATH` but it is not used correctly; the env variable `SINGULARITYENV_PREPEND_PATH` _**does**_ work with apptainer and should be used instead.
