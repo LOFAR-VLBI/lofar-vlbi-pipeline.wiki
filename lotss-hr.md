@@ -37,3 +37,6 @@ _Progress:_
 
 **Goal for the day:** have some directions for a field ... 
 
+* testing of 2 directions on cosma (to make sure no more toil or path surprises) 
+
+* converting automated processing to use toil all the way through
