@@ -1,4 +1,4 @@
-[./Debugging](https://github.com/lmorabit/LOFAR-VLBI-wiki/wiki/Debugging): error troubleshooting.
+[./Debugging](Debugging): error troubleshooting.
 
 Group members:
 
