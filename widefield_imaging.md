@@ -18,4 +18,6 @@ Before we implemented the code into CWL, we made some updates that gave signific
 
 One of the main challenges for running the CWL workflow is using the scratch nodes to do the predict of the facets. This is important, as you need otherwise to copy the full data 30 times to the Share storage on your cluster (which could go up to ~120 TB for 1 observation). Using scratch space, we also increase the speed of the prediction step.
 
+With Duncan from Surf we are also profiling the predict with wsclean, such that we can investigate if there are speedups that can be made within wsclean as well.
+
 
