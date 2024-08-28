@@ -30,6 +30,10 @@ We **_strongly_** recommend that you read all of the documentation before starti
 
 ***
 
+## Help sections - FAQs
+
+* [Toil tips and tricks](toil-tips)
+
 ### Long Baseline Working Group Documentation
 
 * [Telecon minutes](telecon-minutes)
