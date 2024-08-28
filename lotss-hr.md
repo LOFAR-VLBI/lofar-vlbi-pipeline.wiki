@@ -24,3 +24,16 @@ _Progress:_
   > also needed to include lofar_helpers path in the `create_ms_list.py` run
 
 * There is now a python script which can be incorporated into the monitor script which splits the `image_catalogue.csv` file into chunks of 10 and submits one split-directions-toil job per chunk; this is done as an array job and is being tested with a limit of 2 array jobs at a time.
+
+# Tuesday
+
+* Progressing on getting chunked split-directions to run with toil. Troubleshooting but both Leah and Neal had runs started by the end of the day. 
+
+* Testing of python chunking to create array jobs successful on both cosma and galahad.
+
+* RuntimeError checking implemented for collect_solutions in automated processing script. 
+
+# Wednesday
+
+**Goal for the day:** have some directions for a field ... 
+
