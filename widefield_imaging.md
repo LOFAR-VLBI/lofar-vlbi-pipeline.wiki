@@ -1,4 +1,4 @@
-Group members: Jurjen de Jong, Emmy Escott, and Frits (sometimes),
+Group members: Jurjen de Jong, Emmy Escott, (Frits and Duncan)
 
 The main goal for this week was to create a CWL wide-field imaging workflow that creates separate measurement sets for each facet. The workflow needs to be able to run on an(y) HPC cluster with Toil. The workflow uses 1.2" model images, merged direction-dependent solutions, and direction-independent corrected measurement sets to subtract sources outside each facet. The final output are measurement sets for each facet, ready to image at any desired resolution. The full procedure is explained in detail in Section 4 from [de Jong et al. (2024)](https://arxiv.org/pdf/2407.13247) and is summarized in the following workflow diagram:
 
