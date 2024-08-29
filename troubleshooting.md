@@ -1,6 +1,8 @@
 # Overview
 This page contains some of the most common errors you'll encounter during your pipeline runs.
 
+* If you encounter the `Workflow cannot make any more progress` error that probably means your run was abruptly stopped ex. queue ran out of time.
+
 ## LINC errors
 
 ### calibrator
