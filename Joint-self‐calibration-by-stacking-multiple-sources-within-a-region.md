@@ -13,3 +13,8 @@
 
 ### Stacking three nearby sources
 ![Screenshot from 2024-08-29 10-56-08](https://github.com/user-attachments/assets/cd61eaca-d879-474f-b132-dea812f140d7)
+
+## Image plane comparison
+|Before|After|
+|--|--|
+|![image](https://github.com/user-attachments/assets/5d699435-c23d-434e-9e94-6686ea1ab211)|![image](https://github.com/user-attachments/assets/33f80156-759c-464c-a792-5d8f05ae8ad6)|
