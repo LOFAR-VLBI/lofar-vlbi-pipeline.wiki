@@ -13,7 +13,7 @@ Monday: tidied raw offsets into field by rejecting outliers and taking exponenti
 
 Working on deriving absolute astrometric accuracy from this....
 
-Results are here in draft form: https://github.com/LOFAR-VLBI/lofar-lb-memos/memo32.pdf
+Results are here in draft form: https://github.com/LOFAR-VLBI/lofar-lb-memos/blob/master/memo32.pdf
 
 
 
