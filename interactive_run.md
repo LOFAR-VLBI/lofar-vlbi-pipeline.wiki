@@ -8,8 +8,10 @@ If you are using **Torque job** scheduler you can start an interactive session b
 
 qsub -I -queue [queue_name] -l nodes=1:ppn=64 
 
-If the requested resources are available, you will be allocated a node. 
-
 If you are using **Slurm job** scheduler you can start an interactive session by requesting a single node with 64 cores:
 
 srun --ntasks=1 --cpus-per-task=64 --partition=[partition_name] --pty bash
+
+If the requested resources are available, you will be allocated a node. 
+
+Now you can change the working directory to start the processing. The following example 
