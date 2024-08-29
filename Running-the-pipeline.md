@@ -65,8 +65,26 @@ There are five directories/paths needs defining:
 **OUTPUT_DIR** = the data products produced by the pipeline will be saved  <br>
 **LOG_DIR** = the logfiles will be saved 
 
+```
+#!/usr/bin/bash
 
-In the ${INSTALL_DIR}/vlbi directory you will see workflows and subworkflows folders that contain pipeline tools. To find out more about each subworkflow and its steps please visit: [VLBI-cwl home page](https://git.astron.nl/RD/VLBI-cwl/-/wikis/home). 
+# Set the installation directory
+export INSTALL_DIR=/path/to/your/pipeline
+
+# Set the input directory
+export INPUT_DIR=/path/to/your/dataset
+
+# Set the working directory (to be created by you)
+export WORK_DIR=/path/to/your/working/directory
+
+# Set the output directory (to be created by you)
+export OUTPUT_DIR=/path/to/your/output/directory
+
+# Set the log directory (to be created by you)
+export LOG_DIR=/beegfs/lofar/ggu/triple/logs/ 
+```
+
+In the ${INSTALL_DIR}/VLBI-cwl directory you will see workflows and subworkflows folders that contain pipeline tools. To find out more about each subworkflow and its steps please visit: [VLBI-cwl home page](https://git.astron.nl/RD/VLBI-cwl/-/wikis/home). 
 
 The workflows expect to read ```input.yaml``` files which contain information about your dataset, calibration solution files etc. These can be generated using generate_input.sh file (it can be found in the pipeline directory: INSTALL_DIR/vlbi/scripts folder) which takes only 2 arguments: INPUT_DIR and INSTALL_DIR. It can be run in the following way:
 
