@@ -8,7 +8,7 @@ Before starting an interactive session, it will be beneficial to start a termina
     - `Ctrl+a Ctrl+d`     Detach the screen session from a terminal.
     - `screen -ls`        List all the screen sessions.
     - `screen -r name`    Reattach the required session again.
-    - `screen -h`         explores various commands inside the screen.
+    - `screen -h`         Explores various commands inside the screen.
     
 2. Tmux session (alternative to screen with additional features and a more flexible configuration)
     - Visit: [refer here](https://www.themoderncoder.com/simple-tmux-cheatsheet/)
