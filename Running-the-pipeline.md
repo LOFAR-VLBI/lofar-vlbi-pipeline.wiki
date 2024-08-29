@@ -40,9 +40,6 @@ NEEDS TO BE UPDATED: EXAMPLE GOOD AND BAD SOLUTIONS FOR LINC-CAL and LINC-TARGET
 
 ## Running the LOFAR-VLBI pipeline
 
-### Module 0: pipeline preparation
-
-Minimum standard:
 There are two main workflows: 
 
  - **delay calibration**  which 
@@ -56,6 +53,9 @@ There are two main workflows:
      - applies delay calibrator solutions.
      - (optionally) performs self-calibration on the target directions.
 
+### Module 0: pipeline preparation
+
+**To run the pipeline according to a minimum standard** \\
 
 In the ${INSTALL_DIR}/vlbi directory you will see workflows and subworkflows folders that contain pipeline tools. To find out more about each subworkflow and its steps please visit: [VLBI-cwl home page](https://git.astron.nl/RD/VLBI-cwl/-/wikis/home). \\
 
