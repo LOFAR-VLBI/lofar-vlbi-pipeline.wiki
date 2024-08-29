@@ -42,6 +42,34 @@ NEEDS TO BE UPDATED: EXAMPLE GOOD AND BAD SOLUTIONS FOR LINC-CAL and LINC-TARGET
 
 ### Module 0: pipeline preparation
 
+Minimum standard:
+There are two main workflows: 
+
+ - **delay calibration**  which 
+    - applies LINC solutions to target data,
+    - reduces the total dataset,
+    - creates a MeasurementSet with data phase-shifted to a given delay calibrator,
+    - performs the direction independent calibration of the international antenna array based in this phase-shifted data.
+
+ - **split direction**  which
+     - splits MeasurementSet formatted data into various target directions.
+     - applies delay calibrator solutions.
+     - (optionally) performs self-calibration on the target directions.
+
+
+In the ${INSTALL_DIR}/vlbi directory you will see workflows and subworkflows folders that contain pipeline tools. To find out more about each subworkflow and its steps please visit: [VLBI-cwl home page](https://git.astron.nl/RD/VLBI-cwl/-/wikis/home). \\
+
+The workflows expect to read ```input.yaml``` files which contain information about your dataset, calibration solution files etc. These can be generated using generate_input.sh file (it can be found in the pipeline directory: INSTALL_DIR/vlbi/scripts folder) which takes only 2 arguments: INPUT_DIR and INSTALL_DIR. It can be run in the following way:
+
+```
+bash ${INSTALL_DIR}/vlbi/scripts/generate_input.sh ${INPUT_DIR} ${INSTALL_DIR}
+```
+
+This will generate ```input.yaml``` file that will be saved in the current working directory (*so be aware where you run this script*). \\
+
+
+
+
 ### Module 1 .... 
 
 Before running the pipeline, you should check:
