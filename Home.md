@@ -16,6 +16,7 @@ We **_strongly_** recommend that you read all of the documentation before starti
 
 * [Software and installation](Software-and-installation)
 * [Getting started with singularity/apptainer](singularity)
+* [Running jobs on an interactive session](interactive run)
 * [Help yourself by using a queue](batch-jobs)
 * [Checking on your jobs](checking-jobs)
 * [Running the pipeline](Running-the-pipeline)
