@@ -116,3 +116,9 @@ The name of the file must be delay_calibrators.csv and the following comma separ
 Source_id,RA,DEC
 ```
 By default, the pipeline will have processed the first entry in the catalogue, which is sorted by increasing distance from the phase centre. If you wish to try the next source, simply delete the first entry and restart the pipeline after modifying the statefile / removing the delay_solve directory as described above.
+
+## Testing
+### Subbands
+Running over a full data set takes a significant amount of time. If you are adjusting some settings and testing then it is beneficial to run a subset of measurement sets. To do this, copy some measurement sets into a new data directory and call in the new data directory. There should be about a minimum of 10 measurement sets to ensure all stages work properly.
+
+To check that the run has got the correct measurement subset, you can look at the `mslist_VLBI_delay_calibration.json` where it should only list the measurement sets you have copied into your new directory.
