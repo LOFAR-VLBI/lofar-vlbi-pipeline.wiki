@@ -15,7 +15,7 @@ Before starting an interactive session, it will be beneficial to start a termina
 
 
 Requesting an interactive session will vary depending on the high-performance computing (HPC) cluster you are using, so be sure to find out how to do this on your specific cluster.
-Here is the example for Torque system and Slurm system:
+Here is the example for the Torque system and Slurm system:
 
 1. Torque system
     - If you are using Torque job scheduler you can start an interactive session by requesting a single node with 64 cores:\
@@ -23,5 +23,5 @@ Here is the example for Torque system and Slurm system:
     - If the requested resources are available, you will be allocated a node. 
     
 2. Slurm system
-    - If you are using **Slurm job** scheduler you can start an interactive session by requesting a single node with 64 cores:\
+    - If you are using Slurm job scheduler you can start an interactive session by requesting a single node with 64 cores:\
       `srun --ntasks=1 --cpus-per-task=64 --partition=[partition_name] --pty bash`
