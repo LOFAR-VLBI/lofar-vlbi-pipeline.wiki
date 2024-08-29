@@ -24,4 +24,4 @@ With Duncan from Surf we are also profiling the predict with wsclean, such that 
 * Confirm that the new workflow gives the desired output, using ELAIS-N1 data on Spider.
 * Run the new workflow with Bootes data on Cosma on 1 subband.
 * Run the new workflow on the full Bootes dataset.
-* Create a CWL workflow for imaging after splitting out the measurement sets.
+* Create a CWL workflow for imaging after splitting out the measurement sets (we already have the Python scripts for this from de Jong et al. 2024).
