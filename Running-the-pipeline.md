@@ -61,11 +61,9 @@ In the ${INSTALL_DIR}/vlbi directory you will see workflows and subworkflows fol
 
 The workflows expect to read ```input.yaml``` files which contain information about your dataset, calibration solution files etc. These can be generated using generate_input.sh file (it can be found in the pipeline directory: INSTALL_DIR/vlbi/scripts folder) which takes only 2 arguments: INPUT_DIR and INSTALL_DIR. It can be run in the following way:
 
-```
-bash ${INSTALL_DIR}/vlbi/scripts/generate_input.sh ${INPUT_DIR} ${INSTALL_DIR}
-```
+`bash ${INSTALL_DIR}/vlbi/scripts/generate_input.sh ${INPUT_DIR} ${INSTALL_DIR}`
 
-This will generate ```input.yaml``` file that will be saved in the current working directory.
+This will generate `input.yaml` file that will be saved in the current working directory.
 
 
 
