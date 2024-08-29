@@ -4,7 +4,7 @@ Before starting an interactive session, it will be beneficial to start a termina
 
 - Screen session
     - `screen`            Start a screen session. 
-    - `screen -s my_name` When starting a new screen session, you can assign it a name to easily identify it later.
+    - `screen -S my_name` When starting a new screen session, you can assign it a name to easily identify it later.
     - `Ctrl+a Ctrl+d`     Detach the screen session from a terminal.
     - `screen -ls`        List all the screen sessions.
     - `screen -r name`    Reattach the required session again.
