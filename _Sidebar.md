@@ -10,6 +10,7 @@
   * Help! I'm a beginner
     * [Software and installation](./Software-and-installation)
     * [singularity](./singularity)
+    * [interactive_run](./interactive_run)
     * [Help yourself by using a queue](./batch-jobs)
     * [Checking on your jobs](./checking-jobs)
     * [Running the pipeline](./Running-the-pipeline)
