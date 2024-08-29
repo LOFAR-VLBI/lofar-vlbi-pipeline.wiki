@@ -57,7 +57,7 @@ There are two main workflows:
 
 **To run the pipeline according to a minimum standard**
 
-In the ${INSTALL_DIR}/vlbi directory you will see workflows and subworkflows folders that contain pipeline tools. To find out more about each subworkflow and its steps please visit: [VLBI-cwl home page](https://git.astron.nl/RD/VLBI-cwl/-/wikis/home). \\
+In the ${INSTALL_DIR}/vlbi directory you will see workflows and subworkflows folders that contain pipeline tools. To find out more about each subworkflow and its steps please visit: [VLBI-cwl home page](https://git.astron.nl/RD/VLBI-cwl/-/wikis/home). 
 
 The workflows expect to read ```input.yaml``` files which contain information about your dataset, calibration solution files etc. These can be generated using generate_input.sh file (it can be found in the pipeline directory: INSTALL_DIR/vlbi/scripts folder) which takes only 2 arguments: INPUT_DIR and INSTALL_DIR. It can be run in the following way:
 
@@ -65,7 +65,7 @@ The workflows expect to read ```input.yaml``` files which contain information ab
 bash ${INSTALL_DIR}/vlbi/scripts/generate_input.sh ${INPUT_DIR} ${INSTALL_DIR}
 ```
 
-This will generate ```input.yaml``` file that will be saved in the current working directory (*so be aware where you run this script*). \\
+This will generate ```input.yaml``` file that will be saved in the current working directory.
 
 
 
