@@ -106,7 +106,9 @@ Before running the pipeline, you should check:
 If you find that the delay calibrator selected by the pipeline is not adequate, or you wish to try a different LBCS source, you can do this with a little manual input.
 
 Next, you need to modify (or insert) the delay_calibrators.csv file, which can be found in the results directory of your runtime directory. It is also possible to point to this file with 
-`-e"--delay_calibrator={PATH TO FILE}/delay_calibrators.csv"` 
+```
+-e"--delay_calibrator={PATH TO FILE}/delay_calibrators.csv"
+``` 
 when running delay calibration, which ensures your correct delay_calibrators.csv is used even if `plot_field.py` is run within `VLBI-cwl`.
 
 The name of the file must be delay_calibrators.csv and the following comma separated values, including the header, are required:
