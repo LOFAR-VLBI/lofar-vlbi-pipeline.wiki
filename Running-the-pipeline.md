@@ -36,6 +36,8 @@ For excessive information on how to setup a LINC pipeline visit [the LINC docume
 
 ### Assessment of LINC output
 
+The LINC-CAL output consists of the solution file and inspection plots.
+
 NEEDS TO BE UPDATED: EXAMPLE GOOD AND BAD SOLUTIONS FOR LINC-CAL and LINC-TARGET. INFORMATION FROM FLAGGING LOG. 
 
 ## Running the LOFAR-VLBI pipeline
