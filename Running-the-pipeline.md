@@ -55,7 +55,7 @@ There are two main workflows:
 
 ### Module 0: pipeline preparation
 
-**To run the pipeline according to a minimum standard** \\
+**To run the pipeline according to a minimum standard**
 
 In the ${INSTALL_DIR}/vlbi directory you will see workflows and subworkflows folders that contain pipeline tools. To find out more about each subworkflow and its steps please visit: [VLBI-cwl home page](https://git.astron.nl/RD/VLBI-cwl/-/wikis/home). \\
 
