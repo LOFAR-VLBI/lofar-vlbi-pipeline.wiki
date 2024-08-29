@@ -33,7 +33,3 @@ Below are some guidelines for selecting a field, before beginning any data proce
 
 As an example, a good field will have: the target within ~ 1° from the pointing centre, an LBCS calibrator < 0.5 degrees from your target, no bright (> 1 Jy) sources within ~ 1°, reasonable to good ionospheric conditions, with 16 channels/subband and 1 second time resolution.
 If your data is averaged more than this, you may run into problems.
-
-## Creating your own Delay Calibrator table
-
-If you are not happy with the selected calibrator from `plot_field.py`, you can generate your own `delay_calibrator.csv` for use within the pipeline. The two catalogue servers to check are [LBCS catalogue server](https://lofar-surveys.org/lbcs.html) and [LoTSS catalogue server](https://vo.astron.nl/lofartier1/lofartier1.xml/cone/form). Results can be added to `delay_calibrator.csv` with your first choice calibrator at the top. The only required fields for `VLBI-cwl` are *Source_ID*, *RA* and *DEC*. The new calibrator table will need to be explicitly pointed to when running `VLBI-cwl`.
