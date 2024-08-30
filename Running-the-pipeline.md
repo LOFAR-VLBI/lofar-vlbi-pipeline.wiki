@@ -55,9 +55,10 @@ There are two main workflows:
      - applies delay calibrator solutions.
      - (optionally) performs self-calibration on the target directions.
 
-### Module 0: pipeline preparation
 
-<u>**To run the pipeline according to a minimum standard**<u>
+## <u>**1. To run the pipeline according to a minimum standard**<u>
+
+### Module 0: pipeline preparation
 
 There are five directories/paths needs defining:
 
