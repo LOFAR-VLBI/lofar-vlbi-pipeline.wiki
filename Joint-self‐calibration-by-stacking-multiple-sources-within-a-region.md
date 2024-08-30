@@ -15,6 +15,12 @@
 ![Screenshot from 2024-08-29 10-56-08](https://github.com/user-attachments/assets/cd61eaca-d879-474f-b132-dea812f140d7)
 
 ## Image plane comparison
-|Before|After|
-|--|--|
-|![image](https://github.com/user-attachments/assets/5d699435-c23d-434e-9e94-6686ea1ab211)|![image](https://github.com/user-attachments/assets/33f80156-759c-464c-a792-5d8f05ae8ad6)|
+### Original
+![Screenshot from 2024-08-30 11-57-12](https://github.com/user-attachments/assets/ca354169-b6ee-441f-a944-0f4c4a1833fb)
+
+
+### dTEC
+![Screenshot from 2024-08-30 11-57-34](https://github.com/user-attachments/assets/f147cfc7-76f2-42b6-bfc4-4ccc419f286d)
+
+### dTEC + amp
+![Screenshot from 2024-08-30 11-58-20](https://github.com/user-attachments/assets/6f380d28-46ea-43cb-bf9b-573288843cfc)
