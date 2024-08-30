@@ -23,6 +23,6 @@ Online meeting with Matthijs and all the group members to review the changes, id
 
 To successively update and fill Wiki contents.
 
-Suggest an example dataset for training.
-
 Some parts of the wiki still need to be written/completed/updated and possibly [running the pipeline](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Running-the-pipeline) broken down into separate pages.
+
+Suggest an example dataset for training.
