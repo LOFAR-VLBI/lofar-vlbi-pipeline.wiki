@@ -14,7 +14,7 @@ Documentation has been reviewed within different parts of the wiki which include
 * [Interactive Jobs]()
 * [Running the pipeline](../Running-the-pipeline)
 * [Troubleshooting](../troubleshooting)
-* [Downloading your data](../download)
+* [Downloading your data](./download)
 
 
 
