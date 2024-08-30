@@ -11,7 +11,7 @@ We **_strongly_** recommend that you read all of the documentation before starti
 * [Selecting a field](selecting-a-field)
 * [Long Baseline Calibrator Survey](lbcs)
 * [LoTSS coverage](lotss)
-* [Download the data](download)
+* [Download your data](download)
 
 ## Help! I've never run a LOFAR pipeline
 
