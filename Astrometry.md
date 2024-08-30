@@ -57,7 +57,7 @@ Memo write-up finalised and Astrometry wiki page updated.
 - Use catalogues from LoTSS-HR imaging to conduct the same analysis - should have a good enough sample of sources soon
 - Think about how to fold something to assess and possibly correct for astrometry into pipeline
 
-A more detailed write-up of the methods and results is uploaded here in draft form: https://github.com/LOFAR-VLBI/lofar-lb-memos/blob/master/memo32.pdf
+A more detailed write-up of the methods and results is uploaded here in draft form: https://github.com/LOFAR-VLBI/lofar-lb-memos/blob/2044d21c967b96141fdd629bd8eda9721735a8e5/memo32.pdf
 
 
 
