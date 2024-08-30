@@ -135,7 +135,7 @@ Prior to being able to confirm whether or not the detection of fringes on the LO
 
 Each observation is stored in `HDF5` files with voltages split across 4 files per subband. `S0, S1, S2, S3` correspond to `X_real, X_imag, Y_real, Y_imag` respectively. The `.h5` files each have a corresponding `.raw` file which contains the data. Annoyingly, one needs to be in the same directory as the `.raw` file in order to open it using the `h5py` package. 
 
-The data can be read in relatiively easily using functions like the following:
+The data can be read in relatively easily using functions like the following:
 
 ```python
 
@@ -168,7 +168,7 @@ def get_complex(S0, S1):
 
 ## Cross-correlation
 
-The cross-correlation approaches we took so far seemed to be unsuccesful. We are not sure whether this is due to geometric time delay or phase frequency changes that we are not controlling for. 
+The cross-correlation approaches we took so far seemed to be unsuccessful. We are not sure whether this is due to geometric time delay or phase frequency changes that we are not controlling for. 
 
 At this point the data has the form of a 2-d array of complex floats with dimensions `n_samples x n_channels`. I tried correlating channel by channel through several different approaches.
 
@@ -224,17 +224,18 @@ def FX_cross_correlation(data1, data2):
 
 None of these functions seemed to produce adequate results. The first three required downsampling afterwards and the final approach includes downsampling as part of the process. 
 
-In every case, the processing of two-minutes from one subbband took between 1 and 2 minutes. Processing time is not a major issue. 
+In every case, the processing of two-minutes from one subband took between 1 and 2 minutes. Processing time is not a major issue. 
 
 ## Results
 
 The best results for a correlation between Poland and Latvia stations are shown below. 
 
-![XX Phase plot](/images/XX_phases_image.png)
 
-![XX Ampltiude plot](/images/XX_amplitudes_image.png)
+![XX_amplitudes_image](https://github.com/user-attachments/assets/2f2bbe0c-f31f-4d87-a8a4-b6989d95830f)
+![XX_phases_image](https://github.com/user-attachments/assets/2dd67ab4-ce8c-446b-a0fc-6b1b1f5aad10)
 
-There is clearly some sort of signal here but it does not move smoothly with fequency or time so there is definitely something wrong.
+
+There is clearly some sort of signal here but it does not move smoothly with frequency or time so there is definitely something wrong.
 
 
 # Conclusions and future outlook
