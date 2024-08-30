@@ -1,8 +1,7 @@
 ## 1. RM Tests
 * OJ287 is known to be polarised in radio frequencies, particularly [in the MHz regime](https://academic.oup.com/mnras/article/527/1/672/7320322). To check for the polarised signal in LOFAR data, we want to look at the Faraday Dispersion Function after running RM synthesis. Real polarized emission should show up as a peak near the mean RM, which for OJ287, is [~30 rad/m^2](http://cutouts.cirada.ca/rmcutout/). Additionally, diagnostic plots like Q vs U can help identify and understand any potential leakages.
 
-* 
-
+* For setting up RM-Tools and sanity check, running on small frequency range (120 MHz -> 126 MHz) split into 60 channels on output data of LINC pipeline.
 
 
 ### Tests for OJ287, LINC output, small frequency range:
