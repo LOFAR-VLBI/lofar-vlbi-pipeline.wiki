@@ -5,8 +5,8 @@ Matthijs, Aleksandra, Tom, Sagar, Marcin, Gulay, Mateusz
 * Run and Test the VLBI pipeline on new data
 * Review the documentation
 
-## Processing 
-
+## Processing & Testing 
+Testing VLBI-cwl on different clusters and on different data. 
 
 ## Documentation
 
