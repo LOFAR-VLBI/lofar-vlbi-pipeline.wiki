@@ -19,9 +19,9 @@ Documentation has been reviewed and written within different parts of the wiki w
 
 ## Future Plans
 
-Online meeting with Matthijs and all the group members to review the changes, identify the needs, discuss how to proceed.
+Finishing the pipeline runs.
 
-To successively update and fill Wiki contents.
+Online meeting with Matthijs and all the group members to review the changes, identify the needs, discuss how to proceed and to successively update and fill Wiki contents.
 
 Some parts of the wiki still need to be written/completed/updated and possibly [running the pipeline](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Running-the-pipeline) broken down into separate pages.
 
