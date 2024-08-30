@@ -1,4 +1,4 @@
-Group members: Jurjen de Jong, Emmy Escott, (Frits and Duncan)
+Group members: Jurjen de Jong, Emmy Escott, (Frits)
 
 The main goal for this week was to create a CWL wide-field imaging workflow that creates separate measurement sets for each facet after obtaining direction-dependent calibration solutions and after imaging at 1.2" resolution. The CWL workflow allows us to significantly reduce the needed wall-time for the final facet-imaging at sub-arcsecond resolutions, by parallelizing jobs over sub-bands and facets on an(y) HPC cluster with Toil. The workflow uses as input 1.2" model images, merged direction-dependent solutions, and direction-independent corrected measurement sets. The final output products are measurement sets for each facet, ready to image at any desired resolution. The full procedure is explained in detail in Section 4 in [de Jong et al. (2024)](https://arxiv.org/pdf/2407.13247) and is summarized in the following workflow diagram:
 
