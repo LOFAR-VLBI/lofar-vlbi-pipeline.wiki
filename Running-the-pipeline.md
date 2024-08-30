@@ -36,7 +36,13 @@ For excessive information on how to setup a LINC pipeline visit [the LINC docume
 
 ### Assessment of LINC output
 
-The LINC-CAL output consists of the solution file and inspection plots.
+The LINC-CAL/TARGET output consists of the solution file and inspection plots.
+
+Phase solution plot.
+
+
+
+Amplitude solution plot.
 
 NEEDS TO BE UPDATED: EXAMPLE GOOD AND BAD SOLUTIONS FOR LINC-CAL and LINC-TARGET. INFORMATION FROM FLAGGING LOG. 
 
@@ -103,11 +109,6 @@ This will generate `input.yaml` file that will be saved in the current working d
 Before running the pipeline, you should check:
 
 * If there are any bad stations flagged by LINC Target (or identified from LINC Target as needing to be flagged). FRITS TO UPDATE `create_ms_list.py` has the `XXXX` flag to do this.
-
-
-
-
-
 
 ## Trying a different Delay Calibrator
 
