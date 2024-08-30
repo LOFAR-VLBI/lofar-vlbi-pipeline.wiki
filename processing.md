@@ -1,3 +1,10 @@
+## Group Members
+Matthijs, Aleksandra, Tom, Sagar, Marcin, Gulay, Mateusz
+
+## Aims 
+* Run and Test the VLBI pipeline on new data
+* Review the documentation
+
 ## Processing 
 
 
