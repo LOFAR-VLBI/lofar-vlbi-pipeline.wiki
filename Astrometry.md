@@ -24,7 +24,9 @@ Now accounting for cos(DEC) factor, ELAIS-N1 median astrometric offset estimated
 <img width="484" alt="Screenshot 2024-08-30 at 09 27 22" src="https://github.com/user-attachments/assets/6bd2805f-8726-42ce-ab08-1a280791954f">
 
 
-First estimate of median offset for Lockman Hole field at ~100-110 mas, but further checks needed.
+First estimate of median offset for Lockman Hole field at ~100-110 mas, but further checks needed. Initial field plots shown below.
+
+
 
 
 # Thursday
@@ -38,6 +40,10 @@ First version of memo write-up done.
 
 Memo write-up finalised and Astrometry wiki page updated.
 
+# Future plans
+
+- Look into any remaining potential issues that could affect astrometric accuracy that are not yet accounted for
+- Use catalogues from LoTSS-HR imaging to conduct the same analysis - should have a good enough sample of sources soon
 
 A more detailed write-up of the methods and results is uploaded here in draft form: https://github.com/LOFAR-VLBI/lofar-lb-memos/blob/master/memo32.pdf
 
