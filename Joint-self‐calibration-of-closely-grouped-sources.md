@@ -26,6 +26,14 @@ Here we compare the dTEC solutions derived for the top source in the previous ta
 ![Screenshot from 2024-08-29 10-56-08](https://github.com/user-attachments/assets/cd61eaca-d879-474f-b132-dea812f140d7)
 
 ## Image plane comparison
+These are the image after the final iteration of joint self-calibration.
+| Source 1 | Source 2 | Source 3 |
+|--|--|--|
+|![image_008_stack00](https://github.com/user-attachments/assets/5627f581-8dc0-4b2a-8eba-14745cd9b423)|![image_008_stack01](https://github.com/user-attachments/assets/2bb1c2c4-8b4a-43a0-aaac-a3197b57085b)|![image_008_stack02](https://github.com/user-attachments/assets/5cfd7850-6afc-455e-be94-c133321d9661)|
+
+## Facet comparison
+Here we apply the joint self-calibration solutions to the facet region and compare it to the previous image using only the solutions from the self-calibration on source 1.
+
 ### Original
 ![Screenshot from 2024-08-30 11-57-12](https://github.com/user-attachments/assets/ca354169-b6ee-441f-a944-0f4c4a1833fb)
 
