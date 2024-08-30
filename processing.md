@@ -2,3 +2,11 @@
 
 
 ## Documentation
+
+Documentation has been reviewed within different parts of the wiki which include:
+
+
+
+## Future Plans
+
+Some parts of the wiki still need to be written and possibly [running the pipeline](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Running-the-pipeline) broken down into separate pages.
