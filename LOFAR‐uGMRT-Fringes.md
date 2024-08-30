@@ -268,10 +268,17 @@ The best results for a correlation between Poland and Latvia stations are shown 
 
 ![amplitudes_image](https://github.com/user-attachments/assets/a0a98dc9-11fa-44ba-a933-b93b6ea2c940)
 
-
-
 There is clearly some sort of signal here but it does not move smoothly with frequency or time so there is definitely something wrong.
 
+Additionally, FFTing the resulting visibilities does not result in any peak being revealed in delay/rate.
+
+![vis_fft](https://github.com/user-attachments/assets/d8da8385-f576-4461-9602-a0a842f0bb65)
 
 # Conclusions and future outlook
 
+We consider two possibilities to be realistic:
+
+* Our code is functional but the signal on 3C 48 is too weak to clearly show above the noise
+* The code is defective, resulting in the fringes not appearing even though they should
+
+We will continue to work on this in the near future along with our collaborators to further investigate the issues we run into and hope to then be able to move on to confirm the detection of fringes on the LOFAR-uGMRT baseline.
