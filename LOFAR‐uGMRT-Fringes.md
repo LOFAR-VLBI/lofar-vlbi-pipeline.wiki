@@ -252,6 +252,14 @@ def geometric_delay(ants, time, duration, ra, dec, int_time):
     return delays
 ```
 
+This results in the following delays for our 3C 48 observation:
+
+![image](https://github.com/user-attachments/assets/2917fbaa-3df4-44ff-855c-e3dbde5b73c5)
+
+Additionally, we simulated a full 24-hour run for comparison:
+
+![image](https://github.com/user-attachments/assets/59e9f928-ba4f-4a0a-9b68-68edafb3bdb5)
+
 ## Results
 
 The best results for a correlation between Poland and Latvia stations are shown below. 
