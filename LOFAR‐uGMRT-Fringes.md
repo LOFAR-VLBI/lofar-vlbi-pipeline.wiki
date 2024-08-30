@@ -166,6 +166,45 @@ def get_complex(S0, S1):
     return S0 + 1j * S1
 ```
 
+## Geometric delays
+
+The geometric delays between stations are determined using the [PyCALC11](https://github.com/aelanman/pycalc11) package.
+
+```python
+from pycalc11 import Calc
+from astropy import coordinates as c
+from astropy import units as u
+from astropy.time import Time, TimeDelta
+
+def geometric_delay(ants, time, duration, ra, dec, int_time):
+    start_time = Time(time, format="isot", scale='utc')
+    duration_min = duration/60
+
+    site_locs = [c.EarthLocation.from_geocentric(*nm, unit=u.m) for nm in ants.values()]
+    
+    source_coords = c.SkyCoord(ra=[ra], dec=[dec], unit='deg', frame='icrs')
+    
+    ci = Calc(station_names=list(ants.keys()), station_coords=site_locs, source_coords=source_coords, start_time=start_time, duration_min=duration_min)
+    
+    ci.run_driver()
+    
+    sample_times = np.arange(start_time, start_time+TimeDelta(duration*u.s), TimeDelta(int_time*u.s))
+    
+    delays = np.zeros((len(ants), len(sample_times)))
+    
+    for idx, sample_time in enumerate(sample_times):
+        delays[:, idx] = ci.interpolate_delays(sample_time)[0].T
+    return delays
+```
+
+This results in the following delays for our 3C 48 observation:
+
+![image](https://github.com/user-attachments/assets/2917fbaa-3df4-44ff-855c-e3dbde5b73c5)
+
+Additionally, we simulated a full 24-hour run for comparison:
+
+![image](https://github.com/user-attachments/assets/59e9f928-ba4f-4a0a-9b68-68edafb3bdb5)
+
 ## Cross-correlation
 
 The cross-correlation approaches we took so far seemed to be unsuccessful. We are not sure whether this is due to geometric time delay or phase frequency changes that we are not controlling for. 
@@ -225,45 +264,6 @@ def FX_cross_correlation(data1, data2):
 None of these functions seemed to produce adequate results. The first three required downsampling afterwards and the final approach includes downsampling as part of the process. 
 
 In every case, the processing of two-minutes from one subband took between 1 and 2 minutes. Processing time is not a major issue. 
-
-## Geometric delays
-
-The geometric delays between stations are determined using the [PyCALC11](https://github.com/aelanman/pycalc11) package.
-
-```python
-from pycalc11 import Calc
-from astropy import coordinates as c
-from astropy import units as u
-from astropy.time import Time, TimeDelta
-
-def geometric_delay(ants, time, duration, ra, dec, int_time):
-    start_time = Time(time, format="isot", scale='utc')
-    duration_min = duration/60
-
-    site_locs = [c.EarthLocation.from_geocentric(*nm, unit=u.m) for nm in ants.values()]
-    
-    source_coords = c.SkyCoord(ra=[ra], dec=[dec], unit='deg', frame='icrs')
-    
-    ci = Calc(station_names=list(ants.keys()), station_coords=site_locs, source_coords=source_coords, start_time=start_time, duration_min=duration_min)
-    
-    ci.run_driver()
-    
-    sample_times = np.arange(start_time, start_time+TimeDelta(duration*u.s), TimeDelta(int_time*u.s))
-    
-    delays = np.zeros((len(ants), len(sample_times)))
-    
-    for idx, sample_time in enumerate(sample_times):
-        delays[:, idx] = ci.interpolate_delays(sample_time)[0].T
-    return delays
-```
-
-This results in the following delays for our 3C 48 observation:
-
-![image](https://github.com/user-attachments/assets/2917fbaa-3df4-44ff-855c-e3dbde5b73c5)
-
-Additionally, we simulated a full 24-hour run for comparison:
-
-![image](https://github.com/user-attachments/assets/59e9f928-ba4f-4a0a-9b68-68edafb3bdb5)
 
 ## Results
 
