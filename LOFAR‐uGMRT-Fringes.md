@@ -230,25 +230,27 @@ In every case, the processing of two-minutes from one subband took between 1 and
 
 The geometric delays between stations are determined using the [PyCALC11](https://github.com/aelanman/pycalc11) package.
 
-    def geometric_delay(ants, time, duration, ra, dec, int_time):
-        start_time = Time(time, format="isot", scale='utc')
-        duration_min = duration/60
+```python
+def geometric_delay(ants, time, duration, ra, dec, int_time):
+    start_time = Time(time, format="isot", scale='utc')
+    duration_min = duration/60
+
+    site_locs = [c.EarthLocation.from_geocentric(*nm, unit=u.m) for nm in ants.values()]
     
-        site_locs = [c.EarthLocation.from_geocentric(*nm, unit=u.m) for nm in ants.values()]
-        
-        source_coords = c.SkyCoord(ra=[ra], dec=[dec], unit='deg', frame='icrs')
-        
-        ci = Calc(station_names=list(ants.keys()), station_coords=site_locs, source_coords=source_coords, start_time=start_time, duration_min=duration_min)
-        
-        ci.run_driver()
-        
-        sample_times = np.arange(start_time, start_time+TimeDelta(duration*u.s), TimeDelta(int_time*u.s))
-        
-        delays = np.zeros((len(ants), len(sample_times)))
-        
-        for idx, sample_time in enumerate(sample_times):
-            delays[:, idx] = ci.interpolate_delays(sample_time)[0].T
-        return delays
+    source_coords = c.SkyCoord(ra=[ra], dec=[dec], unit='deg', frame='icrs')
+    
+    ci = Calc(station_names=list(ants.keys()), station_coords=site_locs, source_coords=source_coords, start_time=start_time, duration_min=duration_min)
+    
+    ci.run_driver()
+    
+    sample_times = np.arange(start_time, start_time+TimeDelta(duration*u.s), TimeDelta(int_time*u.s))
+    
+    delays = np.zeros((len(ants), len(sample_times)))
+    
+    for idx, sample_time in enumerate(sample_times):
+        delays[:, idx] = ci.interpolate_delays(sample_time)[0].T
+    return delays
+```
 
 ## Results
 
