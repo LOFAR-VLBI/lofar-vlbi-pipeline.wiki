@@ -1,11 +1,15 @@
-## Reference Commands
+## Running RM Synthesis using [RM-Tools](https://github.com/CIRADA-Tools/RM-Tools)
 
-1. **Run `wsclean`** with the desired number of `-channels-out`.
+1. Run `wsclean` with the desired number of `-channels-out`.
+```
+Sample command:
+wsclean -size 1000 1000 -scale 1.5arcsec -niter 10000 -weight briggs 0 -make-psf -name <output-prefix> -pol IQUV -channels-out 60 -data-column DATA FULLBAND_DATA/my_data*.ms
+```
 
-2. **Generate input file for `rmsynth1d`**:  
-   It’s an ASCII file with columns `[freq_Hz, Q, U, Q_err, U_err]` as space-separated. \
-   If you want stokes I included in the analysis, the ASCII file should beof the format `[freq_Hz, I, Q, U, I_err, Q_err, U_err]` \
-   To generate this file, I have written a script available [here](https://github.com/hrshe/phd-onboarding/blob/d9f6ae76d0b10584e20ffea10e2611d7a12620dd/make_rmsynth1d_datFile.py)
+2. Generate input file for `rmsynth1d`:  
+It’s an ASCII file with columns `[freq_Hz, Q, U, Q_err, U_err]` as space-separated. \
+If you want stokes I included in the analysis, the ASCII file should beof the format `[freq_Hz, I, Q, U, I_err, Q_err, U_err]` \
+To generate this file, I have written a script available [here](https://github.com/hrshe/phd-onboarding/blob/d9f6ae76d0b10584e20ffea10e2611d7a12620dd/make_rmsynth1d_datFile.py). This script extracts the Stokes I, Q and U values for given pixel for all the N channel output fits files from WSClean and stores it to an ASCII file to be given as an input to `rmsynth1d` or `rmclean1d`
 
 ```
 python make_rmsynth1d_datFile.py [-h] [--source SOURCE] [-i] [--start START] n_images name_prefix x_pixel y_pixel
@@ -24,4 +28,9 @@ options:
   -i               Exclude Stokes I and I_err from the output file.
   --start START    Starting index for the files. Default is 0.
 
+```
+
+3. To run 1D RM Synthesis on this pixel:
+```
+rmsynth1d -S rmsynth1d-SourceName_0000to00060.dat
 ```
