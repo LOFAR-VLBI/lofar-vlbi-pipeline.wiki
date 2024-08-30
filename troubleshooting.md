@@ -2,7 +2,7 @@
 This page contains some of the most common errors you'll encounter during your pipeline runs.
 If the problem you're facing isn't listed here you can check [LINC issue list](https://git.astron.nl/RD/LINC/-/issues) to see if a similar problem has been resolved.
 
-* If you encounter the `Workflow cannot make any more progress` error that probably means your run was abruptly stopped ex. queue ran out of time.
+* If you encounter the `Workflow cannot make any more progress` error that probably means your run was abruptly stopped eg. queue ran out of time.
 
 ## LINC errors
 
