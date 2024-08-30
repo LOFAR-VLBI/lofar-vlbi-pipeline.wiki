@@ -8,22 +8,25 @@ Pre-BW achievement: correlated ELAIS field radio positions with Gaia quasars. 10
 ![astrom_offsets](https://github.com/user-attachments/assets/c412e1a4-68a1-4037-babb-9f40e8a63c4d)
 
 # Monday
-tidied raw offsets into field by rejecting outliers and taking exponential weights with distance (characetristic 0.5deg):
+Tidied raw offsets into field by rejecting outliers and taking exponential weights with distance (characteristic 0.4 deg):
 
 ![astrom_field](https://github.com/user-attachments/assets/54ed2358-478f-4c54-8fd3-6857600c59cd)
 
-Working on deriving absolute astrometric accuracy from this....
+Working on deriving absolute astrometric accuracy from this...
 
 # Tuesday
-
+Median astrometric offset for ELAIS-N1 field measured at 65 mas, suggesting accuracy around twice as good as the ~120 mas suggested by de Jong et al. (2024) -- however, this didn't account for cos(DEC) factor attached to measurement of RA offset.
 
 
 # Wednesday
+Now accounting for cos(DEC) factor, ELAIS-N1 median astrometric offset estimated as a better 48 mas.
 
+<img width="584" alt="Screenshot 2024-08-30 at 09 27 22" src="https://github.com/user-attachments/assets/6bd2805f-8726-42ce-ab08-1a280791954f">
+
+First estimate of median offset for Lockman Hole field at ~100-110 mas, but further checks needed.
 
 
 # Thursday
-
 Removal of duplicate sources from high-resolution catalogue for Lockman Hole field (multiple high-res. detections matching same catalogued LoTSS source) and updated astrometric accuracy. Matches reduce from 53 to 47, with a minor change to the median offset -- now 97 mas rather than 108 mas. New field plot shown below.
 
 ![image](https://github.com/user-attachments/assets/78ab3964-9da8-40f0-9c8f-b048f04846ce)
