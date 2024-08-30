@@ -275,12 +275,6 @@ The best results for a correlation between Poland and Latvia stations are shown 
 
 There is clearly some sort of signal here but it does not move smoothly with frequency or time so there is definitely something wrong.
 
-Additionally, FFTing the resulting visibilities does not result in any peak being revealed in delay/rate.
-
-![vis_angle](https://github.com/user-attachments/assets/5ded48d0-6b33-4111-bb2b-be9421618f93)
-
-![vis_fft](https://github.com/user-attachments/assets/d8da8385-f576-4461-9602-a0a842f0bb65)
-
 # Conclusions and future outlook
 
 We consider two possibilities to be realistic:
