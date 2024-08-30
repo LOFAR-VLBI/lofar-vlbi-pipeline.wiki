@@ -104,6 +104,11 @@ Before running the pipeline, you should check:
 
 * If there are any bad stations flagged by LINC Target (or identified from LINC Target as needing to be flagged). FRITS TO UPDATE `create_ms_list.py` has the `XXXX` flag to do this.
 
+
+## <u>**2. To run the pipeline using the runners **<u>
+
+
+
 ## Trying a different Delay Calibrator
 
 If you find that the delay calibrator selected by the pipeline is not adequate, or you wish to try a different LBCS source, you can do this with a little manual input.
