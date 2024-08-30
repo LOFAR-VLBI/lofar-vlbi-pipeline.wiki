@@ -32,5 +32,34 @@ options:
 
 3. To run 1D RM Synthesis on this pixel:
 ```
-rmsynth1d -S rmsynth1d-SourceName_0000to00060.dat
+rmsynth1d -S rmsynth1d_0000to00060_SourceName.dat
+rmclean1d -S rmsynth1d_0000to00060_SourceName.dat
+```
+
+4. For `rmsynth3d`, we need to make image cubes from the individual FITS output of wsclean in step 1. I have written a [script](https://github.com/hrshe/phd-onboarding/blob/d9f6ae76d0b10584e20ffea10e2611d7a12620dd/make_fits_cube.py). 
+```
+python make_fits_cube.py [-h] [--suffixes [SUFFIXES ...]] n_images name_prefix
+
+Combine multiple FITS files into a single FITS data cube.
+
+positional arguments:
+  n_images              Number of images to process.
+  name_prefix           Prefix for the FITS filenames.
+
+options:
+  -h, --help            show this help message and exit
+  --suffixes [SUFFIXES ...]
+                        List of suffixes for different Stokes parameters. Default: '-I-image.fits -U-image.fits -Q-image.fits'
+
+
+```
+
+Once we have generated Stokes I, Q, U fits cubes, the rmsynth3d script also needs frequency information for each slice. We can use `rmtools_freqfile` command to do this:
+```
+rmtools_freqfile CUBE-Q-image.fits freq.dat
+```
+
+5. Then to run `rmsynth3d`:
+```
+rmsynth3d CUBE-Q-image.fits CUBE-U-image.fits freq.dat -i CUBE-I-image.fits
 ```
