@@ -13,7 +13,7 @@
     * [singularity](./singularity)
     * [Interactive run](./interactive-run)
     * [Help yourself by using a queue](./batch-jobs)
-    * [Checking on your jobs](./checking-jobs)
+    * [Checking on your jobs](./Checking-on-your-jobs)
     * [Running the pipeline](./Running-the-pipeline)
     * [Validating outputs](./validating-outputs)
     * [Common gotchas and errors](./troubleshooting)
