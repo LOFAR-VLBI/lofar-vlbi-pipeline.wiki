@@ -231,6 +231,11 @@ In every case, the processing of two-minutes from one subband took between 1 and
 The geometric delays between stations are determined using the [PyCALC11](https://github.com/aelanman/pycalc11) package.
 
 ```python
+from pycalc11 import Calc
+from astropy import coordinates as c
+from astropy import units as u
+from astropy.time import Time, TimeDelta
+
 def geometric_delay(ants, time, duration, ra, dec, int_time):
     start_time = Time(time, format="isot", scale='utc')
     duration_min = duration/60
