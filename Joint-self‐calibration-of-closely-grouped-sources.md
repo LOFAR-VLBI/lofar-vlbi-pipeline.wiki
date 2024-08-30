@@ -51,3 +51,4 @@ Here we apply the joint self-calibration solutions to the facet region and compa
 **Future tasks:**
 - Finish testing the CWL workflow
 - Determine what the facet centre should be for a stack (intensity-weighted position?)
+- Nerevar?
