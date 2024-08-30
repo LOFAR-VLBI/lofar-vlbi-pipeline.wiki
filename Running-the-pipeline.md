@@ -96,7 +96,7 @@ The workflows expect to read ```input.yaml``` files which contain information ab
 This will generate `input.yaml` file that will be saved in the current working directory.
 
 
-
+## <u>**2. To run the pipeline using the runners**<u>
 
 ### Module 1 .... 
 
@@ -105,7 +105,7 @@ Before running the pipeline, you should check:
 * If there are any bad stations flagged by LINC Target (or identified from LINC Target as needing to be flagged). FRITS TO UPDATE `create_ms_list.py` has the `XXXX` flag to do this.
 
 
-## <u>**2. To run the pipeline using the runners **<u>
+
 
 
 
