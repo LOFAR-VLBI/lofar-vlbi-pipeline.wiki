@@ -19,7 +19,7 @@ Median astrometric offset for ELAIS-N1 field measured at 65 mas, suggesting accu
 
 
 # Wednesday
-Now accounting for cos(DEC) factor, ELAIS-N1 median astrometric offset estimated as a better 48 mas.
+Now accounting for cos(DEC) factor, ELAIS-N1 median astrometric offset estimated as a better 48 mas. Bootstrapping of these median values also suggests 48 mas, with 16th and 84th percentiles of 44 mas and 53 mas, respectively (plot shown below).
 
 <img width="484" alt="Screenshot 2024-08-30 at 09 27 22" src="https://github.com/user-attachments/assets/6bd2805f-8726-42ce-ab08-1a280791954f">
 
