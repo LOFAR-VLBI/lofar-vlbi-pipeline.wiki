@@ -7,7 +7,7 @@ Details about this "source stacking approach can be found in the [previous busy 
 Here we apply this to a facet of the Bootes deep field.
 
 # Individual source self-calibration
-The top source was the original target of interest and could not easily be calibrated due to not having high enough SNR on short enough time intervals.
+The top source was the original target of interest and could not easily be calibrated due to not having high enough SNR on short enough time intervals. The middle source works better and the bottom source turned out to be a rather good calibrator source even without stacking.
 
 | Cycle 1 | Cycle 9 |
 |--|--|
@@ -17,6 +17,8 @@ The top source was the original target of interest and could not easily be calib
 
 # Stacked self-calibration
 ## dTEC solution comparison
+Here we compare the dTEC solutions derived for the top source in the previous table with those derived from the stacked calibration. Solutions imrpoved notably, having greatly reduced scatter in the derived dTEC values.
+
 ### Original direction
 ![Screenshot from 2024-08-29 10-55-44](https://github.com/user-attachments/assets/fad2de95-1623-42b8-a44a-b8a29bf65aa9)
 
