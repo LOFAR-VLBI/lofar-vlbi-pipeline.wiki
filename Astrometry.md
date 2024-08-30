@@ -38,7 +38,8 @@ First version of memo write-up done.
 
 Memo write-up finalised and Astrometry wiki page updated.
 
-Results are here in draft form: https://github.com/LOFAR-VLBI/lofar-lb-memos/blob/master/memo32.pdf
+
+A more detailed write-up of the methods and results is uploaded here in draft form: https://github.com/LOFAR-VLBI/lofar-lb-memos/blob/master/memo32.pdf
 
 
 
