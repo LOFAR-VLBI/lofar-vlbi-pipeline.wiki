@@ -7,6 +7,7 @@
         * [Plot Field](./Plot-Field)
     * [Long Baseline Calibrator Survey](./lbcs)
     * [LoTSS coverage](./lotss)
+    * [Download your data](./download)
   * Help! I'm a beginner
     * [Software and installation](./Software-and-installation)
     * [singularity](./singularity)
