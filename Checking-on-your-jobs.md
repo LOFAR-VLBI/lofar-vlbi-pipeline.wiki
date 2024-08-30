@@ -14,3 +14,11 @@ View historical jobs| `sacct` -u your_username
 Check job priority| `sprio` -u your_username
 
 ##  Torque system
+
+These are sine useful commands to help monitor a job on a Torque system.
+
+Use | Command
+--|--
+View all jobs | `qstat`
+Viewing your jobs in a queue | `qstat` -u your_username
+Detailed information on a job | `qstat` -l job_id
