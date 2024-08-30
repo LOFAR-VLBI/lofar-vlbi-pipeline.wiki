@@ -26,6 +26,8 @@ Now accounting for cos(DEC) factor, ELAIS-N1 median astrometric offset estimated
 
 First estimate of median offset for Lockman Hole field at ~100-110 mas, but further checks needed. Initial field plots shown below.
 
+![Screenshot 2024-08-30 at 11 47 51](https://github.com/user-attachments/assets/7d0f9bde-5083-47c4-85de-fe1b62145df9)
+![Screenshot 2024-08-30 at 11 48 25](https://github.com/user-attachments/assets/830a8e53-387a-461a-87b5-fdddecf4e444)
 
 
 
