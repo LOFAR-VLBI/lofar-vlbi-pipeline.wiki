@@ -19,6 +19,9 @@ These are sine useful commands to help monitor a job on a Torque system.
 
 Use | Command
 --|--
+Submitting a job | `qsub` your_script.sh
 View all jobs | `qstat`
+Cancel a job | `qdel` job_id
 Viewing your jobs in a queue | `qstat` -u your_username
-Detailed information on a job | `qstat` -l job_id
+Start time on current job | `qstat` -l
+Detailed information on one job | `qstat` -f job_id
