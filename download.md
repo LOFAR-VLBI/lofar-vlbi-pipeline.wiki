@@ -1,4 +1,4 @@
-# Download Data
+# Download your data
 
 To download your data, you must have an account in the LOFAR Long-Term Archive (LTA).
 
