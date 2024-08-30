@@ -43,3 +43,8 @@ Here we apply the joint self-calibration solutions to the facet region and compa
 
 ### dTEC + amp
 ![Screenshot from 2024-08-30 11-58-20](https://github.com/user-attachments/assets/6f380d28-46ea-43cb-bf9b-573288843cfc)
+
+
+**Future tasks:**
+- Finish testing the CWL workflow
+- Determine what the facet centre should be for a stack (intensity-weighted position?)
