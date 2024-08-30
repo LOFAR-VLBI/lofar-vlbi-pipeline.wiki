@@ -15,7 +15,7 @@ Tidied raw offsets into field by rejecting outliers and taking exponential weigh
 Working on deriving absolute astrometric accuracy from this...
 
 # Tuesday
-Median astrometric offset for ELAIS-N1 field measured at 65 mas, suggesting accuracy around twice as good as the ~120 mas suggested by de Jong et al. (2024) -- however, this didn't account for cos(DEC) factor attached to measurement of RA offset.
+Median astrometric offset for ELAIS-N1 field measured at 65 mas, suggesting accuracy around twice as good as the ~120 mas suggested by de Jong et al. (2024) -- however, this didn't account for cos(DEC) factor attached to measurement of RA offset, so needs updating.
 
 
 # Wednesday
