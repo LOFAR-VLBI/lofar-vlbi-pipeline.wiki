@@ -40,3 +40,42 @@ _Progress:_
 * testing of 2 directions on cosma (to make sure no more toil or path surprises) 
 
 * converting automated processing to use toil all the way through
+
+# Thursday
+
+* continued testing on galahad and cosma. started testing on spider
+
+* everything in automated processing converted to toil (will need to test) 
+
+# Wrap up
+
+The goal was to help advance the automated post-processing of LoTSS. This is done using scripts in https://github.com/LOFAR-VLBI/lotss-hba-survey and is mostly a massive book-keeping exercise, for which it's hard to demonstrate progress with pretty images. 
+
+At the beginning of the week, we were just starting to test toil for running split directions using chunks of catalogue instead of an entire catalogue, because it is still a limitation that DP3 explode has issues if you give it too many directions at once. During the week, we have accomplished: 
+
+* not working on galahad (Manchester) --> successfully working!
+
+* working up to concatenate on cosma (Durham) --> successfully working!
+
+* toil[cwl] installed on spider to start processing there (but waiting for TGSS to come back)
+
+* initial testing of check_verify_delaycalibrator.py which is the manual intervention for letting the automated processing know the delay calibrator is ok. 
+
+![image](https://github.com/user-attachments/assets/d70c7750-2d24-404f-a184-f6706afa4ebd)
+
+* conversion of all automated scripts to use toil 
+
+* built in error catching for downloading solutions 
+
+* added functionality to download lotss inputs (for clusters with no internet access from worker nodes)
+
+**Next steps**
+
+* test all steps on a new field
+
+* test lotss-subtract step on P210+37
+
+* self-calibrate the targets for P210+37
+
+* check astrometry and flux calibration for P210+37
+
