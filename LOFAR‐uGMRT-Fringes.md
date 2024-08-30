@@ -230,9 +230,10 @@ In every case, the processing of two-minutes from one subband took between 1 and
 
 The best results for a correlation between Poland and Latvia stations are shown below. 
 
+![phases_image](https://github.com/user-attachments/assets/939b9129-7384-47ea-bde9-04761e759b2b)
 
-![XX_amplitudes_image](https://github.com/user-attachments/assets/2f2bbe0c-f31f-4d87-a8a4-b6989d95830f)
-![XX_phases_image](https://github.com/user-attachments/assets/2dd67ab4-ce8c-446b-a0fc-6b1b1f5aad10)
+![amplitudes_image](https://github.com/user-attachments/assets/a0a98dc9-11fa-44ba-a933-b93b6ea2c940)
+
 
 
 There is clearly some sort of signal here but it does not move smoothly with frequency or time so there is definitely something wrong.
