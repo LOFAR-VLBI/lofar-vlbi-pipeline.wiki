@@ -1,6 +1,19 @@
 ## RM Tests on LINC Output of OJ287
 * OJ287 is known to be polarised in radio frequencies (for eg. [in MHz regime](https://academic.oup.com/mnras/article/527/1/672/7320322)). To check for the polarised signal in LOFAR data, we want to look at the Faraday Dispersion Function after running RM synthesis. Real polarized emission should show up as a peak near the mean RM. For OJ287, it should be ~30 rad/m^2 (http://cutouts.cirada.ca/rmcutout/). This along with other plots (like the Q vs U) can also serve as diagnostic plots for understanding leakages. 
 
+
+Tests for OJ287, LINC output, small frequency range:
+
+<img width="1297" alt="image" src="https://github.com/user-attachments/assets/abf3ed0a-1b7f-4be7-9728-b8514c95458f">
+<img width="1297" alt="image" src="https://github.com/user-attachments/assets/4c235ea8-ffb0-4b62-9883-a09d86c3707a">
+<img width="1297" alt="image" src="https://github.com/user-attachments/assets/62f20389-66c2-4c98-a388-e3aec695c498">
+
+Tests for another unpolarised source close to OJ287:
+<img width="1297" alt="image" src="https://github.com/user-attachments/assets/c9ba4684-6929-4c38-884b-1e82a5ff02f0">
+<img width="1297" alt="image" src="https://github.com/user-attachments/assets/4a432d58-7951-48e0-afe0-90f58aeb8ae8">
+<img width="1297" alt="image" src="https://github.com/user-attachments/assets/84ccc287-bc9b-490b-89ea-ba472fabab4c">
+
+
 ## Running RM Synthesis using [RM-Tools](https://github.com/CIRADA-Tools/RM-Tools)
 
 1. Run `wsclean` with the desired number of `-channels-out`.
