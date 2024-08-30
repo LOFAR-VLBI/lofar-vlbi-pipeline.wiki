@@ -7,7 +7,8 @@ Pre-BW achievement: correlated ELAIS field radio positions with Gaia quasars. 10
 
 ![astrom_offsets](https://github.com/user-attachments/assets/c412e1a4-68a1-4037-babb-9f40e8a63c4d)
 
-Monday: tidied raw offsets into field by rejecting outliers and taking exponential weights with distance (characetristic 0.5deg):
+%Monday
+tidied raw offsets into field by rejecting outliers and taking exponential weights with distance (characetristic 0.5deg):
 
 ![astrom_field](https://github.com/user-attachments/assets/54ed2358-478f-4c54-8fd3-6857600c59cd)
 
