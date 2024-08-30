@@ -1,14 +1,27 @@
-# Sample overview:
+## Reference Commands
 
-Run wsclean with desired number of -channels-out
-***
+1. **Run `wsclean`** with the desired number of `-channels-out`.
 
-Generate input file for rmsynth1d. It’s an ASCII file with columns [freq_Hz, Q, U, Q_err, U_err] as space seperated. I’ve written the following script which I will put on my github
-python make_rmsynth_datFile.py > 1_LINC_output-rmsynth-datFile.dat
-Run rmsynt1d:
-rmsynth1d -S 1_LINC_output-rmsynth-datFile.dat 
-rmclean1d -S 1_LINC_output-rmsynth-datFile.dat
-For rmsynth3d, we need to make image cubes from the individual FITS output of wsclean in step 1. I have written a scipt for it which I’ll put on github and post here as well. Once we have generated Stokes I, Q, U fits cubes, the rmsynth3d script also needs freq information for each slice. We can use rmtools_freqfile command to do this:
-rmtools_freqfile 1_LINC_output-CUBE-Q-image.fits 1_LINC_output-freq.dat
-Then to run rmsynth3d:
-rmsynth3d 1_LINC_output-CUBE-Q-image.fits 1_LINC_output-CUBE-U-image.fits 1_LINC_output-freq.dat -i 1_LINC_output-CUBE-I-image.fits
+2. **Generate input file for `rmsynth1d`**:  
+   It’s an ASCII file with columns `[freq_Hz, Q, U, Q_err, U_err]` as space-separated. \
+   If you want stokes I included in the analysis, the ASCII file should beof the format `[freq_Hz, I, Q, U, I_err, Q_err, U_err]` \
+   To generate this file, I have written a script available [here](https://github.com/hrshe/phd-onboarding/blob/d9f6ae76d0b10584e20ffea10e2611d7a12620dd/make_rmsynth1d_datFile.py)
+
+```
+python make_rmsynth1d_datFile.py [-h] [--source SOURCE] [-i] [--start START] n_images name_prefix x_pixel y_pixel
+
+Extract data and errors from multiple FITS files and save to a file.
+
+positional arguments:
+  n_images         Number of images to process.
+  name_prefix      Prefix for the FITS filenames.
+  x_pixel          X pixel coordinate to extract.
+  y_pixel          Y pixel coordinate to extract.
+
+options:
+  -h, --help       show this help message and exit
+  --source SOURCE  Optional source name to be added as suffix to the output file.
+  -i               Exclude Stokes I and I_err from the output file.
+  --start START    Starting index for the files. Default is 0.
+
+```
