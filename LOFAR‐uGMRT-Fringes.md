@@ -131,6 +131,111 @@ Below we provide an example of the file headers of the resulting LOFAR data:
 Prior to being able to confirm whether or not the detection of fringes on the LOFAR-uGMRT baseline is successful, we first need to validate our approach on a known-working baseline. For this purpose, data from the LOFAR core as well as three international stations were recorded.
 
 
+## Creating Complex Voltages
+
+Each observation is stored in `HDF5` files with voltages split across 4 files per subband. `S0, S1, S2, S3` correspond to `X_real, X_imag, Y_real, Y_imag` respectively. The `.h5` files each have a corresponding `.raw` file which contains the data. Annoyingly, one needs to be in the same directory as the `.raw` file in order to open it using the `h5py` package. 
+
+The data can be read in relatiively easily using functions like the following:
+
+```python
+
+def get_data(file, path, beam, pol):
+    '''Return a h5py dataset object for the given beam and polarization.'''
+    cdir = os.getcwd()
+    os.chdir(path)
+    data = file['SUB_ARRAY_POINTING_000/BEAM_{}/STOKES_{}'.format(beam, pol)]
+    os.chdir(cdir)
+    return data
+
+def get_array(dataset, path, tmin, tmax, sr):
+    '''Return the array of data for the given time range.'''
+    cdir = os.getcwd()
+    os.chdir(path)
+    start = int(tmin * sr) 
+    end = int(tmax * sr)
+    dset = dataset[start:end]
+    os.chdir(cdir)
+    return dset
+```
+
+Once we have read an `S0` and `S1` dataset, we can combine them to form complex voltages. This can be done using the following function:
+
+```python
+def get_complex(S0, S1):
+    '''Return the complex voltage from the real and imaginary parts.'''
+    return S0 + 1j * S1
+```
+
+## Cross-correlation
+
+The cross-correlation approaches we took so far seemed to be unsuccesful. We are not sure whether this is due to geometric time delay or phase frequency changes that we are not controlling for. 
+
+At this point the data has the form of a 2-d array of complex floats with dimensions `n_samples x n_channels`. I tried correlating channel by channel through several different approaches.
+
+```python
+def cross_correlate(data1, data2):
+    '''Return the cross-correlation of two datasets.'''
+    return scipy.signal.correlate(data1, data2, mode='full')
+
+def fft_cross_correlation(data1, data2):
+    '''Use scipy.fft to perform a cross correlation.'''
+    fft_1 = fft.fft(data1)
+    fft_2 = fft.fft(data2)
+
+    return fft.ifft(fft_1 * np.conj(fft_2))
+
+def simple_cross_correlation(data1, data2):
+    '''Simply multiply the two complex voltages and return the result.'''
+    return data1 * np.conj(data2)
+
+
+def FX_cross_correlation(data1, data2):
+    '''Perform a cross correlation using the FX correlator.
+    Take 1 second intervals'''
+    n = len(data1)
+    samples = sr 
+    n = (n // samples)
+    n = int(n)
+
+
+    cross_power_spectrum = np.zeros(n, dtype = np.complex128)
+    lags = []
+    for i in range(n):
+        seg1 = data1[int(i*samples):int((i+1)*samples)]
+        seg2 = data2[int(i*samples):int((i+1)*samples)]
+
+        nchan = 1024
+
+        nint = int(np.floor(len(seg1) / nchan))
+        cout1 = fft.fftshift(fft.fft(seg1[:nint * nchan].reshape(nint, nchan, -1), axis = 1), axes = 1)
+        cout2 = fft.fftshift(fft.fft(seg2[:nint * nchan].reshape(nint, nchan, -1), axis = 1), axes = 1)
+
+
+        cross = cout1 * np.conj(cout2)
+
+        # Remove third dimension
+        cross = cross.reshape(-1, nchan)
+
+        cross_power_spectrum[i] = np.mean(cross)
+
+
+    return cross_power_spectrum
+```
+
+None of these functions seemed to produce adequate results. The first three required downsampling afterwards and the final approach includes downsampling as part of the process. 
+
+In every case, the processing of two-minutes from one subbband took between 1 and 2 minutes. Processing time is not a major issue. 
+
+## Results
+
+The best results for a correlation between Poland and Latvia stations are shown below. 
+
+![XX Phase plot](/images/XX_phases_image.png)
+
+![XX Ampltiude plot](/images/XX_amplitudes_image.png)
+
+There is clearly some sort of signal here but it does not move smoothly with fequency or time so there is definitely something wrong.
+
 
 # Conclusions and future outlook
 
