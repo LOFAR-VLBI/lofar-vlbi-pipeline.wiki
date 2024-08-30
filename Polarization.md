@@ -81,3 +81,14 @@ rmsynth3d CUBE-Q-image.fits CUBE-U-image.fits freq.dat -i CUBE-I-image.fits
 ```
 
 ## 2. VLBI PolCal
+
+3D RM synthesis plot (no RM-clean) of LINC data outputs for our field of interest. All sources in the field show evidence of polarised signal; this is clear evidence of polarisation leakage introducing false polarisation for the entire field. 
+
+![image](https://github.com/user-attachments/assets/ca7447de-a049-4341-8672-1fd7cbb6c704)
+
+
+3D RM synthesis plot (no RM-clean performed!) of the same field after a full-Jones calibration was performed on the ILT visibilities. Clearly, the field sources have disappeared, leaving only genuinely polarised sources left (in this case, OJ287). Note that calibration errors spread the signal (Stokes I and QUV) in the field, just as usual.
+
+![image](https://github.com/user-attachments/assets/d0e1002f-c2ef-4ba7-83d1-2c83ef1884ce)
+
+These diagnostics can be used with either Dutch stations only or the full ILT: since the signal (sky coherence matrix B) is overwhelmingly dominated by Stokes-I, unpolarised signal, a full-Jones calibration with a model including only Stokes-I will converge, though it will require careful validation to avoid bias! Always better to set up your observation in the standard way for polarisation (polarisation calibrator over multiple scans to solve for paralactic angle), BUT possible to recover large amounts of the signal and work from there, for sources with initial information. 
