@@ -1,6 +1,12 @@
 **Members:** Frits, Roland
+**Goal:** Improve facet calibration in difficult directions by combining multiple sources in the visibility plane.
+
+Details about this "source stacking approach can be found in the [previous busy week notes](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Stacking-of-low%E2%80%90SNR-calibrators-%E2%80%90-facetselfcal).
+
+Here we apply this to a facet of the Bootes deep field.
 
 # Individual source self-calibration
+The top source was the original target of interest and could not easily be calibrated due to not having high enough SNR on short enough time intervals.
 
 | Cycle 1 | Cycle 9 |
 |--|--|
