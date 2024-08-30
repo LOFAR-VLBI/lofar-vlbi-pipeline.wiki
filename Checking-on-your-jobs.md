@@ -1,4 +1,4 @@
-# Checking jobs in HPC
+# Checking on your jobs in HPC
 
 ##  Slurm system
 
