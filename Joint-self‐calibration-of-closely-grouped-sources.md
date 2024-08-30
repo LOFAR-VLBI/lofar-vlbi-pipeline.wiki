@@ -44,6 +44,9 @@ Here we apply the joint self-calibration solutions to the facet region and compa
 ### dTEC + amp
 ![Screenshot from 2024-08-30 11-58-20](https://github.com/user-attachments/assets/6f380d28-46ea-43cb-bf9b-573288843cfc)
 
+# CWL workflow
+![image](https://github.com/user-attachments/assets/d803a2f2-1a70-4e1c-9707-57942d7b4caf)
+
 
 **Future tasks:**
 - Finish testing the CWL workflow
