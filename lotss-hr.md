@@ -57,6 +57,10 @@ At the beginning of the week, we were just starting to test toil for running spl
 
 * working up to concatenate on cosma (Durham) --> successfully working!
 
+![image](https://github.com/user-attachments/assets/ca198441-78c8-4e81-aa0e-d4ab93b9dc74)
+
+The 50% success rate we think comes from the cosma file system rather than toil, as some of the chunks do indeed finish successfully and we have some weird i/o errors on the unsuccessful ones. Possibly we need to move to using scratch space. 
+
 * toil[cwl] installed on spider to start processing there (but waiting for TGSS to come back)
 
 * initial testing of check_verify_delaycalibrator.py which is the manual intervention for letting the automated processing know the delay calibrator is ok. 
@@ -79,3 +83,4 @@ At the beginning of the week, we were just starting to test toil for running spl
 
 * check astrometry and flux calibration for P210+37
 
+* test using scratch space instead of shared file system
