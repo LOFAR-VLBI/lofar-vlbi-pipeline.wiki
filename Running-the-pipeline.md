@@ -38,11 +38,21 @@ For excessive information on how to setup a LINC pipeline visit [the LINC docume
 
 The LINC-CAL/TARGET output consists of the solution file and inspection plots.
 
-Phase solution plot.
+Phase solution plot. X-axis represents time and Y-axis frequency.
 
+![fr_ph_polXX](https://github.com/user-attachments/assets/f945b44f-8061-4132-a8b9-92d39e9efc56)
 
+Amplitude solution plot. X-axis represents time and Y-axis frequency.
 
-Amplitude solution plot.
+![fr_amp_polXX](https://github.com/user-attachments/assets/cec29db2-d8f1-4b24-9563-19f5b8ef08fd)
+
+Instrumental delay. 
+
+![clock](https://github.com/user-attachments/assets/d6fac24f-acb1-44cf-9f48-f6e3b26a777c)
+
+TEC content.
+
+![tec](https://github.com/user-attachments/assets/534defc0-55b9-46a4-8c7a-78e4ca5a8e0c)
 
 NEEDS TO BE UPDATED: EXAMPLE GOOD AND BAD SOLUTIONS FOR LINC-CAL and LINC-TARGET. INFORMATION FROM FLAGGING LOG. 
 
