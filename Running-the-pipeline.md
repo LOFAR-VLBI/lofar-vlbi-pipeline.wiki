@@ -38,21 +38,23 @@ For excessive information on how to setup a LINC pipeline visit [the LINC docume
 
 The LINC-CAL/TARGET output consists of the solution file and inspection plots.
 
-Phase solution plot. X-axis represents time and Y-axis frequency.
+Phase solution plot for calibrator (fr_ph_poldif). Ideally, all the outputs should be ~0. You can flag any antennas that produce too much noise.
 
-![fr_ph_polXX](https://github.com/user-attachments/assets/f945b44f-8061-4132-a8b9-92d39e9efc56)
+![fr_ph_poldif](https://github.com/user-attachments/assets/8656a160-f863-4259-9a21-cf8f731d29cf)
 
-Amplitude solution plot. X-axis represents time and Y-axis frequency.
 
-![fr_amp_polXX](https://github.com/user-attachments/assets/cec29db2-d8f1-4b24-9563-19f5b8ef08fd)
+One of amplitude solution plots for calibrator (ampAFlag_polXX).
 
-Instrumental delay. 
+![ampAFlag_polXX](https://github.com/user-attachments/assets/386cd202-5afd-4f84-9b4e-20021451298f)
 
-![clock](https://github.com/user-attachments/assets/d6fac24f-acb1-44cf-9f48-f6e3b26a777c)
+For target run you also get the unflagged_fraction plot - you want the majority of your data to be unflagged (usable). The data points above ~168 MHz are usually of a worse quality so we recommend not to include them in the dataset for your runs.
 
-TEC content.
+![unflagged_fraction](https://github.com/user-attachments/assets/bf77a095-4679-46ec-b18a-2af4e42121e3)
 
-![tec](https://github.com/user-attachments/assets/534defc0-55b9-46a4-8c7a-78e4ca5a8e0c)
+It's also important that your target isn't too close to the brightest radio sources that can render your data unusable.
+
+![Ateam_separation](https://github.com/user-attachments/assets/8f4522e4-6246-4232-a3f7-b36055c09b03)
+
 
 NEEDS TO BE UPDATED: EXAMPLE GOOD AND BAD SOLUTIONS FOR LINC-CAL and LINC-TARGET. INFORMATION FROM FLAGGING LOG. 
 
