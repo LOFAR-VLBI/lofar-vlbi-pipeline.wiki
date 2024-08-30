@@ -11,7 +11,7 @@ Testing VLBI-cwl on different clusters and on different data.
 ## Documentation
 
 Documentation has been reviewed within different parts of the wiki which include:
-* [Interactive Jobs]()
+* [Interactive run](./interactive-run)
 * [Running the pipeline](./Running-the-pipeline)
 * [Troubleshooting](./troubleshooting)
 * [Downloading your data](./download)
