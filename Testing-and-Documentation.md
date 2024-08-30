@@ -15,6 +15,7 @@ Documentation has been reviewed within different parts of the wiki which include
 * [Running the pipeline](./Running-the-pipeline)
 * [Troubleshooting](./troubleshooting)
 * [Downloading your data](./download)
+* [Checking on your jobs](./Checking-on-your-jobs)
 
 
 
