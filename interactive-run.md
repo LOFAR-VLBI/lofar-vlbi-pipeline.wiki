@@ -15,16 +15,13 @@ Requesting an interactive session will vary depending on the high-performance co
 Here is the example for the Torque system and Slurm system:
 
 1. Torque system
-    - If you are using the Torque job scheduler you can start an interactive session by requesting a single node with 64 cores for 12 hours:
-```
-qsub -I -queue [queue_name] -l nodes=1:ppn=64 -l walltime=12:00:00
-```
+    - If you are using the Torque job scheduler you can start an interactive session by requesting a single node with 64 cores for 12 hours:\`qsub -I -queue [queue_name] -l nodes=1:ppn=64 -l walltime=12:00:00`
+
     - If the requested resources are available, you will be allocated a node. 
     
 2. Slurm system
-    - If you are using the Slurm job scheduler you can start an interactive session by requesting a single node with 64 cores:
-```
-srun --ntasks=1 --cpus-per-task=64 --partition=[partition_name] --pty bash
-```
+    - If you are using the Slurm job scheduler you can start an interactive session by requesting a single node with 64 cores:\
+`srun --ntasks=1 --cpus-per-task=64 --partition=[partition_name] --pty bash`
+
     - In case your interactive job is broken somehow you may reattach using:\
       `ssh_slurm ID_name node_name` 
