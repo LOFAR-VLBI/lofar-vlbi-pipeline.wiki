@@ -21,7 +21,7 @@ Median astrometric offset for ELAIS-N1 field measured at 65 mas, suggesting accu
 # Wednesday
 Now accounting for cos(DEC) factor, ELAIS-N1 median astrometric offset estimated as a better 48 mas. Bootstrapping of these median values also suggests 48 mas, with 16th and 84th percentiles of 44 mas and 53 mas, respectively (plot shown below).
 
-![image](https://github.com/user-attachments/assets/6bd2805f-8726-42ce-ab08-1a280791954f)
+![image](https://github.com/user-attachments/assets/6bd2805f-8726-42ce-ab08-1a280791954f =10x10)
 
 
 First estimate of median offset for Lockman Hole field at ~100-110 mas, but further checks needed. Initial field plots shown below.
