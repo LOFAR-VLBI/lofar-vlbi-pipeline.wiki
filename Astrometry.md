@@ -55,7 +55,7 @@ Memo write-up finalised and Astrometry wiki page updated.
 
 - Look into any remaining potential issues that could affect astrometric accuracy that are not yet accounted for
 - Use catalogues from LoTSS-HR imaging to conduct the same analysis - should have a good enough sample of sources soon
-- Think about how to fold something to assess and possibly correct for astrometry in-pipeline
+- Think about how to fold something to assess and possibly correct for astrometry into pipeline
 
 A more detailed write-up of the methods and results is uploaded here in draft form: https://github.com/LOFAR-VLBI/lofar-lb-memos/blob/master/memo32.pdf
 
