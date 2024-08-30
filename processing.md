@@ -11,6 +11,10 @@ Matthijs, Aleksandra, Tom, Sagar, Marcin, Gulay, Mateusz
 ## Documentation
 
 Documentation has been reviewed within different parts of the wiki which include:
+* [Interactive Jobs]()
+* [Running the pipeline](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Running-the-pipeline)
+* [Troubleshooting](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/troubleshooting)
+* [Before you begin: things to keep in mind]()
 
 
 
