@@ -6,6 +6,10 @@ If the problem you're facing isn't listed here you can check [LINC issue list](h
 
 ## LINC errors
 
+### Data
+
+It is possible an error has occurred whilst downloading the data either for the target or calibrator. If this is the case, you may get an early error when running LINC indicating which SB is corrupt, e.g. `RuntimeError: Table name /your_workdirectory/L841680/L841680_SB020_uv.MS::SPECTRAL_WINDOW is invalid`. This can be checked by inspecting the MS directory. The best solution will be to download the faulty SB again.
+
 ### calibrator
 
 * `[job losoto_clocktec] completed permanentFail`
