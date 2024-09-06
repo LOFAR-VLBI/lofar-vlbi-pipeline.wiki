@@ -4,6 +4,18 @@ If the problem you're facing isn't listed here you can check [LINC issue list](h
 
 * If you encounter the `Workflow cannot make any more progress` error that probably means your run was abruptly stopped eg. queue ran out of time.
 
+### DP3 errors
+In case of some clusters configured with eg. Network File System, you can get crashes on random MS files with DP3_err.log:
+```
+terminate called after throwing an instance of 'casacore::AipsError'
+  what():  (/opt/lofar/casacore/src/casa/IO/LockFile.cc : 307) Failed AlwaysAssert tracePWRITE (itsLocker.fd(), (Char *)buffer, leng+infoLeng, SIZEREQID) == Int(leng+infoLeng)
+```
+This is a problem with how `casacore` library handles file locking and how file system implements it.
+
+You can either create a `.casarc` file in your home directory with the line `table.nolocking: true`
+
+or recompile `casacore` with additional flag `-DENABLE_TABLELOCKING=NO`, this means editing recipe file and building new singularity image if you are using flocs
+
 ## LINC errors
 
 ### Data
