@@ -39,3 +39,14 @@ To run this not interactively, you will use `exec` instead, and also pass the sc
 
 Note that this second example shows how you would bind just the parent directory.  In this example the outcome would be the same. 
 
+You can run some useful programmes from the singularity shell. An example is msoverview, which gives you useful details on the MS dataset:
+
+`msoverview in=mydata.ms`
+
+An output will list the observation details. 
+
+You can also look at the details of the h5 solution file using:
+
+`losoto -i myfile.h5`
+
+Other useful programmes can be found in the [LOFAR Imaging Cookbook](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://support.astron.nl/LOFARImagingCookbook/_downloads/80877349e8b3a78a2f93d9ddf18337e1/LOFARImagingCookbook_latest.pdf&ved=2ahUKEwje7Oy117WIAxWwRvEDHccRATUQFnoECBIQAQ&usg=AOvVaw30hM25gycQHw0HAJrUGoe_).
