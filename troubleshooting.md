@@ -54,4 +54,29 @@ std exception detected: RegularFileIO: error in open or create of file
 /your_workdirectory/tmp_file/tmpdir_LINC_target/L12345_SB_uv.dppp.MS/DATA_DESCRIPTION/table.dat: Too many open files
 ```
 That means your cluster's open file limit is too low. Either try to raise it by `ulimit -Sn 30000` (if you have permission) or concat the files before the run. You can find the python script for concating files here: [jurjen93/lofar_helpers/ms_helpers/concat_with_dummies.py](https://github.com/jurjen93/lofar_helpers/blob/master/ms_helpers/concat_with_dummies.py). Run this script within the singularity image. After it creates concated .MS files you can run the target pipeline with those concated .MS files as your new data.
+
+* `[step structure_function] completed permanentFail`
+
+In job_output_full.txt:
+
+```bash
+WARNING [job structure_function] exited with status:
+ERROR [job structure_function] Job error:
+("Error collecting output for parameter 'output_plot': ../../Software/LINC/steps/LoSoTo.Structure.cwl:60:7: Did not find output file with glob pattern: ['G38_hba_CNT_structure.png'])
+WARNING[job structure_function] completed permanentFail
+ERROR[step structure_function] Output is missing expected field file:Software/LINC/workflows/linc_target/finalize.cwl#finalize/structure_function/output_plot
+ERROR[step structure_function] Output is missing expected field /Software/LINC/workflows/linc_target/finalize.cwl#finalize/structure_function/logfile
+WARNING[step structure_function] completed permanentFail
+```
+
+To overcome this error disable structure_function step in while running the run_LINC_target_HBA script with an option
+```bash
+-e"--make_structure_plot=False"
+```
+or set 
+```bash
+"make_structure_plot": false
+```
+in your input JSON file.
+
 ## LOFAR-VLBI errors
