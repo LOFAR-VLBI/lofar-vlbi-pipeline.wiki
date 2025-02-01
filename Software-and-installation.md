@@ -33,6 +33,7 @@ In addition, you will need the following github repostitories:
 * [https://git.astron.nl/RD/LINC](https://git.astron.nl/RD/LINC)
 * [https://github.com/rvweeren/lofar_facet_selfcal](https://github.com/rvweeren/lofar_facet_selfcal)
 * [https://github.com/jurjen93/lofar_helpers](https://github.com/jurjen93/lofar_helpers)
+* [https://github.com/tikk3r/flocs/](https://github.com/tikk3r/flocs)
 * [https://github.com/mhardcastle/ddf-pipeline](https://github.com/mhardcastle/ddf-pipeline) if using wide-field mode (see the [Pipeline Philosophy](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Pipeline-philosophy))
 
 We recommend that you install these in a single software directory, to make referencing their location easier when using singularity/apptainer. For example, the set of commands below creates a software directory in your home directory and clones the repositories inside it:
@@ -45,4 +46,5 @@ git clone https://git.astron.nl/RD/VLBI-cwl
 git clone https://git.astron.nl/RD/LINC
 git clone https://github.com/rvweeren/lofar_facet_selfcal
 git clone https://github.com/jurjen93/lofar_helpers
+git clone https://github.com/tikk3r/flocs
 ```
