@@ -2,7 +2,7 @@
 
 |year|busy week|
 |----|---------|
-|2025|[February](2025-2) (virtual)]
+|2025|[February](2025-2) (virtual)|
 |2024|[August](2024-2) (Olsztyn)|
 |2024|[February](2024-1) (virtual)|
 |2023|[July](2023-1) (Paris)|
