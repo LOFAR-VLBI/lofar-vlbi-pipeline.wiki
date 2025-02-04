@@ -7,5 +7,6 @@ Front end needs to
 - Type of delay solution: none, applied to phases, applied to phases and with TEC values
 - Number of directions
 - Then return
-     array of phases as function of (time,channel,antenna,direction)
-     whether solution is stokes I or (X,Y)
+     * array of phases as function of (time,channel,antenna,direction)
+     * whether solution is stokes I or (X,Y)
+
