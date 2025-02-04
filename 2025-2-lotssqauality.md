@@ -20,3 +20,27 @@ Front end needs to
 Back end needs to
 
 - For each antenna/direction:
+
+Code for examining h5 file contents:
+import h5py
+
+# Open the HDF5 file in read mode
+with h5py.File('LoTSS-solutions/cal_solutions.h5', 'r') as f:
+    # Function to print dataset details
+    def print_dataset_info(group_name, group):
+        print(f"\n--- Contents of '{group_name}' ---")
+        for key in group.keys():
+            item = group[key]
+            if isinstance(item, h5py.Dataset):  # If it's a dataset
+                print(f"Dataset '{key}': Shape = {item.shape}, Type = {item.dtype}")
+                print(f"First few values:\n{item[:5]}\n")
+            elif isinstance(item, h5py.Group):  # If it's another group
+                print(f"Group '{key}' (contains nested datasets)")
+
+    # Print details of 'calibrator' group
+    print_dataset_info('calibrator', f['calibrator'])
+
+    # Print details of 'target' group
+    print_dataset_info('target', f['target'])
+
+
