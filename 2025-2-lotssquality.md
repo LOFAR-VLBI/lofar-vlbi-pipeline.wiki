@@ -20,6 +20,7 @@ Front end needs to
 
 Some thoughts on the cal_solutions.h5:
 
+- From LINC, so no international stations (present in array but no solutions)
 - Weights are all 1 (so not much use)
 - Difference between TGSSscalarphase and TGSSscalarphase_final is apparently that the first is after sc to TGSS model, _final is after one iteration using the image from the former
 - cal_solutions.h5 looks pretty disastrous from the RS antennas - phase on each channel is OK but large apparent delay variations with time (not sure if this is a feature?)
