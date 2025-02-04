@@ -10,3 +10,6 @@ Front end needs to
      * array of phases as function of (time,channel,antenna,direction)
      * whether solution is stokes I or (X,Y)
 
+Back end needs to
+
+- For each antenna/direction:
