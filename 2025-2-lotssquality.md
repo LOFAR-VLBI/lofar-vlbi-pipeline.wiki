@@ -7,7 +7,7 @@ Front end needs to
   number of polarizations (i.e. solutions wrt Stokes I or separately for X/Y)
 - Return list of antennas (in order of antenna columns in data arrays)
 - Type of delay solution: none, applied to phases, applied to phases and with TEC values
-- If solution weights are available and not all the same (seem to be all 1 in the h5 files from LINC)
+- If solution weights are available **and not all the same (seem to be all 1 in the h5 files from LINC)**
 - Number of directions
 - Then return if available (some standard Null if not)
      * dictionary of metadata
