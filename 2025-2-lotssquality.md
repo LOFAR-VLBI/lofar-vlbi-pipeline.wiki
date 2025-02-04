@@ -80,6 +80,6 @@ with h5py.File('LoTSS-solutions/cal_solutions.h5', 'r') as f:
 
 </pre>
 
-Having looked all the way through, and bearing in mind that none of the LBCS metrics work for the h5 file (no dual-polarization solutions or weights anywhere) I think we need a metric which says "the following represents a bad solution". (I don't necessarily think it's a bad solution because the phase goes round fast, but mainly because the delay (phase slope with frequency) changes very fast, so the statistic should probably mainly reflect that).
+Having looked all the way through, and bearing in mind that none of the LBCS metrics work for the h5 file (no dual-polarization solutions or weights anywhere) I think we need a metric which says "the following represents a bad solution". (I don't necessarily think it's a bad solution because the phase goes round fast, but mainly because (i) the delay [phase slope with frequency] changes very fast, and (ii) the phase slope with frequency at most times is so unsmooth, so the statistic should probably mainly reflect that).
 
 ![Screenshot from 2025-02-04 11-34-37](https://github.com/user-attachments/assets/a5a725b6-cc40-47de-85c6-07b3c0e29a7a)
