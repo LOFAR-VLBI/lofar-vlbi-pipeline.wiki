@@ -28,6 +28,8 @@ import h5py
 
 # Open the HDF5 file in read mode
 with h5py.File('LoTSS-solutions/cal_solutions.h5', 'r') as f:
+    print(f.keys())
+
     # Function to print dataset details
     def print_dataset_info(group_name, group):
         print(f"\n--- Contents of '{group_name}' ---")
