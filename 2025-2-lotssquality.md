@@ -17,9 +17,12 @@ Front end needs to
      * whether solution is stokes I or (X,Y)
      * TEC solution as function of (time, antenna, direction)
 
-Back end needs to
 
-- For each antenna/direction:
+Some thoughts on the cal_solutions.h5:
+
+- Weights are all 1 (so not much use)
+- Difference between TGSSscalarphase and TGSSscalarphase_final is apparently that the first is after sc to TGSS model, _final is after one iteration using the image from the former
+- cal_solutions.h5 looks pretty disastrous from the RS antennas - phase on each channel is OK but large apparent delay variations with time (not sure if this is a feature?)
 
 Code for examining h5 file contents:
 
