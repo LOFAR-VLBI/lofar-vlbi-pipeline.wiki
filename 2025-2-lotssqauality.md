@@ -3,12 +3,19 @@ Some notes (Tuesday)
 Front end needs to
 
 - Identify which type of file (npz, h5)
-- Return list of antennas (in order of antenna columns)
+- Identify date / basic metadata (SAS no if available) in standard dictionary format TBD, type of object/observation if available,
+  number of polarizations (i.e. solutions wrt Stokes I or separately for X/Y)
+- Return list of antennas (in order of antenna columns in data arrays)
 - Type of delay solution: none, applied to phases, applied to phases and with TEC values
+- If solution weights are available
 - Number of directions
-- Then return
-     * array of phases as function of (time,channel,antenna,direction)
+- Then return if available (some standard Null if not)
+     * dictionary of metadata
+     * array of phases as function of (time,channel,antenna,direction) (polarization if available)
+     * similar array of amplitudes
+     * array of solution weights as function of (time, antenna, direction) (polarization if available)
      * whether solution is stokes I or (X,Y)
+     * TEC solution as function of (time, antenna, direction)
 
 Back end needs to
 
