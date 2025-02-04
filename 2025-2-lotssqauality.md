@@ -22,6 +22,8 @@ Back end needs to
 - For each antenna/direction:
 
 Code for examining h5 file contents:
+
+<pre>
 import h5py
 
 # Open the HDF5 file in read mode
@@ -42,5 +44,5 @@ with h5py.File('LoTSS-solutions/cal_solutions.h5', 'r') as f:
 
     # Print details of 'target' group
     print_dataset_info('target', f['target'])
-
+</pre>
 
