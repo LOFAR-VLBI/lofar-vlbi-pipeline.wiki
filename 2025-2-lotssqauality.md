@@ -48,3 +48,30 @@ with h5py.File('LoTSS-solutions/cal_solutions.h5', 'r') as f:
     print_dataset_info('target', f['target'])
 </pre>
 
+The code belows shows all the available levels of the datasets of the h5 file:
+<pre>
+import h5py
+
+# Open the HDF5 file in read mode
+with h5py.File('LoTSS-solutions/cal_solutions.h5', 'r') as f:
+    print("Top-level keys:", list(f.keys()))
+
+    def print_dataset_info(name, obj):
+        """Recursively prints details of datasets, including nested ones."""
+        if isinstance(obj, h5py.Dataset):  # If it's a dataset
+            print(f"\nDataset '{name}': Shape = {obj.shape}, Type = {obj.dtype}")
+            print(f"First few values:\n{obj[:5]}\n")
+        elif isinstance(obj, h5py.Group):  # If it's a group, explore further
+            print(f"\nGroup '{name}': (Contains nested datasets or subgroups)")
+            for key in obj.keys():
+                print_dataset_info(f"{name}/{key}", obj[key])  # Recursive call
+
+    # Print details of 'calibrator' group
+    print("\n--- Exploring 'calibrator' Group ---")
+    print_dataset_info('calibrator', f['calibrator'])
+
+    # Print details of 'target' group
+    print("\n--- Exploring 'target' Group ---")
+    print_dataset_info('target', f['target'])
+
+</pre>
