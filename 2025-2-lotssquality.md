@@ -101,7 +101,7 @@ for i in range(test3.shape[0]):
 </pre>
 and then one might be able to use the mean change in the third coefficient as a quality indicator (i.e. how does the curvature of the values in each row change as you go up). But I think that we anyway need some good h5 files to see if this is any use.
 
----- added Wednesday pm (Neal) ---
+---- added Wednesday pm (Neal, unfortunately teaching all Thursday) ---
 
 Managed to get some "good" (solutions from low-rms observations in Tim catalogue) and "bad" ones. Some difficulties: (i) rclone hangs on >50% of downloads; (ii) appear to be two types, one with very few channels and TGSSphase solutions, and one with lots of channels and TGSSscalarphase (done with stokes I). Following plot is the random selection (L7* and L8* are "bad")
 
