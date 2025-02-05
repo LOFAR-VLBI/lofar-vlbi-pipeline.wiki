@@ -1,0 +1,28 @@
+## Goals
+
+- Fit a spectrum from trusted surveys and/or NED within `plot_field.py` that can then be used later on within the pipeline.
+
+## Accomplishments
+
+- Automatically plotting spectra for every source within the delay calibrator table and saving fitting parameters within `delay_calibrators.csv`.
+- Currently it will save parameters from trusted surveys, and if that's unavailable it will save parameters from NED, stating which one.
+
+### Example Plot: 
+
+For The source: `--RA=193.747 --DEC=44.160`
+
+From Trusted Surveys:
+![spectrum_193 747_44 160](https://github.com/user-attachments/assets/8afa41ed-b29a-474e-a839-a979607bbf8b)
+
+From NED:
+![spectrum_193 747_44 160_NED](https://github.com/user-attachments/assets/77cd5228-a966-4ae8-a88d-c3fa8e66458f)
+
+Delay Calibrator table (First and last 4 columns):
+
+![Screenshot 2025-02-05 at 10 42 16](https://github.com/user-attachments/assets/e3e59cb3-c886-4125-9b6c-2ddcf7942262)
+
+
+
+
+
+
