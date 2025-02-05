@@ -21,7 +21,10 @@ Delay Calibrator table (First and last 4 columns):
 
 ![Screenshot 2025-02-05 at 10 42 16](https://github.com/user-attachments/assets/e3e59cb3-c886-4125-9b6c-2ddcf7942262)
 
+## To Dos:
 
+- Check fluxes from Trusted sources since there may be an issue with Vizier. 
+- Characterise the difference in the in-band Spectra 
 
 
 
