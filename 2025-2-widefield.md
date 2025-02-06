@@ -39,4 +39,5 @@ _Figure 3: Solution stability as a function of self-calibration cycle, where the
 ### Postprocessing CWL Workflow
 
 * Wrote a CWL workflow for postprocessing wide-field images, containing: 
-1.  `source_finding.cwl` - creates source_catalouge.fits containing detections above threshold limit of 5sigma (default) for both pixel and island detections
+1.  `source_finding.cwl` - creates `source_catalouge.fits` containing detections above threshold limit of 5sigma (default) for both pixel and island detections for an input image using `pyBDSF`.
+2.  `astrometry.cwl` - creates `.png` file which demonstates the astrometry offsets between input catalouge (e.g. LoTSS) and image catalouge. Also creates two `.csv` files, one containing the RA offsets, and the other Dec offsets.  
