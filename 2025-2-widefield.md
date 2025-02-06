@@ -19,7 +19,7 @@
   2. Dynamic range and RMS have improved compared to the initial image (see Figure 2).
   3. Solutions are stable, which means that the solutions haven't changed significantly compared to the previous cycle (see Figure 3).
 * The final output of the workflow has merged the best solutions of the best calibrators into a final solution file, which is the input of the   1.2" imaging step.
-* Alternatively, we are also adding a postage-stamp mode, that only runs the relevant calibration steps and skips the wide-field steps.
+* We are also adding a postage-stamp mode, that only runs the relevant calibration steps and skips the wide-field steps.
 
 <img src="https://github.com/user-attachments/assets/4c9b7d20-2bc3-49e5-a38c-b002ad4385aa" width="800" alt="Description of image">
 
