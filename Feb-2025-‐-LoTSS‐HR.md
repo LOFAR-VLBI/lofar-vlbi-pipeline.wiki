@@ -29,8 +29,7 @@ Testing of an initial scratch-version was therefore shifted back to cosma while 
 
 ## Automated processsing started
   * Azimuth (Matthijs)
-  * Spider (Tim)
-
+  * Spider (Tim & Roland)
 
 ## LoTSS-HR and ILoTSS processing diverge
   * created a branch on lotss-hba-survey to start this. LoTSS-HR won't need/use ddfpipeline solutions as it will just be postage stamps
