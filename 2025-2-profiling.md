@@ -33,7 +33,7 @@ More detailed profiling information can hopefully be extracted using [PyProfQueu
 PyProfQueue assumes that SLURM jobs are submitted through a batch script, which it uses to insert profiling code.
 Unfortunately, toil internally constructs a command line string, which it then submits to sbatch using a subprocess (see figure).
 Sbatch then creates a virtual batch script, which resides in memory and cannot be accessed externally.
-<img width="1514" alt="Profiling scheme" src="https://github.com/user-attachments/files/18698562/diagram.pdf" />
+<img width="1514" alt="Profiling scheme" src="https://github.com/user-attachments/assets/f33253fc-e353-4bb9-aa9d-092f9de74cdf" />
 PyProfQueue cannot be embedded into this without altering the toil source code.
 
 Alternatively, a wrapper script can be made which employs a type of shadowing for the sbatch command.
