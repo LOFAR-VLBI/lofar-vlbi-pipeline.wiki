@@ -35,3 +35,5 @@ _Figure 2: RMS and dynamic range as a function self-calibration cycle._
 
 _Figure 3: Solution stability as a function of self-calibration cycle, where the current solution set is compared with the previous one. The metrics are: the standard deviation of the difference in phases and the standard deviation of the ratio in amplitudes._
 
+
+### Postprocessing CWL Workflow
