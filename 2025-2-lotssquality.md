@@ -113,3 +113,15 @@ Managed to get some "good" (solutions from low-rms observations in Tim catalogue
 
 No obvious answer - finding a metric to make L755093 "bad" is possible, but not the others when compared to L2031740. (L2023537 is a TGSSphase one).
 
+Marcin on Thursday:
+
+I searched for good solutions and have found only h5 files with TGSSphase solutions (i.e. concatenated into about 2MHz frequency bins). Most of them are 8 hour observations, lower declination targets are 4 hour observations.
+
+I have not found h5 files for observations scheduled before cycle 10 (and a few observations after cycle 10 were also missing).
+
+![6](https://github.com/user-attachments/assets/53ecd51e-bebb-4be5-9bc4-9d8978d2087a)
+![5](https://github.com/user-attachments/assets/469e175d-65c3-4526-bdf6-32984410b172)
+![4](https://github.com/user-attachments/assets/b5aa6f40-4e4c-493e-9445-d02986189984)
+![3](https://github.com/user-attachments/assets/a3d9ae3a-2617-43e7-990e-2229ec6beeaf)
+![2](https://github.com/user-attachments/assets/64a5d8e9-4d53-4842-acf0-eed7bb6bded4)
+![1](https://github.com/user-attachments/assets/031f9b48-4424-43d3-bd52-3fc700904e54)
