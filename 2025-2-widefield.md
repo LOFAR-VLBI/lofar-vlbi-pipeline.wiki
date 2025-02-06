@@ -12,11 +12,26 @@
 
 ### Automatic direction-dependent calibration
 * We wrote a CWL workflow that wraps split-directions (to split out directions of potential calibrators) with calibrator selection and 2 calibration steps:
-  1. 6" DDE-calibration in facet-mode with facetselfcal.
-  2. 0.3" phase-up postage stamp calibration with facetselfcal with resetting (most of) the Dutch stations and automatically determined parameters, depending on their phasediff-score (see Section 3.3.1 from de Jong et al. (2024; https://arxiv.org/pdf/2407.13247)).
-* Updated facetselfcal such that it can perform eary-stopping selection when self-calibration has converged. This depends on 3 criteria:
-  1. Neural network score below <0.5, which means that the image has no or very minor artefacts.
-  2. Solutions are stable, which means that the solutions haven't changed significantly compared to the previous cycle.
-  3. Dynamic range and RMS have improved compared to the initial image.
+  1. 6" DDE-calibration in facet-mode with `facetselfcal`.
+  2. 0.3" phase-up postage stamp calibration with `facetselfcal` with resetting (most of) the Dutch stations and automatically determined parameters, depending on their phasediff-score (see Section 3.3.1 from de Jong et al. (2024; https://arxiv.org/pdf/2407.13247)).
+* Updated `facetselfcal` such that it can perform eary-stopping selection when self-calibration has converged. This depends on 3 criteria:
+  1. Neural network score below <0.5, which means that the image has no or very minor artefacts (see Figure 1).
+  2. Dynamic range and RMS have improved compared to the initial image (see Figure 2).
+  3. Solutions are stable, which means that the solutions haven't changed significantly compared to the previous cycle (see Figure 3).
 * The final output of the workflow has merged the best solutions of the best calibrators into a final solution file, which is the input of the   1.2" imaging step.
 * Alternatively, we are also adding a postage-stamp mode, that only runs the relevant calibration steps and skips the wide-field steps.
+
+<img src="https://github.com/user-attachments/assets/4c9b7d20-2bc3-49e5-a38c-b002ad4385aa" width="800" alt="Description of image">
+
+<img src="https://github.com/user-attachments/assets/55402f36-3a6e-4974-bbfd-017777ae9f9f" width="800" alt="Description of image">
+
+Figure 1: Neural network deciding when image is 'good enough', where scores below 0.5 are good.
+
+<img src="https://github.com/user-attachments/assets/a60899d8-d5fb-424d-aa4c-524a9f1bf969" width="400" alt="Description of image">
+
+Figure 2: RMS and dynamic range as a function self-calibration cycle.
+
+<img src="https://github.com/user-attachments/assets/31001c81-318d-499b-803a-47488c4fb7ca" width="400" alt="Description of image">
+
+Figure 3: Solution stability as a function of self-calibration cycle, where the current solution set is compared with the previous one. The metrics are: the standard deviation of the difference in phases and the standard deviation of the ratio in amplitudes.
+
