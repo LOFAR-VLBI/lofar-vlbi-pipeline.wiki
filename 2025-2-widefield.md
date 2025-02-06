@@ -38,5 +38,5 @@ _Figure 3: Solution stability as a function of self-calibration cycle, where the
 
 ### Postprocessing CWL Workflow
 
-* Wrote a CWL workflow for postprocessing wide-field images, containing:
-       1.  `source_finding.cwl` - creates source_catalouge.fits containing detections above threshold limit of 5sigma (default) for both pixel and island detections
+* Wrote a CWL workflow for postprocessing wide-field images, containing: 
+1.  `source_finding.cwl` - creates source_catalouge.fits containing detections above threshold limit of 5sigma (default) for both pixel and island detections
