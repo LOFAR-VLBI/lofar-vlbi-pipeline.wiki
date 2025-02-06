@@ -26,3 +26,26 @@ The following is a quick example of a possible plot, showing the clock time in s
 <img width="1514" alt="Screenshot 2025-02-05 at 17 29 36" src="https://github.com/user-attachments/assets/fa0d06cb-7ea8-423d-8ada-6a313130e749" />
 <br>
 The same plot can be produced to show memory and CPU stats (to be done).
+
+## Embedding Pyprofqueue
+
+More detailed profiling information can hopefully be extracted using [PyProfQueue](https://github.com/uksrc-developers/PyProfQueue).
+PyProfQueue assumes that SLURM jobs are submitted through a batch script, which it uses to insert profiling code.
+Unfortunately, toil internally constructs a command line string, which it then submits to sbatch using a subprocess (see figure).
+Sbatch then creates a virtual batch script, which resides in memory and cannot be accessed externally.
+[diagram.pdf](https://github.com/user-attachments/files/18698562/diagram.pdf)
+PyProfQueue cannot be embedded into this without altering the toil source code.
+
+Alternatively, a wrapper script can be made which employs a type of shadowing for the sbatch command.
+The script would intercept the command line string, extract all relevant parameters from it and construct a real (non-virtual) batch script.
+This batch script can then be supplied to PyProfQueue, which can then handle the profiling.
+It should then be possible to extract the profiling information per job.
+
+The following tasks have to be completed before 
+* Write a wrapper script which overwrites the sbatch command which is used by slurm.
+* Extract all parameters from the command line string described above and construct a batch script for PyProfQueue (PyProfQueue can be imported into the wrapper script). (Probably the simplest task; currently in progress).
+* Allow PyProfQueue to perform the batch submission and profiling, and extract the profiling information afterwards.
+* Ensure that all relevant exit codes are passed back to toil.
+
+An important caveat is that PyProfQueue appears to be designed to extract a single batch job.
+It isn't clear if it is possible (or straightforward) to combine the data from several batch jobs (e.g. several A-team clipping steps done in parallel).
