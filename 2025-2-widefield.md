@@ -25,13 +25,13 @@
 
 <img src="https://github.com/user-attachments/assets/55402f36-3a6e-4974-bbfd-017777ae9f9f" width="800" alt="Description of image">
 
-Figure 1: Neural network deciding when image is 'good enough', where scores below 0.5 are good.
+_Figure 1: Neural network deciding when image is 'good enough', where scores below 0.5 are good._
 
 <img src="https://github.com/user-attachments/assets/a60899d8-d5fb-424d-aa4c-524a9f1bf969" width="400" alt="Description of image">
 
-Figure 2: RMS and dynamic range as a function self-calibration cycle.
+_Figure 2: RMS and dynamic range as a function self-calibration cycle._
 
 <img src="https://github.com/user-attachments/assets/31001c81-318d-499b-803a-47488c4fb7ca" width="400" alt="Description of image">
 
-Figure 3: Solution stability as a function of self-calibration cycle, where the current solution set is compared with the previous one. The metrics are: the standard deviation of the difference in phases and the standard deviation of the ratio in amplitudes.
+_Figure 3: Solution stability as a function of self-calibration cycle, where the current solution set is compared with the previous one. The metrics are: the standard deviation of the difference in phases and the standard deviation of the ratio in amplitudes._
 
