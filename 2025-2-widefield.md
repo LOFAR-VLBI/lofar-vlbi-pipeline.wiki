@@ -58,13 +58,13 @@ _Figure 5: Workflow corresponding to dd-calibration.cwl workflow._
 
 Ran CWL workflow on Bootes 1.2" resolution image which shows manageable offsets in both astrometry and flux scaling which require correcting (as expected).
 
-<img src="https://github.com/user-attachments/assets/5ff9588e-9a5c-481c-9692-e27e5aa3a6f9" width="700">
+<img src="https://github.com/user-attachments/assets/b1f5a5ee-299a-4878-85b5-b8478b186882" width="700">
 
 _Figure 6: Product of `astrometry.cwl` for the Bootes 1.2" image. Shows the offset in both RA and DEC between optRA and optDec from optical crossmatches for the 6" image, and the positions of sources from the source catalouge produced from `source_finding.cwl`._ 
 
-<img src="https://github.com/user-attachments/assets/47ff0856-6e6e-4eac-9b0b-d35568d9a36d" width="500">
+<img src="https://github.com/user-attachments/assets/180a3ae5-9e0d-4e22-a329-92fc11878b87" width="500">
 
-_Figure 7: Product of `flux_scaling.cwl` for the Bootes 1.2" image. Shows variation in flux measurements from pyBSDF for 1.2" image against flux measurements from LoTSS Deep. Solid pink line demonstrates the 1-1 line between values._ 
+_Figure 7: Product of `flux_scaling.cwl` for the Bootes 1.2" image. Shows variation in flux measurements from pyBSDF for 1.2" image against flux measurements from LoTSS Deep. Solid black line demonstrates the 1-1 line between values._ 
 
 ### Intermediate resolution imaging
 
