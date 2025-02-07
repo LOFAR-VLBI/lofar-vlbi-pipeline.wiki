@@ -150,3 +150,9 @@ Some thoughts/notes:
 | ---- | --- |
 | ![rs305hba_880032](https://github.com/user-attachments/assets/c00b28d2-6cde-40a0-b922-f05deefb4b3b) | ![rs503hba_880032](https://github.com/user-attachments/assets/096bd049-ee5a-4593-93e0-cd1148e78046) |
 * I downloaded three h5 files for poor quality images and two of them had only one polarization. One with good TGSSphase_final instead of TGSSphase solutions.
+
+next steps:
+
+* continue metric / list against times/antennas
+* consult Michiel
+* (discuss anomalies - different download/format problems)
