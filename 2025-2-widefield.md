@@ -20,7 +20,9 @@
   1. Neural network score below <0.5, which means that the image has no or very minor artefacts (see Figure 1).
   2. Dynamic range and RMS have improved compared to the initial image (see Figure 2).
   3. Solutions are stable, which means that the solutions haven't changed significantly compared to the previous cycle (see Figure 3).
-* The final output of the workflow has merged the best solutions of the best calibrators into a final solution file, which is the input of the   1.2" imaging step.
+
+`facetselfcal` can based on these criteria determine if self-calibration converged or starts to diverge (see Figure 4 for an extreme case).
+* The final output of the workflow returns the merge of the best solutions of the best calibrators into a final solution file, which is the input of the   1.2" imaging step.
 * We are also adding a postage-stamp mode, that only runs the relevant calibration steps for postage stamp imaging and skips the wide-field steps.
 * Split-directions has also more flexibility, by accepting MeasurementSets that have in-field calibration solutions already applied.
 
@@ -38,9 +40,13 @@ _Figure 2: RMS and dynamic range as a function self-calibration cycle._
 
 _Figure 3: Solution stability as a function of self-calibration cycle, where the current solution set is compared with the previous one. The metrics are: the standard deviation of the difference in phases and the standard deviation of the ratio in amplitudes._
 
+<img src="https://github.com/user-attachments/assets/65b2f87b-ea5d-43bc-9a9b-d5cc300bacef" width="400" alt="Description of image">
+
+_Figure 4: Converging or diverging self-calibration._
+
 ![image](https://github.com/user-attachments/assets/e64cf413-5875-4076-b56a-bfcb10dba755)
 
-_Figure 4: Workflow corresponding to dd-calibration.cwl workflow._
+_Figure 5: Workflow corresponding to dd-calibration.cwl workflow._
 
 
 ### Postprocessing CWL Workflow
@@ -52,15 +58,13 @@ _Figure 4: Workflow corresponding to dd-calibration.cwl workflow._
 
 Ran CWL workflow on Bootes 1.2" resolution image which shows manageable offsets in both astrometry and flux scaling which require correcting (as expected).
 
-<img src="https://github.com/user-attachments/assets/e218908a-26fb-4ef6-8cee-fdb0f5209115" width="700">
+<img src="https://github.com/user-attachments/assets/5ff9588e-9a5c-481c-9692-e27e5aa3a6f9" width="700">
 
+_Figure 6: Product of `astrometry.cwl` for the Bootes 1.2" image. Shows the offset in both RA and DEC between optRA and optDec from optical crossmatches for the 6" image, and the positions of sources from the source catalouge produced from `source_finding.cwl`._ 
 
-_Figure 5: Product of `astrometry.cwl` for the Bootes 1.2" image. Shows the offset in both RA and DEC between optRA and optDec from optical crossmatches for the 6" image, and the positions of sources from the source catalouge produced from `source_finding.cwl`._ 
+<img src="https://github.com/user-attachments/assets/47ff0856-6e6e-4eac-9b0b-d35568d9a36d" width="500">
 
-<img src="https://github.com/user-attachments/assets/4ae44564-5724-4016-aaa4-1c5804b6486f" width="500">
-
-
-_Figure 6: Product of `flux_scaling.cwl` for the Bootes 1.2" image. Shows variation in flux measurements from pyBSDF for 1.2" image against flux measurements from LoTSS Deep. Solid black line demonstrates the 1-1 line between values._ 
+_Figure 7: Product of `flux_scaling.cwl` for the Bootes 1.2" image. Shows variation in flux measurements from pyBSDF for 1.2" image against flux measurements from LoTSS Deep. Solid pink line demonstrates the 1-1 line between values._ 
 
 ### Intermediate resolution imaging
 
@@ -87,8 +91,14 @@ Workflows for the final 0.3" and 0.6" facet imaging have been drafted.
 
 ### Next steps
 
-For postprocessing scripts, incorporate corrections to the astrometry as well as flux scaling and merge into VLBI_CWL. Also check facet variation, may have to for this workflow for individual facets and correct facets individually. Also incorporate a SNR cut off to ensure mainly using compact sources to determine offsets/variations.
+* For postprocessing scripts, incorporate corrections to the astrometry as well as flux scaling and merge into VLBI_CWL. Also check facet variation, may have to for this workflow for individual facets and correct facets individually. Also incorporate a SNR cut off to ensure mainly using compact sources to determine offsets/variations.
 
-Automatic selection of the best delay calibrator is still the weak point of an end-to-end processing chain.
+* Testing, testing, testing ... Using new observations for fine-tuning automated DD calibration parameters (currently only based on ELAIS-N1 data).
 
-Extra busyweek to review all the merge requests.
+* Test and update automatic selection of the best delay calibrator. This is still a weak point for an end-to-end automated processing chain.
+
+* Automated calibration parameter-tuning for delay calibration (similar to DD calibration parameters). This is currently still a manual step.
+
+* Automated post-calibration after facet-subtraction to refine image quality. This has so far only been tested on a few facets from ELAIS-N1.
+
+* Extra busyweek to review all the merge requests.
