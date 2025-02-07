@@ -21,9 +21,11 @@ Delay Calibrator table (First and last 4 columns):
 
 ![Screenshot 2025-02-05 at 10 42 16](https://github.com/user-attachments/assets/e3e59cb3-c886-4125-9b6c-2ddcf7942262)
 
-## Errors
+---
 
-With errors included, some example plots appear as:
+## Uncertainties
+
+With uncertainties included, some example plots appear as:
 ![spectrum_193 185_54 381](https://github.com/user-attachments/assets/6f8e94cf-09e5-4a2b-add2-79eb42da438f)
 
 
@@ -67,3 +69,4 @@ It runs as:
 - Look into some possible issues from attempting to use NED
 - Discuss with those building integrated pipeline if this format is optimal
 - Add some documentation to the lofar-vlbi page on this addition
+- Verify that the comission requirement is met!
