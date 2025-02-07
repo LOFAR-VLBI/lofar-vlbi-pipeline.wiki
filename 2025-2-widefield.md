@@ -37,6 +37,10 @@ _Figure 2: RMS and dynamic range as a function self-calibration cycle._
 
 _Figure 3: Solution stability as a function of self-calibration cycle, where the current solution set is compared with the previous one. The metrics are: the standard deviation of the difference in phases and the standard deviation of the ratio in amplitudes._
 
+![image](https://github.com/user-attachments/assets/e64cf413-5875-4076-b56a-bfcb10dba755)
+
+_Figure 4: Workflow corresponding to dd-calibration.cwl workflow._
+
 
 ### Postprocessing CWL Workflow
 
@@ -49,11 +53,11 @@ Ran CWL workflow on Bootes 1.2" resolution image which shows manageable offsets 
 
 <img src="https://github.com/user-attachments/assets/5ff9588e-9a5c-481c-9692-e27e5aa3a6f9" width="700">
 
-_Figure 4: Product of `astrometry.cwl` for the Bootes 1.2" image. Shows the offset in both RA and DEC between optRA and optDec from optical crossmatches for the 6" image, and the positions of sources from the source catalouge produced from `source_finding.cwl`._ 
+_Figure 5: Product of `astrometry.cwl` for the Bootes 1.2" image. Shows the offset in both RA and DEC between optRA and optDec from optical crossmatches for the 6" image, and the positions of sources from the source catalouge produced from `source_finding.cwl`._ 
 
 <img src="https://github.com/user-attachments/assets/47ff0856-6e6e-4eac-9b0b-d35568d9a36d" width="500">
 
-_Figure 5: Product of `flux_scaling.cwl` for the Bootes 1.2" image. Shows variation in flux measurements from pyBSDF for 1.2" image against flux measurements from LoTSS Deep. Solid pink line demonstrates the 1-1 line between values._ 
+_Figure 6: Product of `flux_scaling.cwl` for the Bootes 1.2" image. Shows variation in flux measurements from pyBSDF for 1.2" image against flux measurements from LoTSS Deep. Solid pink line demonstrates the 1-1 line between values._ 
 
 ### Intermediate resolution imaging
 
