@@ -154,5 +154,6 @@ Some thoughts/notes:
 next steps:
 
 * continue metric / list against times/antennas
-* consult Michiel
+* generate instruction (do not proceed further; proceed without some antennas; proceed for some timerange; proceed)
+* consult Michiel about all the above
 * (discuss anomalies - different download/format problems)
