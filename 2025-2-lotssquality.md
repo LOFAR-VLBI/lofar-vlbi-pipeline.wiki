@@ -138,3 +138,8 @@ I have not found h5 files for observations scheduled before cycle 10 (and a few 
 
 Some thoughts/notes:
 * Things identified as "bad" by eye do not show significant X-Y differences - so solutions are not random noise, they are highly variable but consistently so in both polarizations. So the phases appear to be being followed properly in each 2-MHz channel, they are just going around very fast (fast enough for there to be >1 rad variations at given times between each channel, hence producing random glitches in any 100-kHz channelized data they are applied to).
+
+*Do we need to add the antenna names to the table id? Sometimes solutions look better for different antennas, e.g. in L880032 
+|   |  |
+| ---- | --- |
+| ![rs305hba_880032](https://github.com/user-attachments/assets/c00b28d2-6cde-40a0-b922-f05deefb4b3b) | ![rs503hba_880032](https://github.com/user-attachments/assets/096bd049-ee5a-4593-93e0-cd1148e78046) |
