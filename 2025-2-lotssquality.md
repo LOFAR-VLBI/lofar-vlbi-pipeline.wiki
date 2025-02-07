@@ -141,7 +141,7 @@ I have not found h5 files for observations scheduled before cycle 10 (and a few 
 | L2019219 | Bad | 0.36 | 0.28 |
 
 Some thoughts/notes:
-* Things identified as "bad" by eye do not show significant X-Y differences - so solutions are not random noise, they are highly variable but consistently so in both polarizations. So the phases appear to be being followed properly in each 2-MHz channel, they are just going around very fast (fast enough for there to be >1 rad variations at given times between each channel, hence producing random glitches in any 100-kHz channelized data they are applied to).
+* Things identified as "bad" by eye do not show significant X-Y differences - so solutions are not random noise, they are highly variable but consistently so in both polarizations. So the phases appear to be being followed properly in each 2-MHz channel, they are just going around very fast. Very fast = fast enough for there to be >1 rad variations at given times between each channel, hence producing random glitches in any 100-kHz channelized data they are applied to. (And if the RS phases are like this, the international stations are guaranteed hopeless).
 * Metric 1 (M1): for RS310 between 160-200 minutes in: np.mean(np.abs(np.gradient(np.unwrap(phase on middle channel)))). Unduly penalises 661210 for a small bad bit in the middle.
 * M2: as M1, but median instead of mean
 
