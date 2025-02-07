@@ -128,13 +128,13 @@ I have not found h5 files for observations scheduled before cycle 10 (and a few 
 
 | Table ID | Eyeball evaluation | Metric 1.... |
 | -------- | ------------------ | ------------ |
-| L661210 | Good | |
-| L798364 | Good | |
-| L2023537 | Usable | |
-| L2019040 | Good in parts, else borderline | |
-| L2023537 | Usable | |
-| L880032 | Bad | |
-| L2031726 | Bad | |
+| L661210 | Good | 0.20 |
+| L798364 | Good | 0.08 |
+| L2023537 | Usable | 0.17 |
+| L2019040 | Good in parts, else borderline | nan |
+| L793660 | Usable | 0.19|
+| L880032 | Bad | 0.42 |
+| L2031726 | Bad | 0.33 |
 
 Some thoughts/notes:
 * Things identified as "bad" by eye do not show significant X-Y differences - so solutions are not random noise, they are highly variable but consistently so in both polarizations. So the phases appear to be being followed properly in each 2-MHz channel, they are just going around very fast (fast enough for there to be >1 rad variations at given times between each channel, hence producing random glitches in any 100-kHz channelized data they are applied to).
