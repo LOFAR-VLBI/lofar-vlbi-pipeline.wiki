@@ -17,6 +17,17 @@ Front end needs to
      * whether solution is stokes I or (X,Y)
      * TEC solution as function of (time, antenna, direction)
 
+| Table ID | Eyeball evaluation | Metric 1.... |
+| -------- | ------------------ | ------------ |
+| L661210 | Good | |
+| L798364 | Good | |
+| L2023537 | Usable | |
+| L2019040 | Good in parts, else borderline | |
+| L2023537 | Usable | |
+| L880032 | Bad | |
+| L2031726 | Bad | |
+
+
 
 Some thoughts on the cal_solutions.h5:
 
@@ -125,3 +136,4 @@ I have not found h5 files for observations scheduled before cycle 10 (and a few 
 ![3](https://github.com/user-attachments/assets/a3d9ae3a-2617-43e7-990e-2229ec6beeaf)
 ![2](https://github.com/user-attachments/assets/64a5d8e9-4d53-4842-acf0-eed7bb6bded4)
 ![1](https://github.com/user-attachments/assets/031f9b48-4424-43d3-bd52-3fc700904e54)
+
