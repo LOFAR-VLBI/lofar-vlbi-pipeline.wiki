@@ -7,6 +7,7 @@
 * Develop automatic direction-dependent calibration workflow that takes the data after delay-calbration and returns a set of final solutions, without the need of human intervention. This follows from the [Busy Week February 2024](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Automatic-direction-dependent-calibrator-selection).
 * Make workflow for 1.2" imaging after the direction-dependent workflow
 * Make workflow for post-processing (flux-scaling and astrometry)
+* Plan next steps
 
 ## Results
 
