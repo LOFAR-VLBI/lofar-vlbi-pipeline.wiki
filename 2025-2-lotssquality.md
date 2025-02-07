@@ -138,8 +138,9 @@ I have not found h5 files for observations scheduled before cycle 10 (and a few 
 
 Some thoughts/notes:
 * Things identified as "bad" by eye do not show significant X-Y differences - so solutions are not random noise, they are highly variable but consistently so in both polarizations. So the phases appear to be being followed properly in each 2-MHz channel, they are just going around very fast (fast enough for there to be >1 rad variations at given times between each channel, hence producing random glitches in any 100-kHz channelized data they are applied to).
+* Metric 1: for RS310 between 160-200 minutes in: np.mean(np.abs(np.gradient(np.unwrap(phase on middle channel)))). Unduly penalises 661210 for a small bad bit in the middle.
 
-*Do we need to add the antenna names to the table id? Sometimes solutions look better for different antennas, e.g. in L880032 
+*Do we need to add the antenna names to the table id? Sometimes solutions look better for different antennas, e.g. in L880032 [Yes - we should do for each antenna and with some idea of whether it is bad all the way through, and with middle channel vs. all channels]
 |   |  |
 | ---- | --- |
 | ![rs305hba_880032](https://github.com/user-attachments/assets/c00b28d2-6cde-40a0-b922-f05deefb4b3b) | ![rs503hba_880032](https://github.com/user-attachments/assets/096bd049-ee5a-4593-93e0-cd1148e78046) |
