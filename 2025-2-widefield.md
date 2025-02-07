@@ -63,6 +63,6 @@ It will take a delay-calibrated input dataset and direction-dependent calibratio
 
 ### Next steps
 
-For postprocessing scripts, incorporate corrections to the astrometry as well as flux scaling and merge into VLBI_CWL. Also check facet variation, may have to for this workflow for individual facets and correct facets individually. 
+For postprocessing scripts, incorporate corrections to the astrometry as well as flux scaling and merge into VLBI_CWL. Also check facet variation, may have to for this workflow for individual facets and correct facets individually. Also incorporate a SNR cut off to ensure mainly using compact sources to determine offsets/variations.
 
 Extra busyweek to review all the merge requests.
