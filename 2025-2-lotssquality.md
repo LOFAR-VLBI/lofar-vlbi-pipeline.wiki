@@ -145,7 +145,8 @@ Some thoughts/notes:
 * Metric 1 (M1): for RS310 between 160-200 minutes in: np.mean(np.abs(np.gradient(np.unwrap(phase on middle channel)))). Unduly penalises 661210 for a small bad bit in the middle.
 * M2: as M1, but median instead of mean
 
-*Do we need to add the antenna names to the table id? Sometimes solutions look better for different antennas, e.g. in L880032 [Yes - we should do for each antenna and with some idea of whether it is bad all the way through, and with middle channel vs. all channels]
+* Do we need to add the antenna names to the table id? Sometimes solutions look better for different antennas, e.g. in L880032 [Yes - we should do for each antenna and with some idea of whether it is bad all the way through, and with middle channel vs. all channels]
 |   |  |
 | ---- | --- |
 | ![rs305hba_880032](https://github.com/user-attachments/assets/c00b28d2-6cde-40a0-b922-f05deefb4b3b) | ![rs503hba_880032](https://github.com/user-attachments/assets/096bd049-ee5a-4593-93e0-cd1148e78046) |
+* I downloaded three h5 files for poor quality images and two of them had only one polarization. One with good TGSSphase_final instead of TGSSphase solutions.
