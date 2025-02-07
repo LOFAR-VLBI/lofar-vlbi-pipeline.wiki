@@ -2,7 +2,7 @@
 
 Aim of the week: Testing the new mode of the LINC pipeline (LINC-VLBI) 
 
-We have noted that the current flocs containers do not have the correct version of DP3 to run the new LINC, so we are running it via the method stated here: https://linc.readthedocs.io/en/latest/running.html. We have let Frits know and he has released an updated container.
+We noted at the beginning of the week that the current flocs containers did not have the correct version of DP3 to run LINC-VLBI, so we ran it this week via the method stated here: https://linc.readthedocs.io/en/latest/running.html. We have let Frits know and he has now released an updated container.
 
 * Lucy, Aleksandra and Emanuele have tested LINC-VLBI on 20 subbands of their own data.
 Findings:
