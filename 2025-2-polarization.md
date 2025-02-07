@@ -25,7 +25,7 @@ Similarly large improvement in leakage with full-jones (leakage <0.5%), no mirro
 
 ## Forward outlook
 * We need to develop a catalogue analogous to LBCS but which also gives information on their polarized intensities. This will be useful to know if calibration referencing can be done for polarization on a science target which itself is polarized. We should discuss how to best approach this seemingly processing-heavy task.
-* (investigate) Use of RMTools in the LOFAR-VLBI pipeline https://github.com/CIRADA-Tools/RM-Tools. 
+* (investigate) Use of RMTools in the LOFAR-VLBI pipeline https://github.com/CIRADA-Tools/RM-Tools. Already available in FLOCs. 
 * We would first need to edit the configuration files in the pipeline that tells facetselfcal what to do -- i.e. adding "fulljones" to the soltype for the in-field calibrator, and not doing any phase-up of Dutch stations. 
 * Then we need to add an extra WSClean command that happens after the residual self-cal on the target, to spit out I,Q,U,V images for >200 channels from the calibrated data, concatenate them into Q and U cubes, and then run them through RMTools to produced polarized intensity images
 * Beam depolarization: we should be seeing a higher degree of polarization of unresolved hotspots at 0.3". To what extent is this the case in reality?
