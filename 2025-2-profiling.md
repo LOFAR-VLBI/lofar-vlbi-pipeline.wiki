@@ -26,7 +26,7 @@ The output json file contains, for each step of the pipeline, time, memory, and 
 The following is a quick example of a possible plot, showing the clock time in seconds for each step of the pipeline.
 <img width="1514" alt="Screenshot 2025-02-05 at 17 29 36" src="https://github.com/user-attachments/assets/fa0d06cb-7ea8-423d-8ada-6a313130e749" />
 <br>
-The same plot can be produced to show memory and CPU stats (to be done).
+The same plot can be produced to show memory and CPU stats.
 
 ## Embedding Pyprofqueue
 
