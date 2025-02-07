@@ -38,9 +38,12 @@ _Figure 3: Solution stability as a function of self-calibration cycle, where the
 
 ### Postprocessing CWL Workflow
 
-* Wrote a CWL workflow for postprocessing wide-field images, containing: 
+* Wrote a CWL workflow for postprocessing wide-field images (`postprocessing.cwl`), containing: 
 1.  `source_finding.cwl` - creates `source_catalouge.fits` containing detections above threshold limit of 5sigma (default) for both pixel and island detections for an input image using `pyBDSF`.
-2.  `astrometry.cwl` - creates `.png` file which demonstates the astrometry offsets between input catalouge (e.g. LoTSS) and image catalouge. Also creates two `.csv` files, one containing the RA offsets, and the other Dec offsets.  
+2.  `astrometry.cwl` - creates `.png` file which demonstrates the astrometry offsets between input catalouge (e.g. LoTSS) and image catalouge. Also creates two `.csv` files, one containing the RA offsets, and the other Dec offsets.
+3.  `flux_scaling.py` - creates `.png` file demonstrating the variation in log space of the flux between the LoTSS 6 arcsec catalouge and source catalouge produced in `source_finding.cwl`. Also produces `.csv` file containing the flux scaling between image flux and LoTSS flux.
+
+Ran CWL workflow on Bootes 1.2" resolution image which shows manageable offsets in both astrometry and flux scaling which require correcting (as expected).
 
 ### Intermediate resolution imaging
 
@@ -52,5 +55,7 @@ It will take a delay-calibrated input dataset and direction-dependent calibratio
 
 
 ### Next steps
+
+For postprocessing scripts, incorporate corrections to the astrometry as well as flux scaling and merge into VLBI_CWL. Also check facet variation, may have to for this workflow for individual facets and correct facets individually. 
 
 Extra busyweek to review all the merge requests.
