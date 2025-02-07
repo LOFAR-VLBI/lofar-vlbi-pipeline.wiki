@@ -45,6 +45,8 @@ _Figure 3: Solution stability as a function of self-calibration cycle, where the
 
 Ran CWL workflow on Bootes 1.2" resolution image which shows manageable offsets in both astrometry and flux scaling which require correcting (as expected).
 
+![astrometry_offset](https://github.com/user-attachments/assets/5ff9588e-9a5c-481c-9692-e27e5aa3a6f9)
+
 ### Intermediate resolution imaging
 
 Workflow for creating an intermediate resolution imaging has been written: https://git.astron.nl/RD/VLBI-cwl/-/merge_requests/75
