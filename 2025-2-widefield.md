@@ -41,11 +41,16 @@ _Figure 3: Solution stability as a function of self-calibration cycle, where the
 * Wrote a CWL workflow for postprocessing wide-field images (`postprocessing.cwl`), containing: 
 1.  `source_finding.cwl` - creates `source_catalouge.fits` containing detections above threshold limit of 5sigma (default) for both pixel and island detections for an input image using `pyBDSF`.
 2.  `astrometry.cwl` - creates `.png` file which demonstrates the astrometry offsets between input catalouge (e.g. LoTSS) and image catalouge. Also creates two `.csv` files, one containing the RA offsets, and the other Dec offsets.
-3.  `flux_scaling.py` - creates `.png` file demonstrating the variation in log space of the flux between the LoTSS 6 arcsec catalouge and source catalouge produced in `source_finding.cwl`. Also produces `.csv` file containing the flux scaling between image flux and LoTSS flux.
+3.  `flux_scaling.cwl` - creates `.png` file demonstrating the variation in log space of the flux between the LoTSS 6 arcsec catalouge and source catalouge produced in `source_finding.cwl`. Also produces `.csv` file containing the flux scaling between image flux and LoTSS flux.
 
 Ran CWL workflow on Bootes 1.2" resolution image which shows manageable offsets in both astrometry and flux scaling which require correcting (as expected).
 
 ![astrometry_offset](https://github.com/user-attachments/assets/5ff9588e-9a5c-481c-9692-e27e5aa3a6f9)
+
+_Figure 4: Product of `astrometry.cwl` for the Bootes 1.2" image. Shows the offset in both RA and DEC between optRA and optDec from optical crossmatches for the 6" image, and the positions of sources from the source catalouge produced from `source_finding.cwl`._ 
+
+
+_Figure 5: Product of `flux_scaling.cwl` for the Bootes 1.2" image. Shows variation in flux measurements from pyBSDF for 1.2" image against flux measurements from LoTSS Deep. Solid pink line demonstartes the 1-1 line between values._ 
 
 ### Intermediate resolution imaging
 
