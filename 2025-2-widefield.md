@@ -45,7 +45,7 @@ _Figure 3: Solution stability as a function of self-calibration cycle, where the
 
 Ran CWL workflow on Bootes 1.2" resolution image which shows manageable offsets in both astrometry and flux scaling which require correcting (as expected).
 
-![astrometry_offset](https://github.com/user-attachments/assets/5ff9588e-9a5c-481c-9692-e27e5aa3a6f9)
+<img src="https://github.com/user-attachments/assets/5ff9588e-9a5c-481c-9692-e27e5aa3a6f9" width="800">
 
 _Figure 4: Product of `astrometry.cwl` for the Bootes 1.2" image. Shows the offset in both RA and DEC between optRA and optDec from optical crossmatches for the 6" image, and the positions of sources from the source catalouge produced from `source_finding.cwl`._ 
 
