@@ -82,4 +82,6 @@ Workflows for the final 0.3" and 0.6" facet imaging have been drafted.
 
 For postprocessing scripts, incorporate corrections to the astrometry as well as flux scaling and merge into VLBI_CWL. Also check facet variation, may have to for this workflow for individual facets and correct facets individually. Also incorporate a SNR cut off to ensure mainly using compact sources to determine offsets/variations.
 
+Automatic selection of the best delay calibrator is still the weak point of an end-to-end processing chain.
+
 Extra busyweek to review all the merge requests.
