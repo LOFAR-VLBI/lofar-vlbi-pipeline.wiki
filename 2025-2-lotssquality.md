@@ -126,7 +126,7 @@ I have not found h5 files for observations scheduled before cycle 10 (and a few 
 | ![6](https://github.com/user-attachments/assets/53ecd51e-bebb-4be5-9bc4-9d8978d2087a) | ![5](https://github.com/user-attachments/assets/469e175d-65c3-4526-bdf6-32984410b172) |![4](https://github.com/user-attachments/assets/b5aa6f40-4e4c-493e-9445-d02986189984)|
 | ![3](https://github.com/user-attachments/assets/a3d9ae3a-2617-43e7-990e-2229ec6beeaf) | ![2](https://github.com/user-attachments/assets/64a5d8e9-4d53-4842-acf0-eed7bb6bded4) | ![1](https://github.com/user-attachments/assets/031f9b48-4424-43d3-bd52-3fc700904e54)|
 
-| Table ID | Eyeball evaluation | Metric 1.... |
+| Table ID | Eyeball evaluation | M1 |
 | -------- | ------------------ | ------------ |
 | L661210 | Good | 0.20 |
 | L798364 | Good | 0.08 |
@@ -138,7 +138,7 @@ I have not found h5 files for observations scheduled before cycle 10 (and a few 
 
 Some thoughts/notes:
 * Things identified as "bad" by eye do not show significant X-Y differences - so solutions are not random noise, they are highly variable but consistently so in both polarizations. So the phases appear to be being followed properly in each 2-MHz channel, they are just going around very fast (fast enough for there to be >1 rad variations at given times between each channel, hence producing random glitches in any 100-kHz channelized data they are applied to).
-* Metric 1: for RS310 between 160-200 minutes in: np.mean(np.abs(np.gradient(np.unwrap(phase on middle channel)))). Unduly penalises 661210 for a small bad bit in the middle.
+* Metric 1 (M1): for RS310 between 160-200 minutes in: np.mean(np.abs(np.gradient(np.unwrap(phase on middle channel)))). Unduly penalises 661210 for a small bad bit in the middle.
 
 *Do we need to add the antenna names to the table id? Sometimes solutions look better for different antennas, e.g. in L880032 [Yes - we should do for each antenna and with some idea of whether it is bad all the way through, and with middle channel vs. all channels]
 |   |  |
