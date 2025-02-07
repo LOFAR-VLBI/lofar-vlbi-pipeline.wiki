@@ -24,7 +24,8 @@ The output json file contains, for each step of the pipeline, time, memory, and 
 
 ## First result
 The following is a quick example of a possible plot, showing the clock time in seconds for each step of the pipeline.
-<img width="1514" alt="Screenshot 2025-02-05 at 17 29 36" src="https://github.com/user-attachments/assets/fa0d06cb-7ea8-423d-8ada-6a313130e749" />
+![clock_profiling](https://github.com/user-attachments/assets/c04ca8e7-d3ed-41d3-9861-808439f63285)
+
 <br>
 The same plot can be produced to show memory and CPU stats.
 
