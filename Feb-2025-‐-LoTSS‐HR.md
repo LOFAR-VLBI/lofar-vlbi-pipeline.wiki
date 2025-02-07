@@ -1,14 +1,14 @@
 **Group members: Leah Morabito, Roland Timmerman, Tim Shimwell, Neal Jackson**
 
-In line with ongoing effort towards the re-processing of LoTSS with the VLBI pipeline, one team was again dedicated to working on the LoTSS-HR pipeline this busy week. A variety of tasks were tackled this week, which we report on individually in the following sections
+As part of ongoing efforts towards the re-processing of LoTSS with the VLBI pipeline, one team was again dedicated to working on the LoTSS-HR pipeline this busy week. A variety of tasks were tackled this week, which we report on individually in the following sections
 
 ***
 
 # Using scratch space in reprocessing
 
-As I/O operations form a major bottleneck on various parts of the VLBI pipeline, significant improvements in computation time can be gained by running workflows on scratch storage (SSD) instead of the standard data storage (HDD). A test version of the `run_target.sh` script was prepared, directing the toil-cwl-runner parameters `--workDir`, `--tmpdir-prefix` and `--tmp-outdir-prefix` to the scratch directory. However, testing on spider encountered issues with the setup of scratch storage. More specifically, the spider compute nodes each have separated scratch storage pools which are unable to be read from other nodes.
+As I/O operations form a major bottleneck on various parts of the VLBI pipeline, significant improvements in computation time can be gained by running workflows on scratch storage (SSD) instead of the standard data storage (HDD). A test version of the `run_target.sh` script was prepared, directing the toil-cwl-runner parameters `--workDir`, `--tmpdir-prefix` and `--tmp-outdir-prefix` to the scratch directory. However, testing on spider encountered issues with the setup of scratch storage. More specifically, the spider compute nodes each have separated scratch storage pools which are unable to be read from other nodes. Removing the `--bypass-file-store` option appears to resolve this problem, though it is still unclear whether the overhead this creates is sufficiently offset by the benefit of using scratch.
 
-Testing of an initial scratch-version was therefore shifted back to cosma while a solution for spider is in development.
+Testing is currently ongoing on cosma as well, where we expect no further problems.
 
 ***
 
@@ -62,3 +62,4 @@ Currently investigating what can be used from the final selfcal run by facetself
 * Automatic processing of around 10 fields to start building first data release of LoTSS-HR
 * Start processing for ILoTSS using data already at hand
 * test incoproration of LINC-VLBI
+* Confirm scratch version on cosma and benchmark scratch version on spider
