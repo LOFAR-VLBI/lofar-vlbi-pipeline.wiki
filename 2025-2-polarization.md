@@ -14,6 +14,10 @@ Analysis by Shane O'Sullivan, Vijay Mahatma (with input from Reinout, George H)
 
 ![3C345_delaycal_V](https://github.com/user-attachments/assets/d998e259-ffcb-471f-8acf-e656a0a467b3)
 
+However, there are still some oscillations in the Stokes V flux as a function of frequency, the interpretation of which still needs looking into for robust information on systematic errors.
+
+![3C345_V_oscillations](https://github.com/user-attachments/assets/8d1ec808-f2a0-42eb-a757-c8f6bf2f19cc)
+
 ## Forward outlook
 * We need to develop a catalogue analogous to LBCS but which also gives information on their polarized intensities. This will be useful to know if calibration referencing can be done for polarization on a science target which itself is polarized. We should discuss how to best approach this seemingly processing-heavy task.
 * Use of RMTools in the LOFAR-VLBI pipeline https://github.com/CIRADA-Tools/RM-Tools. We would first need to edit the configuration files in the pipeline that tells facetselfcal what to do -- i.e. adding "fulljones" to the soltype for the in-field calibrator, and not doing any phase-up of Dutch stations. Then we need to add an extra WSClean command that happens after the residual self-cal on the target, to spit out I,Q,U,V images for >200 channels from the calibrated data, concatenate them into Q and U cubes, and then run them through RMTools to produced polarized intensity images
