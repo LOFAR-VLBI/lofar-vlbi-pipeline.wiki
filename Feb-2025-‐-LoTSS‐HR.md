@@ -53,3 +53,12 @@ Currently investigating what can be used from the final selfcal run by facetself
   * created a branch on lotss-hba-survey to start this. LoTSS-HR won't need/use ddfpipeline solutions as it will just be postage stamps
   * need to mark fields for LoTSS-HR and ILoTSS in database - two separate tables (Tim)
   * updating slurm files to use LINC VLBI instead of LINC target and other workflow updates (e.g., lotss-subtract -> process-ddf)
+
+
+***
+# Next steps / future work
+
+* Produce first prototype of final catalogue
+* Automatic processing of around 10 fields to start building first data release of LoTSS-HR
+* Start processing for ILoTSS using data already at hand
+* test incoproration of LINC-VLBI
