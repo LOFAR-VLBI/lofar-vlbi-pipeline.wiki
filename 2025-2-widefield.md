@@ -10,6 +10,8 @@
 
 ## Results
 
+![Frame(8)](https://github.com/user-attachments/assets/b3924e92-962e-439e-9580-64a86d0080c3)
+
 ### Automatic direction-dependent calibration
 * We wrote a CWL workflow that wraps split-directions (to split out directions of potential calibrators) with calibrator selection and 2 calibration steps:
   1. 6" DDE-calibration in facet-mode with `facetselfcal`.
