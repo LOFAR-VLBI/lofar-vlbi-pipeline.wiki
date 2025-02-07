@@ -103,3 +103,5 @@ Workflows for the final 0.3" and 0.6" facet imaging have been drafted.
 * Automated post-calibration after facet-subtraction to refine image quality. This has so far only been tested on a few facets from ELAIS-N1.
 
 * Extra busyweek to review all the merge requests.
+
+* Discuss in-band spectral indices correction during delay calibrator stage to reduce astrometry/flux scaling required at end of pipeline
