@@ -10,6 +10,9 @@
 * Leakage strongly supressed, and very little residual circular polarization, compared to calibration without fulljones solve (bottom). Leakage in QU supressed from p=1.3% to p=0.3%, and the same values for Stokes V
 ![3C345_corrected](https://github.com/user-attachments/assets/14f0dadb-bc20-4184-ad6a-8294b35b62cc)
 ![image](https://github.com/user-attachments/assets/c0382c83-67d9-4f4a-b09e-02699eef77c0)
+* Delay calibrator has very little or no correlated flux in Stokes V
+
+![3C345_delaycal_V](https://github.com/user-attachments/assets/d998e259-ffcb-471f-8acf-e656a0a467b3)
 
 ## Forward outlook
 * We need to develop a catalogue analogous to LBCS but which also gives information on their polarized intensities. This will be useful to know if calibration referencing can be done for polarization on a science target which itself is polarized. We should discuss how to best approach this seemingly processing-heavy task.
