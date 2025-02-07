@@ -21,12 +21,19 @@ Delay Calibrator table (First and last 4 columns):
 
 ![Screenshot 2025-02-05 at 10 42 16](https://github.com/user-attachments/assets/e3e59cb3-c886-4125-9b6c-2ddcf7942262)
 
+## Errors
+
+With errors included, some example plots appear as:
+![spectrum_193 185_54 381](https://github.com/user-attachments/assets/6f8e94cf-09e5-4a2b-add2-79eb42da438f)
+
+## Implementation
+
+It is executable with the option --fit_spec in `plot_field.py`.
 
 
 ## To Dos:
 
-- Check fluxes from Trusted sources since there may be an issue with Vizier. 
-- Characterise the difference in the in-band Spectra 
+- Include all possible errors from both NED and trusted surveys.
 
 
 
