@@ -50,3 +50,7 @@ Workflow for creating an intermediate resolution imaging has been written: https
 
 It will take a delay-calibrated input dataset and direction-dependent calibration solutions, from which the image will be created.
 
+
+### Next steps
+
+Extra busyweek to review all the merge requests.
