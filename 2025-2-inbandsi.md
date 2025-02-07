@@ -4,8 +4,8 @@
 
 ## Accomplishments
 
-- Automatically plotting spectra for every source within the delay calibrator table and saving fitting parameters within `delay_calibrators.csv`.
-- Currently it will save parameters from trusted surveys, and if that's unavailable it will save parameters from NED, stating which one.
+- Optionally plotting spectra for every source within the delay calibrator table and saving fitting parameters within `delay_calibrators.csv`.
+- Currently it will save parameters from trusted surveys, and if that's unavailable it will save parameters from NED, stating which one, the $$\chi^2$$ and number of photometry points.
 
 ### Example Plot: 
 
@@ -20,6 +20,8 @@ From NED:
 Delay Calibrator table (First and last 4 columns):
 
 ![Screenshot 2025-02-05 at 10 42 16](https://github.com/user-attachments/assets/e3e59cb3-c886-4125-9b6c-2ddcf7942262)
+
+
 
 ## To Dos:
 
