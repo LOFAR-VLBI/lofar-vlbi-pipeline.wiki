@@ -1,5 +1,6 @@
 # VLBI-CWL PROFILING
 
+Members: Matthijs, Emanuele, Gulay
 ## Goal
 The main goal of this working group is to produce user-ready plots for profiling the VLBI-CWL pipeline. These plots will show, for each step of the pipeline, the time, memory, and CPU consumption, extracted from the Toil statistics. 
 
