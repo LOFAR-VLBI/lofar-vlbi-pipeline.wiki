@@ -138,7 +138,7 @@ I have not found h5 files for observations scheduled before cycle 10 (and a few 
 | L793660 | Usable | 0.19| 0.14 |
 | L880032 | Bad | 0.42 | 0.43 |
 | L2031726 | Bad | 0.33 | 0.28 |
-| L2019219 | Bad | | |
+| L2019219 | Bad | 0.36 | 0.28 |
 
 Some thoughts/notes:
 * Things identified as "bad" by eye do not show significant X-Y differences - so solutions are not random noise, they are highly variable but consistently so in both polarizations. So the phases appear to be being followed properly in each 2-MHz channel, they are just going around very fast (fast enough for there to be >1 rad variations at given times between each channel, hence producing random glitches in any 100-kHz channelized data they are applied to).
