@@ -134,7 +134,7 @@ I have not found h5 files for observations scheduled before cycle 10 (and a few 
 | L661210 | Good | 0.20 | 0.12 |
 | L798364 | Good | 0.08 | 0.07 |
 | L2023537 | Usable | 0.17 | 0.15 |
-| L2019040 | Good in parts, else borderline | nan | nan |
+| L2019040 | Good in parts, else borderline | 0.13 | 0.12 |
 | L793660 | Usable | 0.19| 0.14 |
 | L880032 | Bad | 0.42 | 0.43 |
 | L2031726 | Bad | 0.33 | 0.28 |
