@@ -41,9 +41,9 @@ The script would intercept the command line string, extract all relevant paramet
 This batch script can then be supplied to PyProfQueue, which can then handle the profiling.
 It should then be possible to extract the profiling information per job.
 
-The following tasks have to be completed before 
+## The following tasks have to be completed before
 * Write a wrapper script which overwrites the sbatch command which is used by slurm.
-* Extract all parameters from the command line string described above and construct a batch script for PyProfQueue (PyProfQueue can be imported into the wrapper script). (Probably the simplest task; currently in progress).
+* Extract all parameters from the command line string described above and construct a batch script for PyProfQueue (PyProfQueue can be imported into the wrapper script). In progress
 * Allow PyProfQueue to perform the batch submission and profiling, and extract the profiling information afterwards.
 * Ensure that all relevant exit codes are passed back to toil.
 
