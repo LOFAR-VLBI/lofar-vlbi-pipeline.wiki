@@ -137,3 +137,6 @@ I have not found h5 files for observations scheduled before cycle 10 (and a few 
 | L2023537 | Usable | |
 | L880032 | Bad | |
 | L2031726 | Bad | |
+
+Some thoughts:
+* Things identified as "bad" by eye do not show significant X-Y differences - so solutions are not random noise, they are highly variable but consistently so in both polarizations
