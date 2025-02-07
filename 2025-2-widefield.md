@@ -65,10 +65,14 @@ It will take a delay-calibrated input dataset and direction-dependent calibratio
 
 ### Facet subtraction
 
+https://git.astron.nl/RD/VLBI-cwl/-/merge_requests/69
+
 All implemented and used on Bootes. Final workflows currently being tested on EDF-N and EN1.
 ![Frame(11)](https://github.com/user-attachments/assets/ad096be4-57ee-4b4b-9f3f-1bf43e46d04d)
 
 ### Sub-arcsecond resolution facet imaging
+
+https://git.astron.nl/RD/VLBI-cwl/-/merge_requests/78
 
 Workflows for the final 0.3" and 0.6" facet imaging have been drafted.
 
