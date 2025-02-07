@@ -1,5 +1,5 @@
 # Busy week Feb 2025
-
+Analysis by Shane O'Sullivan, Vijay Mahatma (with input from Reinout, George H)
 ## Goals 
 * Understand the effect of our calibration (fulljones solves on the assumption of no linear polarization over the field and no linear polarization on the in-field delay calibrator) on circular polarisation
 * Understand how well the strategy supresses leakage by comparing results with data that has no fulljones calibration
