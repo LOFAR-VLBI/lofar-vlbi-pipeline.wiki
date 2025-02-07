@@ -7,7 +7,7 @@
 - Optionally plotting spectra for every source within the delay calibrator table and saving fitting parameters within `delay_calibrators.csv`.
 - Currently it will save parameters from trusted surveys, and if that's unavailable it will save parameters from NED, stating which one, the $$\chi^2$$ and number of photometry points.
 
-### Example Plot: 
+### Early Example Plot: 
 
 For The source: `--RA=193.747 --DEC=44.160`
 
@@ -28,12 +28,18 @@ With errors included, some example plots appear as:
 
 ## Implementation
 
-It is executable with the option --fit_spec in `plot_field.py`.
-
+- It is executable with the option --fit_spec in `plot_field.py`.
+It runs as:
+1. Fitting from trusted catalogues 
+2. Check if $$\chi^2 > 20$$ and if it is, try to fit from NED. Also if Trusted cannot be fitted, for from NED.
+3. Add results in to `delay_calibrators.csv`. 
+- If Ned has been successful, use NED (since if NED has been used there is an issue with trusted catalogues).
+- Otherwise add results from Trusted Catalogue fit.  
 
 ## To Dos:
 
-- Include all possible errors from both NED and trusted surveys.
+- Include errors from all surveys trusted surveys.
+- Look into some possible issues from attempting to use NED
 
 
 
