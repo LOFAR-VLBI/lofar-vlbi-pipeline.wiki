@@ -34,7 +34,12 @@ Example of a bad fit with poor $$\chi^2$$:
 
 Final delay calibrator output:
 
+`python3 plot_field.py --RA=193.7444701 --DEC=54.5678 --fit_spec`
+
+
 ```
+>>> from astropy.table import Table
+>>> t = Table.read("delay_calibrators.csv")
 >>> t.pprint()
 Observation  RA_LBCS    DEC_LBCS    Date      Time      Goodness   ...       alpha_1              alpha_2             chi_sqr       phot_points Catalogue
 ----------- ---------- --------- ---------- -------- ------------- ... -------------------- -------------------- ------------------ ----------- ---------
@@ -56,11 +61,9 @@ It runs as:
 - If Ned has been successful, use NED (since if NED has been used there is an issue with trusted catalogues).
 - Otherwise add results from Trusted Catalogue fit.  
 
-## To Dos:
+## Next Steps
 
 - Include errors from all surveys trusted surveys.
 - Look into some possible issues from attempting to use NED
-
-
-
-
+- Discuss with those building integrated pipeline if this format is optimal
+- Add some documentation to the lofar-vlbi page on this addition
