@@ -1,15 +1,19 @@
-Mid-week update (05/02/2025):
+
 
 Aim of the week: Testing the new mode of the LINC pipeline (LINC-VLBI) 
 
-We have noted that the current flocs containers do not have the correct version of DP3 to run the new LINC, so we are running it via the method stated here: https://linc.readthedocs.io/en/latest/running.html. We have let Frits know, who is working on an updated container.
+We have noted that the current flocs containers do not have the correct version of DP3 to run the new LINC, so we are running it via the method stated here: https://linc.readthedocs.io/en/latest/running.html. We have let Frits know and he has released an updated container.
 
-So far Lucy, Aleksandra and Emanuele have tested LINC-VLBI on 20 subbands of their own data. Both Lucy and Aleksandra's tests failed due to 'Segmentation fault (core dumped)', on dp3_concat_5. Linked to this, other errors noticed in the logfiles:  [1;30mERROR[0m [31m[job dp3concat_5] Job error:
-('Error collecting output for parameter \'flagged_fraction_dict\': ../../../../../../home2/lclews/Software/LINC/steps/dp3concat.cwl:189:9: Expression evaluation error:\n../../../../../../home2/lclews/Software/LINC/steps/dp3concat.cwl:189:9: Expecting value: line 1 column 1 (char 0)\.
+* Lucy, Aleksandra and Emanuele have tested LINC-VLBI on 20 subbands of their own data.
+Findings:
+> Both Lucy and Aleksandra's tests failed due to 'Segmentation fault (core dumped)', on dp3_concat_5. We have investigated the segmentation error with Alex D. We tried running the same sources again, but with 10 subbands and --leave-tmpdir, but the error persisted. When running dp3concat outside of LINC, however, the error did not occur. Alex D ran Lucy's data on his machine and did not reproduce the error. Alex D and Aleksandra checked for memory usage, but found nothing to explain the error.
+> Emanuele's run was successful, but did not put the outputs in the specified directory, they remained in temporary directories.
 
-Emanuele's test is still running, he is also part of the profiling group so is splitting his time.
+* We have compared the outputs of LINC-VLBI to the old version of LINC. The differences are very small.
 
-We are currently investigating the segmentation error with Alex D. Both Lucy and Aleksandra are running LINC-VLBI again, but this time on 10 subbands and  with --leave-tmpdir, to isolate the problem. 
+* Lucy has run LINC-VLBI solutions through phaseupconcat.cwl (part of the VLBI-pipeline) successfully.
+
+
 
 Configurations, parameters and software versions:
 - HBA_target_VLBI.cwl
@@ -17,6 +21,6 @@ Configurations, parameters and software versions:
 - linc_latest.sif (pulled from docker://astronrd/linc on 04/02/2025) container. 
 - LINC version (cloned on 04/02/2025)
 
-Other tasks planned:
+Tasks to be completed after busy week:
 - Submit bug report on segmentation error, once we have a reproducible error to clearly share.
-- compare LINC-VLBI solutions to original LINC target solutions.
+
