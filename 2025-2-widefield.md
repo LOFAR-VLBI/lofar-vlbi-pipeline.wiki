@@ -63,6 +63,16 @@ Workflow for creating an intermediate resolution imaging has been written: https
 
 It will take a delay-calibrated input dataset and direction-dependent calibration solutions, from which the image will be created.
 
+### Facet subtraction
+
+All implemented and used on Bootes. Final workflows currently being tested on EDF-N and EN1.
+![Frame(11)](https://github.com/user-attachments/assets/ad096be4-57ee-4b4b-9f3f-1bf43e46d04d)
+
+### Sub-arcsecond resolution facet imaging
+
+Workflows for the final 0.3" and 0.6" facet imaging have been drafted.
+
+![Frame(10)](https://github.com/user-attachments/assets/8dac9a67-7c27-4ac3-830a-e97176b6dd56)
 
 ### Next steps
 
