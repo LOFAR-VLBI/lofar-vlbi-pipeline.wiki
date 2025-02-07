@@ -22,6 +22,13 @@ Configurations, parameters and software versions:
 - linc_latest.sif (pulled from docker://astronrd/linc on 04/02/2025) container. 
 - LINC version (cloned on 04/02/2025)
 
+Example plots from successful runs (made using 56 subbands):
+* ph_poldif_freq127049255
+![ph_poldif_freq127049255 37109375](https://github.com/user-attachments/assets/e8297adc-8816-49ab-9a1e-e4df3d187c55)
+* ph_polXX
+![ph_polXX](https://github.com/user-attachments/assets/e882ba58-85c7-428d-b21a-99afbaf81bf5)
+
+
 Tasks to be completed after busy week:
 - Submit bug report on segmentation error, once we have a reproducible error to clearly share.
 
