@@ -33,3 +33,5 @@ Note, the original TeX source files can be found at the [LOFAR-LB memos](https:/
 29. [Selfcal issues in 1600+434](https://github.com/nealjackson/lofar-lb-memos/blob/master/memo29.pdf)
 30. [Nenufar tests (ongoing)](https://github.com/nealjackson/lofar-lb-memos/blob/master/memo30.pdf)
 31. [LBA-LBCS calibrator mini-survey](https://github.com/nealjackson/lofar-lb-memos/blob/master/memo31.pdf)
+32. [LoTSS-VLBI astrometry with Gaia quasars](https://github.com/LOFAR-VLBI/lofar-lb-memos/blob/master/memo32.pdf)
+33. [Automatic LoTSS quality metrics](https://github.com/LOFAR-VLBI/lofar-lb-memos/blob/master/memo33.pdf)
