@@ -2,7 +2,7 @@
 
 Note, the original TeX source files can be found at the [LOFAR-LB memos](https://github.com/nealjackson/lofar-lb-memos) repository.
 
-1.  [The Survey test field](https://github.com/nealjackson/lofar-lb-memos/blob/master/memo1.pdf)
+1.  [The Survey test field](https://github.com/LOFAR-VLBI/lofar-lb-memos/blob/master/memo1.pdf)
 2.  [Delay and phase transfer in the survey test field](https://github.com/nealjackson/lofar-lb-memos/blob/master/memo2.pdf)
 3.  [Definition of a coherent station in the pipeline](https://github.com/nealjackson/lofar-lb-memos/blob/master/memo3.pdf)
 4.  [How many sources can we see?](https://github.com/nealjackson/lofar-lb-memos/blob/master/memo4.pdf)
