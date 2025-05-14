@@ -1,4 +1,4 @@
-Telecons happen at 13:30 UK / 14:30 Europe on Zoom, at a cadence of once every three weeks. Please contact Leah Morabito to get added to the email list if you wish to get notifications.
+Telecons happen at 13:30 UK / 14:30 Europe on Zoom, at a cadence of once every two weeks. Please contact Leah Morabito to get added to the email list if you wish to get notifications.
 
 ## Minutes
 
@@ -26,9 +26,10 @@ Telecons happen at 13:30 UK / 14:30 Europe on Zoom, at a cadence of once every t
 
 **Software updates**
  * _pipelines:_
- * _facetselfcal:_
- * _lofar_helpers:_
+ * _facetselfcal and lofar_helpers:_
  * _containers:_
+
+**Roadmap update**
 
 **Polarisation**  
 
