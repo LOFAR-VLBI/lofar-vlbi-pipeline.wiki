@@ -7,7 +7,9 @@ Participants: Maaijke, Jort, Henrik, André, (Cristina, Christian)
 - André: 3C61.1
 ### Regular sources
 - 4C65.1
+RR-LL phasediff
 <img width="9307" height="527" alt="image" src="https://github.com/user-attachments/assets/c82b6eca-c453-48c8-8468-c42bec97f06d" />
+scalarphase
 <img width="2086" height="1070" alt="image" src="https://github.com/user-attachments/assets/475b97b5-9a91-4fde-9aa4-19c5bc68a856" />
 
 
