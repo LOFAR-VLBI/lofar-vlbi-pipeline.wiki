@@ -1,1 +1,1 @@
-[LBA](url)
+[LBA](LBA)
