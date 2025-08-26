@@ -1,4 +1,4 @@
-Team: Henrik, Jort, Maaijke, Christian, (Cristina, André)
+**Team:** Henrik, Jort, Maaijke, Christian, (Cristina, André)
 
 ## Standup Tuesday 26-08
 ### Ionosphere GNSS Pre-Corrections 
