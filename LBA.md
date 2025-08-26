@@ -1,3 +1,5 @@
+Team: Henrik, Jort, Maaijke, Christian, (Cristina, André)
+
 ## Standup Tuesday 26-08
 ### Ionosphere GNSS Pre-Corrections 
 - Ionosphere and GNSS pre-corrections now a usable setting in LiLF (LBAdevel). Usable for calibrator+target. calibrator solutions are also applied to target field (for now). Splitdir still missing.
