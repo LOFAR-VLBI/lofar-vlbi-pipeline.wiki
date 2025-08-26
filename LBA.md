@@ -33,7 +33,8 @@ h5parm of calibrator with and without pre-correction
 
 ### LBA long baseline calibrator models -> working on 3c196 (Christian)
 
-Small fixes:
+Small things:
+- Identified and shared test data sets
 - fix polconv.py with new DP3 
 
 ### Plan for Today
