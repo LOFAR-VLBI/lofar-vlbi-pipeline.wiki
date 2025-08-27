@@ -59,6 +59,7 @@ Small fixes:
 
 - 2.5" LBA-HBA SI-map (preliminary)
 <img width="375" height="408" alt="image" src="https://github.com/user-attachments/assets/4505cae6-f67d-4032-bf5f-aa2a77913250" />
+
 - Working on (hopefully) last final two facets
 - Merged DD-solutions (primary dd-cals, secondary dd-cals, unity sols for infield cal direction)
 - Meanwhile started test widefield imaging with 9 facets
