@@ -44,8 +44,11 @@ Small fixes:
 
 ## Mid Week Progress 27-08
 #### Ionosphere GNSS pre-correction
+dTEC without pre-correction
 <img width="1258" height="210" alt="Screenshot 2025-08-27 at 13 15 27" src="https://github.com/user-attachments/assets/dbe61c94-e83a-4857-9abc-ac3156642539" />
+dTEC with GNSS satellite pre-correction
 <img width="1319" height="250" alt="Screenshot 2025-08-27 at 13 15 36" src="https://github.com/user-attachments/assets/170dfa91-9d3b-4c9b-bd0b-812d8c7f66c8" />
+dTEC with GNSS satellite pre-correction + dTEC finder correction
 <img width="1319" height="250" alt="Screenshot 2025-08-27 at 13 15 46" src="https://github.com/user-attachments/assets/8b7e5062-a2e6-42d1-94cb-f26ab262f787" />
 
 3C196 new calibrator model - running but slow
