@@ -67,7 +67,7 @@ dTEC with GNSS satellite pre-correction + dTEC finder correction
 <img width="564" height="435" alt="image" src="https://github.com/user-attachments/assets/a550e2af-e780-459c-822a-985d922518b9" />
 
 - 2.5" LBA-HBA SI-map (preliminary)
-<img width="375" height="408" alt="image" src="https://github.com/user-attachments/assets/4505cae6-f67d-4032-bf5f-aa2a77913250" />
+<img width="319" height="302" alt="image" src="https://github.com/user-attachments/assets/e555f69b-fae4-4a71-b2fe-9f2acf7633b6" />
 
 - Working on (hopefully) last final two facets
 - Merged DD-solutions (primary dd-cals, secondary dd-cals, unity sols for infield cal direction)
