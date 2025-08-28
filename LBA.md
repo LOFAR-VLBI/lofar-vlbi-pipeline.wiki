@@ -44,19 +44,10 @@ Small fixes:
 
 ## Mid Week Progress 27-08
 #### Ionosphere GNSS pre-correction
-dTEC without pre-correction
-<img width="1258" height="210" alt="Screenshot 2025-08-27 at 13 15 27" src="https://github.com/user-attachments/assets/dbe61c94-e83a-4857-9abc-ac3156642539" />
-
-dTEC with GNSS satellite pre-correction
+<img width="1258" height="230" alt="Screenshot 2025-08-27 at 13 15 27" src="https://github.com/user-attachments/assets/dbe61c94-e83a-4857-9abc-ac3156642539" />
 <img width="1319" height="250" alt="Screenshot 2025-08-27 at 13 15 36" src="https://github.com/user-attachments/assets/170dfa91-9d3b-4c9b-bd0b-812d8c7f66c8" />
+<img width="1135" height="200" alt="Screenshot 2025-08-27 at 13 15 46" src="https://github.com/user-attachments/assets/8b7e5062-a2e6-42d1-94cb-f26ab262f787" />
 
-dTEC with GNSS satellite pre-correction + dTEC finder correction
-<img width="1319" height="250" alt="Screenshot 2025-08-27 at 13 15 46" src="https://github.com/user-attachments/assets/8b7e5062-a2e6-42d1-94cb-f26ab262f787" />
-
-##### TODO
-- Waiting for Cristina to finish test with new Clock-TEC separation after GNSS satellite pre-correction
-
-#### 3C196 highness model
 3C196 new calibrator model - running but slow
 
 #### A225 Wide-field imaging
@@ -67,8 +58,7 @@ dTEC with GNSS satellite pre-correction + dTEC finder correction
 <img width="564" height="435" alt="image" src="https://github.com/user-attachments/assets/a550e2af-e780-459c-822a-985d922518b9" />
 
 - 2.5" LBA-HBA SI-map (preliminary)
-<img width="319" height="302" alt="image" src="https://github.com/user-attachments/assets/e555f69b-fae4-4a71-b2fe-9f2acf7633b6" />
-
+<img width="375" height="408" alt="image" src="https://github.com/user-attachments/assets/4505cae6-f67d-4032-bf5f-aa2a77913250" />
 - Working on (hopefully) last final two facets
 - Merged DD-solutions (primary dd-cals, secondary dd-cals, unity sols for infield cal direction)
 - Meanwhile started test widefield imaging with 9 facets
@@ -76,6 +66,15 @@ dTEC with GNSS satellite pre-correction + dTEC finder correction
 ### Plan for the rest of the week
 A2255: start final wide-field imaging
 ## Standup Thursday 28-08
+#### A2255 wide-field imaging (Henrik)
+trying to resolve wsclean error: 
+>>> Polarization 1 requested from H5Parm, but only 1 polarizations are in there.
+  
+#### More NenuFAR + GNSS pre-correction tests - mixed results (infield cal)
+<img width="1432" height="248" alt="image" src="https://github.com/user-attachments/assets/92a377be-2fc4-40ff-afd1-4e00db0060f1" />
+
+#### Jort/Chrisitan - power outage in Bologna :(
+
 ### Plan for Today
 
 ## Standup Friday 29-08
