@@ -1,6 +1,7 @@
 Script calculates metric for the whole image and for individual facets. Included functionality that uses PyBDSF on the input image and then compares with LoTSS catalog to get quality metrics based on ratio of sources detected and the median of total/peak ratio. Also outputs many diagnostic plots(Facet IDs, Facet wise histogram fitting, PyBDSF noise map, RMS as a function of distance from phase centre, radial smearing(and corrections)...)
 
 Ticket: https://github.com/LOFAR-VLBI/VLBI-cwl/issues/13
+
 Path: VLBI-cwl/scripts/checkQuality.py
 
 Usage:
