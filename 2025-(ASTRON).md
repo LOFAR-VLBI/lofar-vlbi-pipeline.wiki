@@ -21,3 +21,5 @@ Organized by: Henrik Edler, Leah Morabito, Roland Timmerman, Tim Shimwell
 [Apply DI delay solutions](apply_delay_fullms)
 
 [Automatic Delay Calibrator Settings](Automatic-delay-calibrator-settings)
+
+[Path removers](Path-removers)
