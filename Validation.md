@@ -1,3 +1,7 @@
+**Group members:** Roland Timmerman, Jurjen de Jong, Jonny Pierce, Frits Sweijen
+
+***
+
 # Aims
 
 For a end-to-end non-interactive run of the VLBI pipeline, the calibration output needs to be automatically evaluated. This way, problematic results can be caught before they are provided to the user, and possible dealt with.
