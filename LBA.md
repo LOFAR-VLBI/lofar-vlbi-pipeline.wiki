@@ -114,4 +114,4 @@ trying to resolve wsclean error:
 - A2255 widefield imaging (running)
 - 3c196 calibrator model - finish self-cal
 - iono pre-correction & C/T pre-correction: make C/T code pip-installable, merge into pipeline
-- Processing of 3C sources (Jort and Vijay). Started on 3C123 & 3C438. 3C438 includes the ionospheric pre-corrections. 
+- Processing of 3C sources (Jort and Vijay). Started on 3C123 & 3C438. Processing of 3C438 includes the ionospheric pre-corrections. 
