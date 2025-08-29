@@ -4,9 +4,6 @@ Held at ASTRON, Dwingeloo, the Netherlands
 
 _25-29 August, 2025_
 
-
-***
-
 Organized by: Henrik Edler, Leah Morabito, Roland Timmerman, Tim Shimwell
 
 ***
