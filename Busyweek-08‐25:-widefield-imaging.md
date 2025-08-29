@@ -37,3 +37,4 @@ Workflow is finished and merged.
 
 # Future developments
 - Implement frequency BDA once ready.
+- Multi-epoch facet imaging for deep fields.
