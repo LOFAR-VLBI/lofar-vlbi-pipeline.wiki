@@ -39,6 +39,15 @@ fitspectralpol = 5
 update_multiscale = True
 skymodel = 'skymodel.txt'`
 
+
+## CWL Implementation 
+
+The overall changes to the pipeline are in a draft merge request on the gitlab repo - [here](https://git.astron.nl/RD/VLBI-cwl/-/merge_requests/112https://git.astron.nl/RD/VLBI-cwl/-/merge_requests/112) 
+
+The main changes are the addition of the script described above and then the addition of some new CWL steps to the pipeline. The CWL steps are consolidated into a subworkflow in `./workflows/subworkflows/delay_cal_run.cwl`. This runs `skynet.py`, calculates phasediff score + scalarphase solve, generates custom config and finally runs `facetselfcal` with that config. 
+
+The subworflow currently validates and also validates when added to the `phaseup-concat.cwl` workflow. However, during testing we are running into some errors in the `phaseup-concat.cwl` integration that will need to be ironed out in the coming weeks. 
+
 ### Next steps
 
 * Finish testing running the subworkflow from the phaseup-concat workflow
