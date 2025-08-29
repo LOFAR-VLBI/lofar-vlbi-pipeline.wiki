@@ -38,4 +38,6 @@ Workflow is finished and merged.
 # Future developments
 - Implement frequency BDA once ready.
 - BDA for facet images either after subtract or on-the-fly before imaging.
+- Astrometry and flux density scale corrections
+- Final mosaicing
 - Multi-epoch facet imaging for deep fields.
