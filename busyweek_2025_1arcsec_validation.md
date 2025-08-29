@@ -1,8 +1,11 @@
 Script calculates metric for the whole image and for individual facets. Included functionality that uses PyBDSF on the input image and then compares with LoTSS catalog to get quality metrics based on ratio of sources detected and the median of total/peak ratio. Also outputs many diagnostic plots(Facet IDs, Facet wise histogram fitting, PyBDSF noise map, RMS as a function of distance from phase centre, radial smearing(and corrections)...)
 
+Ticket: https://github.com/LOFAR-VLBI/VLBI-cwl/issues/13
+Path: VLBI-cwl/scripts/checkQuality.py
+
 Usage:
 ```
-(pyenv-py3) python3 ../VLBI-cwl/scripts/print_quality.py --help
+(pyenv-py3) python3 ../VLBI-cwl/scripts/checkQuality.py --help
 
 Compute min/max, peak, and RMS (Image RMS / Residual / Histogram Fit) from FITS images.
 
@@ -19,6 +22,12 @@ options:
   --lotss-cat-path LOTSS_CAT_PATH
                         path to the lotss catalogue for comparison. Needed if --compare-lotss is enabled
 ```
+
+Sample Command:
+```
+python3 ../VLBI-cwl/scripts/checkQuality.py ../DATA/ELAIS/ELAIS_L833466_1.2image-MFS-image.fits --residual-fits=../DATA/ELAIS/ELAIS_L833466_1.2image-MFS-residual.fits --out-csv=metrics.csv --reg-file=../DATA/ELAIS/ELAIS_facets_backup.reg --compare-lotss --lotss-cat-path ../DATA/LoTSS_DR2_v110_masked.srl.fits 
+```
+
 
 Output:
 Primarily creates a csv file with a lot of matrics and a "valid" flag
