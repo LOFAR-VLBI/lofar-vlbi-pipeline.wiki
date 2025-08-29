@@ -1,6 +1,6 @@
 We investigated PyProfQueue (https://github.com/uksrc-developers/PyProfQueue; written by Marcus Keil) in some detail - using the standard method described in the example.
 
-This takes a standard run script and writes a profiling script that incorporates calls to the likwid and Prometheus subpackages. This part of the package works; the profiling script is written OK and some preliminary system parameters are successfully dumped to a file. We tried it using a hello-world script and a python script which uses more CPU (by generating prime numbers).
+This takes a standard run script and writes a profiling script that incorporates calls to the likwid v5.4 and Prometheus subpackages. This part of the package works; the profiling script is written OK and some preliminary system parameters are successfully dumped to a file. We tried it using a hello-world script and a python script which uses more CPU (by generating prime numbers).
 
 There are two bugs which were found after some effort:
 
