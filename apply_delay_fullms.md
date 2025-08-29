@@ -1,6 +1,6 @@
 # Aims
 
-We want to be able to apply the delay calibration solutions (created at the end of facetselfcal during delay calibration workflow) to the full input data (at the original phase center of the data). This provides better calibrated visibilities, and an alternative dataset that can be used for further DI and DD self-calibration.
+We want to be able to apply the delay calibration solutions (created at the end of facetselfcal during delay calibration workflow) to the full input data (at the original phase center of the data). This provides better calibrated visibilities for wide-field imaging further DI and DD self-calibration. 
 
 # Work
 
@@ -27,3 +27,8 @@ The "apply_delay_allms" step now happens at the end of delay calibration
       label: apply_delay_allms
       when: $(inputs.apply_delay_solutions)
 ```
+
+We verified this works by comparing the outputs of the delay calibration with and without this step, to show that the outputted MS files have fast-varying phases taken out. This can then be used for robust wide-field imaging and further self-calibration.
+
+# Future steps
+None.
