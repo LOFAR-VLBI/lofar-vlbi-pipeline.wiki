@@ -19,3 +19,5 @@ Organized by: Henrik Edler, Leah Morabito, Roland Timmerman, Tim Shimwell
 [1arcsec Validation](busyweek_2025_1arcsec_validation)
 
 [Apply DI delay solutions](apply_delay_fullms)
+
+[Automatic Delay Calibrator Settings](Automatic-delay-calibrator-settings)
