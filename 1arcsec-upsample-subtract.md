@@ -1,5 +1,3 @@
-# Done August 2025
-
 Tammo-Jan implemented an option in the Transfer step, which allows us to subtract directly after upsampling data from low to high data resolution. This makes our facet-subtraction faster/efficient.
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/2525085c-36b2-4851-b1ef-5c209bafb402" />
 
