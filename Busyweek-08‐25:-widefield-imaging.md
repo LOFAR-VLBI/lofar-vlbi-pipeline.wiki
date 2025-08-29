@@ -1,4 +1,6 @@
 # General flow
+Before and after of only the 1" and sub-arcsecond imaging.
+
 |before|
 |-|
 |<img width="800" height="600" alt="LOFAR-VLBI roadmap(4)" src="https://github.com/user-attachments/assets/8b90ca6a-65d1-40f9-98ff-241293f2744c" />|
