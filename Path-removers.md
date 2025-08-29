@@ -10,7 +10,7 @@ Before the start of the busy week, LINC, Lofar Helpers and Lofar Facet Selfcal w
 
 # Future goals
 
-* The LINC skymodels and strategies should in some way be installed and automatically available as defaults, so that the user doesn't need to specify them.
+* The LINC skymodels and strategies should in some way be installed and automatically available as defaults, so that the user doesn't need to specify them (the current way may cause issues for some versions of toil).
 * Currently the user still has to specify the scripts in the VLBI-cwl scripts repository. These can be installed as part of the VLBI package in a similar way as is done for e.g. Lofar Facet Selfcal.
 * With all additions to the pipeline during the busy week it is probably a good idea to create a new version.
 * With the current rate of development it is probably a good idea to extend the current test suite.
