@@ -52,6 +52,23 @@ We have tested this on data from ELAIS, Bootes, and EDFN. The results match with
 
 We have implemented the validation code in the DD-calibration workflow.
 
+## Sample of "accept" and "reject" images for reference
+
+
+
+Reject 
+
+<img width="250" height="225" alt="ILTJ180610 88+671547 2" src="https://github.com/user-attachments/assets/9963f86d-4fd9-42dc-8060-e43e2e215a75" />
+
+<img width="250" height="225" alt="ILTJ175152 69+645433 8" src="https://github.com/user-attachments/assets/2d370b17-574c-455a-919b-e73bd306bc82" />
+
+<img width="250" height="225" alt="P17340" src="https://github.com/user-attachments/assets/2defc2dd-9136-41b5-9d91-041a15bfd481" />
+
+<img width="250" height="225" alt="P18923" src="https://github.com/user-attachments/assets/399295e6-01ee-4c8a-884e-2e8e9ce551c1" />
+
+<img width="250" height="225" alt="P29623" src="https://github.com/user-attachments/assets/080dec48-04bd-4126-99cf-f80029661917" />
+
+
 ## Next steps
 
 1. Implementing calibration solution validation script in the delay-calibration workflow.
