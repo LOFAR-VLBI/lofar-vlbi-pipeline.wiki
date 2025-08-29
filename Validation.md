@@ -54,6 +54,19 @@ We have implemented the validation code in the DD-calibration workflow.
 
 ## Sample of "accept" and "reject" images for reference
 
+Accept
+
+<img width="250" height="225" alt="ILTJ161623 36+545738 6" src="https://github.com/user-attachments/assets/de33fc60-d576-47e6-83d4-3f64558e2d3e" />
+
+<img width="250" height="225" alt="ILTJ161212 29+552303 8" src="https://github.com/user-attachments/assets/868fff40-a23b-46fd-b6c3-a2320a0c8008" />
+
+<img width="250" height="225" alt="ILTJ160744 80+554841 2" src="https://github.com/user-attachments/assets/036ac44b-ec10-4a83-82b1-0fb9c16e5466" />
+
+<img width="250" height="225" alt="P17010" src="https://github.com/user-attachments/assets/f2fa92ba-d93d-41ce-a8f5-aa972e810386" />
+
+<img width="250" height="225" alt="P31553" src="https://github.com/user-attachments/assets/c9426653-6e56-47fd-b823-c91daa9ea6b5" />
+
+<img width="250" height="225" alt="P44832" src="https://github.com/user-attachments/assets/f38ba7ed-771c-452d-b087-69a1d1185000" />
 
 
 Reject 
@@ -67,6 +80,8 @@ Reject
 <img width="250" height="225" alt="P18923" src="https://github.com/user-attachments/assets/399295e6-01ee-4c8a-884e-2e8e9ce551c1" />
 
 <img width="250" height="225" alt="P29623" src="https://github.com/user-attachments/assets/080dec48-04bd-4126-99cf-f80029661917" />
+
+<img width="250" height="225" alt="P50892" src="https://github.com/user-attachments/assets/a200acd8-eb90-46e3-af42-c72992b36e91" />
 
 
 ## Next steps
