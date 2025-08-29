@@ -5,11 +5,9 @@ Ticket: https://github.com/LOFAR-VLBI/VLBI-cwl/issues/13
 Path: VLBI-cwl/scripts/checkQuality.py
 
 Developed by:
-Hrishikesh Shetgaonkar ([checkQuality.py](https://github.com/LOFAR-VLBI/VLBI-cwl/blob/image-1asec-validation/scripts/checkQuality.py), [qualityHelpers.py](https://github.com/LOFAR-VLBI/VLBI-cwl/blob/image-1asec-validation/scripts/qualityHelpers.py)), 
-
-Anne-Kathrin Baczko ([qualityHelpers.py](https://github.com/LOFAR-VLBI/VLBI-cwl/blob/image-1asec-validation/scripts/qualityHelpers.py), [checkQuality.py](https://github.com/LOFAR-VLBI/VLBI-cwl/blob/image-1asec-validation/scripts/checkQuality.py)), 
-
-Tim Shimwell ([quality_functions.py](https://github.com/LOFAR-VLBI/VLBI-cwl/blob/image-1asec-validation/scripts/quality_functions.py))
+- Hrishikesh Shetgaonkar ([checkQuality.py](https://github.com/LOFAR-VLBI/VLBI-cwl/blob/image-1asec-validation/scripts/checkQuality.py), [qualityHelpers.py](https://github.com/LOFAR-VLBI/VLBI-cwl/blob/image-1asec-validation/scripts/qualityHelpers.py)), 
+- Anne-Kathrin Baczko ([qualityHelpers.py](https://github.com/LOFAR-VLBI/VLBI-cwl/blob/image-1asec-validation/scripts/qualityHelpers.py), [checkQuality.py](https://github.com/LOFAR-VLBI/VLBI-cwl/blob/image-1asec-validation/scripts/checkQuality.py)), 
+- Tim Shimwell ([quality_functions.py](https://github.com/LOFAR-VLBI/VLBI-cwl/blob/image-1asec-validation/scripts/quality_functions.py))
 
 Usage:
 ```
