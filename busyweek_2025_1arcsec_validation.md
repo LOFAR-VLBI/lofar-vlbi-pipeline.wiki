@@ -33,6 +33,26 @@ facet_1, 8.084311241836898e-05, 0.52083343,6442.520792359615,0.00225000000000000
 
 Future development:
 - Test on Boots field
+- Facets Map with RMS 
 - A functionality to estimate reasonable values to check for depending of duration of observation, bandwidth, flagging fraction, elevation... 
 
 Output plots:
+
+<img width="966" height="728" alt="image" src="https://github.com/user-attachments/assets/9fc89909-f24a-4f4d-a8d1-c76d18fa5875" />
+
+
+The Histogram Fitting plots are also given for all facets:
+
+<img width="1550" height="1538" alt="image" src="https://github.com/user-attachments/assets/fbdfb2c1-157a-437a-b810-010997c36518" />
+
+<img width="1206" height="754" alt="image" src="https://github.com/user-attachments/assets/5721ec36-74e7-4f94-b75e-bd0c869cc34f" />
+
+
+If --compare-lotss is `True`, the following plots are produced
+<img width="808" height="610" alt="image" src="https://github.com/user-attachments/assets/111b3cae-bb86-4f69-a55a-11a000ea5e9d" />
+
+<img width="808" height="610" alt="image" src="https://github.com/user-attachments/assets/04fb55c8-d63e-4fa4-b761-09e4c7b9a6a8" />
+
+<img width="655" height="491" alt="image" src="https://github.com/user-attachments/assets/dcddb26f-9ab9-4107-bc85-e587e5955c6f" />
+
+
