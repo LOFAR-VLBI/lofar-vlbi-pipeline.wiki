@@ -4,6 +4,13 @@ Ticket: https://github.com/LOFAR-VLBI/VLBI-cwl/issues/13
 
 Path: VLBI-cwl/scripts/checkQuality.py
 
+Developed by:
+Hrishikesh Shetgaonkar ([checkQuality.py](https://github.com/LOFAR-VLBI/VLBI-cwl/blob/image-1asec-validation/scripts/checkQuality.py), [qualityHelpers.py](https://github.com/LOFAR-VLBI/VLBI-cwl/blob/image-1asec-validation/scripts/qualityHelpers.py)), 
+
+Anne-Kathrin Baczko ([qualityHelpers.py](https://github.com/LOFAR-VLBI/VLBI-cwl/blob/image-1asec-validation/scripts/qualityHelpers.py), [checkQuality.py](https://github.com/LOFAR-VLBI/VLBI-cwl/blob/image-1asec-validation/scripts/checkQuality.py)), 
+
+Tim Shimwell ([quality_functions.py](https://github.com/LOFAR-VLBI/VLBI-cwl/blob/image-1asec-validation/scripts/quality_functions.py))
+
 Usage:
 ```
 (pyenv-py3) python3 ../VLBI-cwl/scripts/checkQuality.py --help
@@ -67,5 +74,3 @@ If --compare-lotss is `True`, the following plots are produced
 <img width="966" height="729" alt="image" src="https://github.com/user-attachments/assets/04fb55c8-d63e-4fa4-b761-09e4c7b9a6a8" />
 
 <img width="966" height="724" alt="image" src="https://github.com/user-attachments/assets/dcddb26f-9ab9-4107-bc85-e587e5955c6f" />
-
-
