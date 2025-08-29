@@ -1,4 +1,4 @@
-Tammo-Jan implemented an option in the Transfer step, which allows us to subtract directly after upsampling data from low to high data resolution. This makes our facet-subtraction faster/efficient.
+Tammo-Jan implemented an option in the Transfer step that allows us to buffer upsampled data and combine it with a subtraction on the input data. This allows us to subtract directly after upsampling data from low to high data resolution during facet-subtraction, making our workflow faster/efficient.
 <img width="1280" height="400" alt="image" src="https://github.com/user-attachments/assets/2525085c-36b2-4851-b1ef-5c209bafb402" />
 
 ### New workflow:
