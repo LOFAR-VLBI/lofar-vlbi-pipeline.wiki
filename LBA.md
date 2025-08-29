@@ -95,3 +95,11 @@ trying to resolve wsclean error:
 - 3C438 source selfcal with pre-correction (if ready by then)
 - Test widefield image finished?
 - Document DD-cal
+
+### Wrap-up
+
+#### Accomplished this week
+- First debug images of wide field LBA vlbi calibration of A2255
+- Improved vlbi model for 3c196 (still running)
+- Implemented GNSS satellite TEC and FR pre-corrections to calibrator pipeline. 
+
