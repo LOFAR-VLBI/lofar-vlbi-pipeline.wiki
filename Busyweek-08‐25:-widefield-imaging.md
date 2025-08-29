@@ -35,7 +35,8 @@ https://git.astron.nl/RD/VLBI-cwl/-/merge_requests/78
 Workflow is finished and merged.
 
 
-# Future developments
+# Next steps / future developments
+- Benchmarking no BDA vs BDA on a proper full-scale run.
 - Implement frequency BDA once ready.
 - BDA for facet images either after subtract or on-the-fly before imaging.
 - Astrometry and flux density scale corrections
