@@ -33,7 +33,8 @@ facet_1, 8.084311241836898e-05, 0.52083343,6442.520792359615,0.00225000000000000
 
 Future development:
 - Test on Boots field
-- Facets Map with RMS 
+- Facets Map with RMS
+- Integration with pipeline? 
 - A functionality to estimate reasonable values to check for depending of duration of observation, bandwidth, flagging fraction, elevation... 
 
 Output plots:
