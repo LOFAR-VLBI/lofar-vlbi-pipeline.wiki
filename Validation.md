@@ -34,13 +34,32 @@ Next, we subtract the parabolic shape and are left with only the noise on the so
 Finally, we can map these values to a quality metric between 0 and 1 and obtain:
 <img width="1200" height="760" alt="Q" src="https://github.com/user-attachments/assets/64ff7d48-89e8-4666-9a81-d567745c6217" />
 
+## Amplitude solutions
+
+When assessing amplitude solutions, we typically check on the 'noisiness' and if the solutions are not 'too low' or 'too high'.
+We came up with a simple metric that returns the standard deviation on the solutions and the percentage of amplitude solutions that is below 0.67 and above 1.5. The final score is (1-std) * (offset_amp_perc), which is a score between 0 and 1. By testing this on 25 observations with various ionospheres from ELAIS, we settled on a threshold of 0.7, where a score below this threshold results in rejection.
+
 ## Next steps
 
-1. The quality metrics have been written up in a concise script which needs to be integrated in the pipeline to provide a stop/continue recommendation
-2. Further testing is recommended to ensure we check all edge cases
-3. The quality metric may need to be refined for DD solutions
+1. Implementing current python script in the delay-calibration workflow.
+2. Further testing is recommended to ensure we check all edge cases.
+3. The quality metric may need to be refined for DD solutions.
 4. A possible extension of this work could be to use the time-dependent quality metrics per station to automatically flag problematic data and improve the self-calibration.
 
 # Image validation
 
-[PLACEHOLDER]
+For image validation we have set thresholds on combinations of the RMS, dynamic range, peak flux, and neural network score that inspects image quality.
+The current thresholds are
+`    mask = ~((df.Dyn_range > 0.04) |`
+                   `((df.NN_score>0.5) & (df.Peak_flux<0.03)) |`
+                   `((df.Dyn_range/df.Peak_flux>1) & (df.Peak_flux<0.01)) |`
+                   `(df.Dyn_range/df.Peak_flux>5) |`
+                   `(df.Peak_flux/df.RMS<100))`
+We have tested this on data from ELAIS, Bootes, and EDFN. The results match with our expectations. This selection is currently only being used for DD-calibration, since the neural network model is trained on DD selfcal images.
+
+We have implemented the validation code in the DD-calibration workflow.
+
+
+## Next steps
+
+1. We may want to have a basic image validation
