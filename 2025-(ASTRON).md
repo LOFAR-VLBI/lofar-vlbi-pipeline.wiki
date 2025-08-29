@@ -16,4 +16,4 @@ Organized by: Henrik Edler, Leah Morabito, Roland Timmerman, Tim Shimwell
 
 [Profiling](Profiling (Performance testing))
 
-[1 arc sec valifdation](1 validation)
+[1arcsec validation](1 validation)
