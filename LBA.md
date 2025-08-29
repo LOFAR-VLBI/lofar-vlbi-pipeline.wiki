@@ -78,4 +78,20 @@ trying to resolve wsclean error:
 ### Plan for Today
 
 ## Standup Friday 29-08
+### C/T separation
+<img width="360" height="272" alt="image" src="https://github.com/user-attachments/assets/074d028b-5e32-468a-854c-e541105d998b" />
+<img width="480" height="352" alt="image" src="https://github.com/user-attachments/assets/e945131f-e4ea-49dd-83b1-cbbac444488a" />
+
+
+### Wide-field imaging - running with 9 dirs 
+- also running with time BDA + concatenation
+- see dirty image
+<img width="746" height="673" alt="image" src="https://github.com/user-attachments/assets/8299c9b4-97ae-4126-a60d-c3b8ebfd630c" />
+
+
 ### Plan for Today
+- Final debug of CT-code
+- Improved Iono GNSS model
+- 3C438 source selfcal with pre-correction (if ready by then)
+- Test widefield image finished?
+- Document DD-cal
