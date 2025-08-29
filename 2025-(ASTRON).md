@@ -15,3 +15,5 @@ Organized by: Henrik Edler, Leah Morabito, Roland Timmerman, Tim Shimwell
 [Widefield](busyweek_2025_08_widefield)
 
 [Profiling](Profiling (Performance testing))
+
+[1 arc sec valifdation](1 validation)
