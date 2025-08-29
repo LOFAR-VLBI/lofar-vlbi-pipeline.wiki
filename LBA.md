@@ -109,6 +109,8 @@ trying to resolve wsclean error:
 - implemented BDA for imaging - improvement to be benchmarked 
 - prepared merging + widefield imaging script ---> running
 
+#### C/T separation script finalized
+
 
 
 ### Next steps:
