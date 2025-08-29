@@ -10,6 +10,8 @@ The desired output of this step is a stop/continue. To derive at this recommenda
 
 We agreed to define the quality metrics such that values above 0.5 are considered acceptable, and values below 0.5 should be rejected. The quality metric per step is determined as the lowest quality metric per station, and in turn the overall quality metric is determined by the lowest quality metric per step.
 
+The code can be accessed here: https://git.astron.nl/RD/VLBI-cwl/-/blob/ddcal_validation/scripts/validate_lofar_sols.py
+
 ## Metrics
 
 ### Phase solutions 
