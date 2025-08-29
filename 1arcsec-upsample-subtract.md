@@ -2,7 +2,7 @@ Tammo-Jan implemented an option in the Transfer step, which allows us to subtrac
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/2525085c-36b2-4851-b1ef-5c209bafb402" />
 
 ### New workflow:
-<img width="1124" height="1124" alt="visualize_subtract drawio" src="https://github.com/user-attachments/assets/e493e7c8-277e-454e-b0e3-e21fa2069e2a" />
+<img width="1124" height="500" alt="visualize_subtract drawio" src="https://github.com/user-attachments/assets/e493e7c8-277e-454e-b0e3-e21fa2069e2a" />
 
 ### Todo:
 - Add step to: https://github.com/LOFAR-VLBI/lofar_vlbi_helpers/blob/main/elais_200h/advanced_facet_subtract/scripts/make_facet_ms.py
