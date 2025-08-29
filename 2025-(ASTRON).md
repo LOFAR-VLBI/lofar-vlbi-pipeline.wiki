@@ -12,7 +12,7 @@ Organized by: Henrik Edler, Leah Morabito, Roland Timmerman, Tim Shimwell
 
 [Long-baseline calibration validation](Validation)
 
-[Widefield](busyweek_2025_08_widefield)
+[Widefield](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Busyweek-08%E2%80%9025:-widefield-imaging)
 
 [Profiling](Profiling (Performance testing))
 
