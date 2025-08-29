@@ -102,4 +102,15 @@ trying to resolve wsclean error:
 - First debug images of wide field LBA vlbi calibration of A2255
 - Improved vlbi model for 3c196 (still running)
 - Implemented GNSS satellite TEC and FR pre-corrections to calibrator pipeline. 
+- A2255 wide-field image:
+- - flux density checks
+- - decision on & merging of dd-cals
+- - tests with widefield imaging
+- - prepared merging + widefield imaging script 
 
+
+
+### Next steps:
+A2255 run-widefield imaging
+3c196 calibrator model - carry on with self-cal 
+iono pre-correction & C/T pre-correction: make C/T code pip-installable, merge into pipeline
