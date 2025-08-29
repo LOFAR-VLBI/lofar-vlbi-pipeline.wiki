@@ -1,7 +1,11 @@
 # General flow
-|before|after|
-|-|-|
-|<img width="800" height="600" alt="LOFAR-VLBI roadmap(4)" src="https://github.com/user-attachments/assets/8b90ca6a-65d1-40f9-98ff-241293f2744c" />|<img width="800" height="600" alt="LOFAR-VLBI roadmap(5)" src="https://github.com/user-attachments/assets/e52b8f55-f54a-43cb-adc4-c28f6606612a" />|
+|before|
+|-|
+|<img width="800" height="600" alt="LOFAR-VLBI roadmap(4)" src="https://github.com/user-attachments/assets/8b90ca6a-65d1-40f9-98ff-241293f2744c" />|
+
+|after|
+|-|
+|<img width="800" height="600" alt="LOFAR-VLBI roadmap(5)" src="https://github.com/user-attachments/assets/e52b8f55-f54a-43cb-adc4-c28f6606612a" />|
 
 
 
