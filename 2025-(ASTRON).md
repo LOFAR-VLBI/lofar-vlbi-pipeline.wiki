@@ -23,3 +23,5 @@ Organized by: Henrik Edler, Leah Morabito, Roland Timmerman, Tim Shimwell
 [Automatic Delay Calibrator Settings](Automatic-delay-calibrator-settings)
 
 [Path removers](Path-removers)
+
+[1arcsec upsample+subtraction speedup](1arcsec-upsample-subtract)
