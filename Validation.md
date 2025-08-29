@@ -6,7 +6,9 @@ Validation needs to be performed on both the calibration solutions and the image
 
 # Solution validation
 
-The desired output of this step is a stop/continue.
+The desired output of this step is a stop/continue. To derive at this recommendation, there is a natural hierarchy of metrics. The stop/continue is based on a numerical quality metric. This metric is based on the quality of each individual calibration step. This metric per step is in turn based on the quality metric for each separate station, and the quality metric per station depends on all of the solutions as a function of time and frequency.
+
+We agreed to define the quality metrics such that values above 0.5 are considered acceptable, and values below 0.5 should be rejected. The quality metric per step is determined as the lowest quality metric per station, and in turn the overall quality metric is determined by the lowest quality metric per step.
 
 ## Metrics
 
@@ -18,7 +20,7 @@ As an alternative metric, we investigated to what extent it is possible to separ
 
 In detail, the strategy starts by taking the difference of the phase solutions along the frequency axis for every time slot and every station (from now on implicit, unless otherwise stated). The average of this gives an initial estimate for how fast the phases wrap along the frequency axis. After subtracting this from the phase solutions, all local variations remain in addition to a parabolic trend due to the fact that the ionosphere causes the phases to wrap faster towards lower frequencies. This parabolic term is then also subtracted from the phases through least-squares fitting. We attempted more direct methods like trying to estimate a second-derivative, but this is not robust enough. The least-squares fitting starts by obtaining initial guesses from the value of the phases in the center of the bandwidth and the curvature by brute-force attempting values within a wide-but-reasonable range. These initial guesses are then provided to the least-squares routine which find the best parabola through the solutions. Some special measures were taken to make sure that the fitting works well with phase-values, which wrap around from -pi to pi. With the parabola fit removed as well, the noise is estimated simply as the standard deviation on the remaing phase solutions.
 
-By applying this method to around 10 different in-field calibrators, we mapped out what acceptable and unacceptable noise levels are. We find that the clearest separation can be obtained by applying a threshold of 45 degrees at the 90th percentile of noise as a function of time. 
+By applying this method to around 10 different in-field calibrators, we mapped out what acceptable and unacceptable noise levels are. We find that the clearest separation can be obtained by applying a threshold of 45 degrees at the 90th percentile of noise as a function of time. To map this to a quality metric between 0 and 1, we map the noise level to a sigmoid curve with a threshold of 45 degrees and a "scale" of 10 degrees.
 
 Here, we show the breakdown for a particular station, starting with the original phase solutions:
 <img width="960" height="720" alt="phases" src="https://github.com/user-attachments/assets/4dd29c3c-b90c-4e22-9b42-03a3038e352f" />
@@ -31,6 +33,13 @@ Next, we subtract the parabolic shape and are left with only the noise on the so
 
 Finally, we can map these values to a quality metric between 0 and 1 and obtain:
 <img width="1200" height="760" alt="Q" src="https://github.com/user-attachments/assets/64ff7d48-89e8-4666-9a81-d567745c6217" />
+
+## Next steps
+
+1. The quality metrics have been written up in a concise script which needs to be integrated in the pipeline to provide a stop/continue recommendation
+2. Further testing is recommended to ensure we check all edge cases
+3. The quality metric may need to be refined for DD solutions
+4. A possible extension of this work could be to use the time-dependent quality metrics per station to automatically flag problematic data and improve the self-calibration.
 
 # Image validation
 
