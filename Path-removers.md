@@ -4,7 +4,7 @@ Before the start of the busy week, LINC, Lofar Helpers and Lofar Facet Selfcal w
 
 # Busy Week Results
 
-* All three packages have been added as dependencies in `pyproject.toml`. All packages are installed along with the VLBI-cwl pipeline if `pip install .` is run in the repository root director (e.g. in a virtual environment).
+* All three packages have been added as dependencies in `pyproject.toml`. All packages are installed along with the VLBI-cwl pipeline if `pip install .` is run in the repository root directory (e.g. in a virtual environment).
 * All scripts from the dependency packages are installed and accessible to `PATH` if the VLBI pipeline is installed in this way. Users no longer need to specify the location of these scripts in an environment variable or specify them in a file path.
 * In the delay calibration workflow the A-team skymodel and the RFI strategies still have to be specified by hand. These are now mandatory workflow inputs. The default files are `LINC/skymodels/A-Team.skymodel` and `LINC/rfistrategies/lofar-default.lua`, respectively.
 
