@@ -4,7 +4,7 @@
 https://git.astron.nl/RD/VLBI-cwl/-/merge_requests/75
 
 - Go from delay-corrected, 6"-subtracted MSes to a 1.5" image DD image with WSClean facet mode.
-- Time BDA implemented
+- Data is now time BDA-ed
 
 Workflow is finished and merged.
 
