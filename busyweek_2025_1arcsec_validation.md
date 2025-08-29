@@ -41,21 +41,21 @@ Future development:
 
 Output plots:
 
-<img width="966" height="728" alt="image" src="https://github.com/user-attachments/assets/9fc89909-f24a-4f4d-a8d1-c76d18fa5875" />
+<img img width="966" height="728" alt="image" src="https://github.com/user-attachments/assets/9fc89909-f24a-4f4d-a8d1-c76d18fa5875" />
 
 
 The Histogram Fitting plots are also given for all facets:
 
-<img width="1550" height="1538" alt="image" src="https://github.com/user-attachments/assets/fbdfb2c1-157a-437a-b810-010997c36518" />
+<img width="966" height="959" alt="image" src="https://github.com/user-attachments/assets/fbdfb2c1-157a-437a-b810-010997c36518" />
 
 <img width="1206" height="754" alt="image" src="https://github.com/user-attachments/assets/5721ec36-74e7-4f94-b75e-bd0c869cc34f" />
 
 
 If --compare-lotss is `True`, the following plots are produced
-<img width="808" height="610" alt="image" src="https://github.com/user-attachments/assets/111b3cae-bb86-4f69-a55a-11a000ea5e9d" />
+<img width="966" height="604" alt="image" src="https://github.com/user-attachments/assets/111b3cae-bb86-4f69-a55a-11a000ea5e9d" />
 
-<img width="808" height="610" alt="image" src="https://github.com/user-attachments/assets/04fb55c8-d63e-4fa4-b761-09e4c7b9a6a8" />
+<img width="966" height="729" alt="image" src="https://github.com/user-attachments/assets/04fb55c8-d63e-4fa4-b761-09e4c7b9a6a8" />
 
-<img width="655" height="491" alt="image" src="https://github.com/user-attachments/assets/dcddb26f-9ab9-4107-bc85-e587e5955c6f" />
+<img width="966" height="724" alt="image" src="https://github.com/user-attachments/assets/dcddb26f-9ab9-4107-bc85-e587e5955c6f" />
 
 
