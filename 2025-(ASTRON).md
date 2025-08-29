@@ -16,6 +16,6 @@ Organized by: Henrik Edler, Leah Morabito, Roland Timmerman, Tim Shimwell
 
 [Profiling](Profiling (Performance testing))
 
-[1arcsec validation](busyweek_2025_1arcsec_validation)
+[1arcsec Validation](busyweek_2025_1arcsec_validation)
 
 [Apply DI delay solutions](apply_delay_fullms)
