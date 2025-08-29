@@ -14,3 +14,4 @@ Before the start of the busy week, LINC, Lofar Helpers and Lofar Facet Selfcal w
 * Currently the user still has to specify the scripts in the VLBI-cwl scripts repository. These can be installed as part of the VLBI package in a similar way as is done for e.g. Lofar Facet Selfcal.
 * With all additions to the pipeline during the busy week it is probably a good idea to create a new version.
 * Maybe it makes sense to distribute the pipeline through PyPI?
+* Development of the VLBI pipeline should completely move away from the gitlab server to github.
