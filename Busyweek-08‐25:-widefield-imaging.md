@@ -1,6 +1,10 @@
 # Intermediate resolution imaging
+https://git.astron.nl/RD/VLBI-cwl/-/merge_requests/75
+
 - Go from 6"-subtracted MSes to a 1.5" image DD image with WSClean facet mode.
 - Time BDA implemented
+
+Workflow is finished and merged.
 
 ## BDA gains
 Time BDA averaged to a max of 32s and frequency BDA to 390.56 kHz; both of which are set by the resolution of the solutions.
@@ -20,6 +24,12 @@ Time BDA averaged to a max of 32s and frequency BDA to 390.56 kHz; both of which
 |time BDA | 2.004 hours|
 
 # Individual facet imaging
+https://git.astron.nl/RD/VLBI-cwl/-/merge_requests/78
+
+- Create individual facet images of 1.5"-subtracted datasets.
+
+Workflow is finished and merged.
+
 
 # Future developments
 - Implement frequency BDA once ready.
