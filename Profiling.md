@@ -10,5 +10,5 @@ There are two bugs which were found after some effort:
 
 ### Future goals
 
-To talk to Marcus (likely a problem with different version of likwid which is easily changed) and re-run tests (first helloworld and then a cwl from the pipeline).
+
 It therefore seems that there are currently compatibility issues with the latest version of PyProfQueue and the external software packages it is dependent on, which we plan to look into further. We will try to discuss these things with Marcus Keil, who wrote the PyProfQueue code and used it successfully for profiling LOFAR-VLBI processing scripts in the past.
