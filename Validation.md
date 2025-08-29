@@ -21,16 +21,16 @@ In detail, the strategy starts by taking the difference of the phase solutions a
 By applying this method to around 10 different in-field calibrators, we mapped out what acceptable and unacceptable noise levels are. We find that the clearest separation can be obtained by applying a threshold of 45 degrees at the 90th percentile of noise as a function of time. 
 
 Here, we show the breakdown for a particular station, starting with the original phase solutions:
-<img width="1920" height="1440" alt="image" src="https://github.com/user-attachments/assets/3e15da97-9729-4415-a663-ab534c6ad480" />
+<img width="1920" height="1440" alt="phases" src="https://github.com/user-attachments/assets/4dd29c3c-b90c-4e22-9b42-03a3038e352f" />
 
 After subtracting the first-order phase-wrapping trend, the following remains:
-<img width="1920" height="1440" alt="image" src="https://github.com/user-attachments/assets/0f4b0838-5cca-4e80-bd6f-e4e0dcdbaaf9" />
+<img width="1920" height="1440" alt="phases_desloped" src="https://github.com/user-attachments/assets/6225b933-88ba-4aa0-87ad-c6865519337b" />
 
 Next, we subtract the parabolic shape and are left with only the noise on the solutions. In this case, this clearly reveals that the solutions are the start of the observation are of poor quality:
-<img width="1920" height="1440" alt="image" src="https://github.com/user-attachments/assets/622bdf90-b378-4285-82b7-809ea56128f7" />
+<img width="1920" height="1440" alt="phases_desloped2" src="https://github.com/user-attachments/assets/8697d34b-5565-4274-a276-16b4159ead7a" />
 
 Finally, we can map these values to a quality metric between 0 and 1 and obtain:
-<img width="2400" height="1500" alt="image" src="https://github.com/user-attachments/assets/49d79d31-9cf8-4047-9278-89abbdb22080" />
+<img width="2400" height="1500" alt="Q" src="https://github.com/user-attachments/assets/64ff7d48-89e8-4666-9a81-d567745c6217" />
 
 # Image validation
 
