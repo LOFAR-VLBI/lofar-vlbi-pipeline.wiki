@@ -1,4 +1,6 @@
 # Intermediate resolution imaging
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/f46492e1-958f-403a-9a6f-3379d7864c8b" />
+
 https://git.astron.nl/RD/VLBI-cwl/-/merge_requests/75
 
 - Go from 6"-subtracted MSes to a 1.5" image DD image with WSClean facet mode.
@@ -24,6 +26,8 @@ Time BDA averaged to a max of 32s and frequency BDA to 390.56 kHz; both of which
 |time BDA | 2.004 hours|
 
 # Individual facet imaging
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/3307e37e-66f5-4c8a-8fcf-c991a6cf0e29" />
+
 https://git.astron.nl/RD/VLBI-cwl/-/merge_requests/78
 
 - Create individual facet images of 1.5"-subtracted datasets.
