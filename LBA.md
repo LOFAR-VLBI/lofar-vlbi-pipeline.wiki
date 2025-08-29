@@ -111,6 +111,6 @@ trying to resolve wsclean error:
 
 
 ### Next steps:
-A2255 run-widefield imaging
-3c196 calibrator model - carry on with self-cal 
-iono pre-correction & C/T pre-correction: make C/T code pip-installable, merge into pipeline
+- A2255 run-widefield imaging
+- 3c196 calibrator model - carry on with self-cal 
+- iono pre-correction & C/T pre-correction: make C/T code pip-installable, merge into pipeline
