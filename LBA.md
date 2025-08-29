@@ -103,11 +103,11 @@ trying to resolve wsclean error:
 #### Improved vlbi model for 3c196 (still running)
 #### Implemented GNSS satellite TEC and FR pre-corrections to calibrator pipeline. 
 #### A2255 wide-field image:
-- - flux density checks for dd-cals revealed flux density up to 25% lower. Decorrelation, smearing or resolving out flux? Does the flux density scale need to be corrected?
-- - decision on & merging of the solutions of the nine "final" dd-cals
-- - first test images of wide field LBA vlbi calibration of A2255 with full 9 calibrators
-- - implemented BDA for imaging - improvement to be benchmarked 
-- - prepared merging + widefield imaging script ---> running
+- flux density checks for dd-cals revealed flux density up to 25% lower. Decorrelation, smearing or resolving out flux? Does the flux density scale need to be corrected?
+- decision on & merging of the solutions of the nine "final" dd-cals
+- first test images of wide field LBA vlbi calibration of A2255 with full 9 calibrators
+- implemented BDA for imaging - improvement to be benchmarked 
+- prepared merging + widefield imaging script ---> running
 
 
 
