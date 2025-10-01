@@ -5,27 +5,50 @@ You will need to run workflows from [LINC](https://git.astron.nl/RD/LINC) and fr
 We strongly recommend using the runners from [flocs](https://github.com/tikk3r/flocs) to set up and run your workflows. This can be used with both LINC and LOFAR-VLBI workflows. More detailed information about them can be found on the [FLoCs homepage](https://tikk3r.github.io/flocs/), but in short the runners manage the environment, create the required JSON input configuration file and deal with CWL on your behalf.
 
 ### Generating input configurations with FLoCs
-If you are only interested in generating the input JSON file, then `runners/create_ms_list.py` suffices. Its input arguments are all the settings that the main CWL workflows of the pipelines take as well, with the addition of a data directory pointing to where the input data is stored. As an example, generating an input JSON for LINC Target would look like this:
+If you are only interested in generating the input JSON file, then `flocs-run` is used, with the addition of `--config-only`. Its input arguments are all the settings that the main CWL workflows of the pipelines take as well, with the addition of a data directory pointing to where the input data is stored. As an example, generating an input JSON for LINC Target would look like this:
 
 ```bash
 export LINC_DATA_ROOT=/path/to/LINC
-python create_ms_list.py LINC target --cal_solutions /path/to/linc/calibrator/cal_solutions.h5 /path/to/my/data/
+export VLBI_DATA_ROOT=/path/to/VLBI-cwl
+flocs-run LINC target --config-only /path/to/my/data/ /path/to/linc/calibrator/cal_solutions.h5
 ```
-The `LINC_DATA_ROOT` environment variable has to be set.
+The `LINC_DATA_ROOT` and `VLBI_DATA_ROOT` environment variables _have_ to be set.
 
 ### Running full pipelines with FLoCs
-All of the runners are available [here](https://github.com/tikk3r/flocs/tree/fedora-py3/runners) and come included in the FLoCs containers as well. To do a full run of e.g. LINC Target in its most basic form, you can do:
+For full instructions, please read the [flocs runner documentation](https://tikk3r.github.io/flocs/docs/using-flocs.html). To make flocs runners available, they have to be installed via `pip install git+https://github.com/tikk3r/flocs.git`. Your environment will have to be set up in such a way that the containers can be found locally. See [flocs Apptainer instructions](https://tikk3r.github.io/flocs/docs/using-flocs.html#using-an-apptainer-container) for instructions on how to set this up. To do a full run of e.g. LINC Target in its most basic form, you can then do:
 
 ```bash
-run_LINC_target_HBA.sh -d /path/to/my/data/ -c /path/to/linc/calibrator/cal_solutions.h5 -s /path/to/container.sif
+export LINC_DATA_ROOT=/path/to/LINC
+export VLBI_DATA_ROOT=/path/to/VLBI-cwl
+flocs-run LINC target /path/to/my/data /path/to/linc/calibrator/cal_solutions.h5
 ```
 
-This will run the LINC Target workflow on data in `/path/to/my/data/`, using the container at `/path/to/container.sif`. If you are already in a container or don't want to use one, the `-s` flag can be ommitted. Extra options that you would normally pass to `create_ms_list.py` can be specified through the `-e` flag. These are directly passed to `create_ms_list.py`. `-b` flag can be used to bind the appropriate directory and subdirectories. `-l /path/to/LINC` can be used to parse the path to the linc directory. If you want to lower the allowed fraction of unflagged data, for example, you can run
+This will run the LINC Target workflow on data in `/path/to/my/data/`. Pipeline options can be passed directly to the runner. If you want to lower the allowed fraction of unflagged data, for example, you can run
 
 ```bash
-run_LINC_target_HBA.sh -d /path/to/my/data/ -c /path/to/linc/calibrator/cal_solutions.h5 -s /path/to/container.sif -e"--min_unflaggged_fraction=0.05"
+flocs-run LINC target --min-unflagged-fraction 0.05 /path/to/my/data /path/to/linc/calibrator/cal_solutions.h5
 ```
 
+See `flocs-run --help` for the supported pipelines. For respective "sub pipelines" simply call help on a pipeline. For example:
+
+```bash
+$ flocs-run vlbi --help
+                                                                                              
+ Usage: flocs-run vlbi [OPTIONS] COMMAND [ARGS]...                                            
+                                                                                              
+╭─ Options ──────────────────────────────────────────────────────────────────────────────────╮
+│ --help          Show this message and exit.                                                │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─ Commands ─────────────────────────────────────────────────────────────────────────────────╮
+│ delay-calibration                                                                          │
+│ split-direction                                                                            │
+│ setup                                                                                      │
+│ concatenate-flag                                                                           │
+│ phaseup-concat                                                                             │
+╰────────────────────────────────────────────────────────────────────────────────────────────╯
+```
+
+Flocs supports both cwltool and Toil, and can interact with Slurm.
 
 ## Running LINC
 For excessive information on how to setup a LINC pipeline visit [the LINC documentation](https://linc.readthedocs.io/en/latest/index.html)
