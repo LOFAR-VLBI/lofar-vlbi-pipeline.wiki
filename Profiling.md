@@ -12,3 +12,12 @@ There are two bugs which were found after some effort:
 
 
 It therefore seems that there are currently compatibility issues with the latest version of PyProfQueue and the external software packages it is dependent on, which we plan to look into further. We will try to discuss these things with Marcus Keil, who wrote the PyProfQueue code and used it successfully for profiling LOFAR-VLBI processing scripts in the past.
+
+
+### Use of benchmon
+
+benchmon has now been used to profile LINC-calibrator. It appears to work OK except that the batch job does not stop when LINC-cal stops (the job was still running 12 hours later and had to be stopped manually and benchmon-visu run manually thereafter).
+
+The results are on dropbox as the plot file is rather large: https://www.dropbox.com/scl/fi/30wk6jtj1ve6joypblt1c/benchmon_fig.svg?rlkey=elcw2fvnqsd9v4ieuguk1vg6s&st=v38wtszc&dl=0
+
+It seems to be OK - nb the job was run on just one node with EXCLUSIVE set to true, so should give a good idea of running on empty nodes. Comments welcome from those used to inspecting these things...
