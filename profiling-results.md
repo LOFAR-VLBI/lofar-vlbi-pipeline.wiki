@@ -7,9 +7,9 @@ Details on how the profiling was done can be found here: https://github.com/LOFA
 Profiling was carried out on two main systems: Spider (SURFSara) and COSMA (Durham). Results may vary per system. Note that if resources are available, Toil will run multiple jobs at once.
 
 Here we report:
-- *Total number of CPU hours*: This indicates the overall resource requirements.
-- *Maximum memory*: The maximum memory used by any individual job. 
-- *Maximum number of CPUs*: The maximum number of CPUs used by any individual job. 
+- **Total number of CPU hours**: This indicates the overall resource requirements.
+- **Maximum memory**: The maximum memory used by any individual job. 
+- **Maximum number of CPUs**: The maximum number of CPUs used by any individual job. 
 
 ## LINC-Calibrator
 
