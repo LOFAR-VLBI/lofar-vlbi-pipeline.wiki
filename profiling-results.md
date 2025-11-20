@@ -15,30 +15,30 @@ Here we report:
 
 Profiled on: Spider?
 
-Total number of CPU hours:
-Maximum memory:
-Maximum number of CPUs:
+- Total number of CPU hours:
+- Maximum memory:
+- Maximum number of CPUs:
 
 ## LINC-Target
 
 Profiled on: 
 
-Total number of CPU hours:
-Maximum memory:
-Maximum number of CPUs:
+- Total number of CPU hours:
+- Maximum memory:
+- Maximum number of CPUs:
 
 ## DDF-pipeline
 
 Profiled on: 
 
-Total number of CPU hours:
-Maximum memory:
-Maximum number of CPUs:
+- Total number of CPU hours:
+- Maximum memory:
+- Maximum number of CPUs:
 
 ## PILOT
 
 Profiled on: 
 
-Total number of CPU hours:
-Maximum memory:
-Maximum number of CPUs:
+- Total number of CPU hours:
+- Maximum memory:
+- Maximum number of CPUs:
