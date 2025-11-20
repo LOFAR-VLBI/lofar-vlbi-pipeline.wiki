@@ -41,4 +41,4 @@ We **_strongly_** recommend that you read all of the documentation before starti
 * [Telecon minutes](telecon-minutes)
 * [Busy weeks](Busy-weeks)
 * [LB memo series](LB-memos)
-* [Profiling](profiling)
+* [Profiling](profiling-results)
