@@ -21,7 +21,7 @@ Here we report:
 
 | Pipeline version/commit | Cluster | Container | CPU hours | Maximum memory | Maximum number of CPUs | Observation | Notes |
 |-|-|-|-|-|-|-|-|
-|b435632| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 233.94 | 74.11 GB | 10 | L337626 | directioniterative solver used. See [LINC issue 84](https://git.astron.nl/RD/LINC/-/issues/84). |
+|b435632| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 233.94 | 74.11 GB | 10 | L337626 | 24kHz/2s data; directioniterative solver used. See [LINC issue 84](https://git.astron.nl/RD/LINC/-/issues/84). |
 
 ## DDF-pipeline
 
