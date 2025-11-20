@@ -13,6 +13,10 @@ Here we report:
 
 ## LINC-Calibrator
 
+Pipeline version:
+
+Singularity version:
+
 Profiled on: Spider?
 
 - Total number of CPU hours:
@@ -20,6 +24,11 @@ Profiled on: Spider?
 - Maximum number of CPUs:
 
 ## LINC-Target
+
+
+Pipeline version:
+
+Singularity version:
 
 Profiled on: 
 
@@ -29,6 +38,10 @@ Profiled on:
 
 ## DDF-pipeline
 
+Pipeline version:
+
+Singularity version:
+
 Profiled on: 
 
 - Total number of CPU hours:
@@ -36,6 +49,10 @@ Profiled on:
 - Maximum number of CPUs:
 
 ## PILOT
+
+Pipeline version:
+
+Singularity version:
 
 Profiled on: 
 
