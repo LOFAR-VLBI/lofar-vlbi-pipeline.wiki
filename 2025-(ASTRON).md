@@ -26,3 +26,4 @@ Organized by: Henrik Edler, Leah Morabito, Roland Timmerman, Tim Shimwell
 
 [1arcsec upsample+subtraction speedup](1arcsec-upsample-subtract)
 
+[Software_Origins](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Software_Origins)
