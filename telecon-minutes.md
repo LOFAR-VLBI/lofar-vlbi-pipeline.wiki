@@ -1,6 +1,7 @@
 Telecons happen at 13:30 UK / 14:30 Europe on Zoom, at a cadence of once every two weeks. Please contact Leah Morabito to get added to the email list if you wish to get notifications.
 
 ## Minutes
+* [2025-11-27](2025-11-27)
 * [2025-11-13](2025-11-13)
 * [2025-10-30](2025-10-30)
 * [2025-10-16](2025-10-16)
