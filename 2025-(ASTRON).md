@@ -25,3 +25,5 @@ Organized by: Henrik Edler, Leah Morabito, Roland Timmerman, Tim Shimwell
 [Path removers](Path-removers)
 
 [1arcsec upsample+subtraction speedup](1arcsec-upsample-subtract)
+
+[Software origins](Software origins)
