@@ -11,17 +11,19 @@ Here we report:
 - **Maximum memory**: The maximum memory used by any individual job. 
 - **Maximum number of CPUs**: The maximum number of CPUs used by any individual job. 
 
+Toil separately tracks used core hours and the time that jobs spend waiting, but not doing anything. The actually billed hours should be the sum of these two. A high wait-to-total ratio can be an indication of an inefficient job/workflow.
+
 ## LINC-Calibrator
 
-| Pipeline version/commit | Cluster | Container | CPU hours | Maximum memory | Maximum number of CPUs | Observation | Notes |
-|-|-|-|-|-|-|-|-|
-|b435632| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 14.79 | 16.37 GB | 10 | L749280 | directioniterative solver used. See [LINC issue 84](https://git.astron.nl/RD/LINC/-/issues/84). |
+| Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Maximum number of CPUs | Observation | Notes |
+|-|-|-|-|-|-|-|-|-|-|
+|b435632| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 14.795 | 138.602 | 153.397 | 16.37 GB | 10 | L749280 | directioniterative solver used. See [LINC issue 84](https://git.astron.nl/RD/LINC/-/issues/84). |
 
 ## LINC-Target
 
-| Pipeline version/commit | Cluster | Container | CPU hours | Maximum memory | Maximum number of CPUs | Observation | Notes |
-|-|-|-|-|-|-|-|-|
-|b435632| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 233.94 | 74.11 GB | 10 | L337626 | 24kHz/2s data; directioniterative solver used. See [LINC issue 84](https://git.astron.nl/RD/LINC/-/issues/84). |
+| Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Maximum number of CPUs | Observation | Notes |
+|-|-|-|-|-|-|-|-|-|-|
+|b435632| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 233.936 | 1032.378 | 1266.314 | 74.11 GB | 10 | L337626 | 24kHz/2s data; directioniterative solver used. See [LINC issue 84](https://git.astron.nl/RD/LINC/-/issues/84). |
 
 ## DDF-pipeline
 
