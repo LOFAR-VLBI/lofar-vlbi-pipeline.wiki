@@ -11,7 +11,7 @@ Here we report:
 - **Maximum memory**: The maximum memory used by any individual job. 
 - **Maximum number of CPUs**: The maximum number of CPUs used by any individual job. 
 
-Toil separately tracks used core hours and the time that jobs spend waiting, but not doing anything. The actually billed hours should be the sum of these two. A high wait-to-total ratio can be an indication of an inefficient job/workflow.
+Toil separately tracks used core hours and the time that jobs spend waiting, but not doing anything. The actually billed hours should be the sum of these two. A high wait-to-total ratio can be an indication of an inefficient job/workflow or that jobs are waiting on big I/O tasks, for example.
 
 ## LINC-Calibrator
 
