@@ -15,13 +15,13 @@ Toil separately tracks used core hours and the time that jobs spend waiting, but
 
 ## LINC-Calibrator
 
-| Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Maximum number of CPUs | Observation | Notes |
+| Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
 |-|-|-|-|-|-|-|-|-|-|
 |b435632| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 14.795 | 138.602 | 153.397 | 16.37 GB | 10 | L749280 | directioniterative solver used. See [LINC issue 84](https://git.astron.nl/RD/LINC/-/issues/84). |
 
 ## LINC-Target
 
-| Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Maximum number of CPUs | Observation | Notes |
+| Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
 |-|-|-|-|-|-|-|-|-|-|
 |b435632| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 233.936 | 1032.378 | 1266.314 | 74.11 GB | 10 | L337626 | 24kHz/2s data; directioniterative solver used. See [LINC issue 84](https://git.astron.nl/RD/LINC/-/issues/84). |
 
@@ -38,16 +38,10 @@ Profiled on:
 - Maximum number of CPUs:
 
 ## PILOT
-
-Pipeline version:
-
-Singularity version:
-
-Profiled on: 
-
-- Total number of CPU hours:
-- Maximum memory:
-- Maximum number of CPUs:
+### delay calibration
+| Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
+|-|-|-|-|-|-|-|-|-|-|
+|a58fba4| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 47.401 | 121.920 | 169.321 | 45.57 GB | 12 | L721962 | single science target, no auto delay cal selection |
 
 
 # Hardware
