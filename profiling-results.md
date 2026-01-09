@@ -44,6 +44,11 @@ Profiled on:
 |a58fba4| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 47.401 | 121.920 | 169.321 | 45.57 GB | 12 | L721962 | single science target, no auto delay cal selection |
 |a58fba4| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 42.842 | 128.700 | 171.541 | 45.56 GB | 12 | L749284 | single science target, no auto delay cal selection |
 
+### facet subtraction
+| Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
+|-|-|-|-|-|-|-|-|-|-|
+|a2edd26| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 3982.082 | 1018.907 | 5000.989 | 4.2 GB | 8 | L816272 | This dataset was averaged to 2sec, so this is extrapolated to a standard 1sec dataset |
+
 
 # Hardware
 ## Spider
