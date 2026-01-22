@@ -26,16 +26,9 @@ Toil separately tracks used core hours and the time that jobs spend waiting, but
 |b435632| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 233.936 | 1032.378 | 1266.314 | 74.11 GB | 10 | L337626 | 24kHz/2s data; directioniterative solver used. See [LINC issue 84](https://git.astron.nl/RD/LINC/-/issues/84). |
 
 ## DDF-pipeline
-
-Pipeline version:
-
-Singularity version:
-
-Profiled on: 
-
-- Total number of CPU hours:
-- Maximum memory:
-- Maximum number of CPUs:
+| Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
+|-|-|-|-|-|-|-|-|-|-|
+|df58808| Spider | FLOCS 6.1.0-rc2 zen2 | - | - | 2152.87 | 395 GB | 32 | L846940 | CPUTime and MaxRSS from Slurm, job given 32c/386GB |
 
 ## PILOT
 ### delay calibration
