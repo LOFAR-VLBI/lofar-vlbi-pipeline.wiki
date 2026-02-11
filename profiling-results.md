@@ -30,6 +30,11 @@ Toil separately tracks used core hours and the time that jobs spend waiting, but
 |-|-|-|-|-|-|-|-|-|-|
 |df58808| Spider | FLOCS 6.1.0-rc2 zen2 | - | - | 2152.87 | 395 GB | 32 | L846940 | CPUTime and MaxRSS from Slurm, job given 32c/386GB |
 
+## Rapthor
+| Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
+|-|-|-|-|-|-|-|-|-|-|
+|f20b9b66| Intel(R) Xeon(R) w5-2455X (local node) | - | - | - | 1200 | - | 12 | L846940 | Rapthor was executed on a local node by Andre, who is uncertain about its scalability with more cores. |
+
 ## PILOT
 ### delay calibration
 | Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
