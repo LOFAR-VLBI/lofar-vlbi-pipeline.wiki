@@ -79,4 +79,8 @@ or set
 ```
 in your input JSON file.
 
+### Running LINC with flocs-run 
+
+If you run LINC with flocs-run you need the jshint tool installed on your cluster.
+
 ## LOFAR-VLBI errors
