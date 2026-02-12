@@ -4,7 +4,7 @@ The results listed below are indicative for standard HBA observations which use 
 
 Details on how the profiling was done can be found here: https://github.com/LOFAR-VLBI/profiling
 
-Profiling was carried out on two main systems: Spider (SURFSara) and COSMA (Durham). Results may vary per system. Note that if resources are available, Toil will run multiple jobs at once.
+Profiling has been carried out on three main systems: Spider (SURFSara), COSMA (Durham) and LOFAR-UK (Uni of Herts). Results may vary per system. Note that if resources are available, Toil will run multiple jobs at once.
 
 Here we report:
 - **Total number of CPU hours**: This indicates the overall resource requirements.
