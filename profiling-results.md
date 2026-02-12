@@ -56,7 +56,7 @@ Toil separately tracks used core hours and the time that jobs spend waiting, but
 |AMD EPYC 7702P 64-core | 1TB|
 |AMD EPYC 9754 128-core | 1.5TB|
 
-## UHHPC
+## LOFAR-UK (UHHPC)
 |CPU|RAM|
 |---|---|
 | Xeons (Gold 6130) 32-core | 192GB |
