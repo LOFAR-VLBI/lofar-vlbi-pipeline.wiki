@@ -18,7 +18,7 @@ This steps produces the channel images in different Stokes parameters. By defaul
 
 
 ### `concat_pol.cwl`
-This step executes a Python script to concatenate the channel images in Stokes Q and U produced by WSClean. Once checking the correct number of channels (with respect to the expected ones, given by `-channels-out`), it combines channel images in Stokes Q and U cubes, required by the `rmsynth3d` tool. It automatically removes blank channels, and also channels with an average QU noise above 5 times the median noise of the channels. Finally, it produces also text file with the list of "valid" frequencies and average QU noises, to be provided to RMTools in the next step.
+This step executes a Python script to concatenate the channel images in Stokes Q and U produced by WSClean. Once checking the correct number of channels (with respect to the expected ones, given by `-channels-out`), it combines channel images in Stokes Q and U cubes, required by the `rmsynth3d` tool. It automatically removes blank channels, and also channels with an average QU noise above 5 times the median noise of the channels. Finally, it also produces a text file with the list of "valid" frequencies and average QU noises, to be provided to RMTools in the next step.
 
 
 ### `run_rmtools.cwl`
