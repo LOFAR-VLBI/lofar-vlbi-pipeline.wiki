@@ -1,2 +1,2 @@
 ### Acknowledgements
-The LOFAR VLBI pipeline and its scripts were developed by:
+The LBA VLBI working group: Nadia Biava, Jort Boxelaar, Henrik Edler, Maaijke Mevius 
