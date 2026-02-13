@@ -1,3 +1,5 @@
+LBA working group members: Nadia Biava, Jort Boxelaar, Henrik Edler, Maaijke Mevius
+
 ## Implement delaycal step for LBA
 
 Aim: implement steps for delay calibration in the cwl pipeline for LBA data
