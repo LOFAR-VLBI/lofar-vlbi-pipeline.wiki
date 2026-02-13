@@ -1,3 +1,5 @@
+**Group members**: Tom Higginson, Jurjen de Jong, Frits Sweijen, Bénite Tantely
+
 # Feature updates
 ## Automatic delay calibration selection
 **Relevant ticket(s):** [PILOT|I90](https://github.com/LOFAR-VLBI/pilot/pull/90)
