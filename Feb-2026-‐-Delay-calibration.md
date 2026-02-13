@@ -34,3 +34,10 @@ The french station was also erronously labeled as low quality at certain times. 
 **Relevant issue(s)**: [PILOT|I66](https://github.com/LOFAR-VLBI/pilot/issues/66), [PILOT|I69](https://github.com/LOFAR-VLBI/pilot/issues/69), [PILOT|I71](https://github.com/LOFAR-VLBI/pilot/issues/71), [PILOT|I73](https://github.com/LOFAR-VLBI/pilot/issues/73), [PILOT|I77](https://github.com/LOFAR-VLBI/pilot/issues/77), [PILOT|I86](https://github.com/LOFAR-VLBI/pilot/issues/86)
 
 **Relevant PR(s)**: [PILOT|PR70](https://github.com/LOFAR-VLBI/pilot/pull/70), [PILOT|PR76](https://github.com/LOFAR-VLBI/pilot/pull/76), [PILOT|PR91](https://github.com/LOFAR-VLBI/pilot/pull/91), [PILOT|PR72](https://github.com/LOFAR-VLBI/pilot/pull/72), [PILOT|PR81](https://github.com/LOFAR-VLBI/pilot/pull/81), [PILOT|PR87](https://github.com/LOFAR-VLBI/pilot/pull/87)
+
+General improvements to the code and functionality have been made:
+
+1. Input catalogues will be generated automatically by the pipeline if no delay calibrators list is given specified.
+2. Source lists are vetted more robustly after delay calibrator model generation to prevent spurious crashes and calibration continuine without a valid model.
+3. Phasediff calculation and selection has been made more consistent between DI and DD.
+4. Input data is no longer modified when doing a LoTSS subtract. This means the full unaveraged data is now copied once, but is much safer in the grand scheme of processing.
