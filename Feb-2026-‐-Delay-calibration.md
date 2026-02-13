@@ -23,7 +23,7 @@ General improvements to running the delay calibration workflow and adding functi
 
 The Pipeline can validate calibration solutions <insert link to other busyweek>, but could fail in scenarios that looked acceptable to the eye. For example, these phase solutions were rejected with a score that would imply terrible, unusable quality:
 
-![alt](https://github-production-user-asset-6210df.s3.amazonaws.com/2464769/548908432-9d4e7420-6ef3-4363-b6e7-c052153fde07.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20260213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260213T121024Z&X-Amz-Expires=300&X-Amz-Signature=3447b7f53edf76879964bec0868cda469d165472442119343201c51458cac140&X-Amz-SignedHeaders=host)
+![alt](https://github.com/user-attachments/assets/9d4e7420-6ef3-4363-b6e7-c052153fde07)
 
 The french station was also erronously labeled as low quality at certain times. We tracked this down to the slope search window for detrending the phases to be too small. A somewhat larger and finer window was found to be necessary for fast wrapping phases. The granularity has been increased and the range is now scaled by the number of detected wraps. The plots below show the quality as function of time for FR606 and SE607. A quality of 0 means garbage and 1 means perfect.
 
