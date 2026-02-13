@@ -42,7 +42,7 @@ Output of `plot_toil_heatmap.py`:
 Output of `proc_toil_stats.py`:
 [stats-VLBI_delay_calibration-no_subtract.txt](https://github.com/user-attachments/files/25266540/stats-VLBI_delay_calibration-no_subtract.txt)
 
-### Delay calibration run including source subtraction outside box of 1.5 deg; full dataset, on local machine in Bologna with 128 CPU and 500 GB RAM (Gabriella) ###
+### Delay calibration run including source subtraction outside box of 1.5 deg; full dataset, on local machine in Bologna with 128 CPU and 500 GB RAM (Gabriella)
 
 Command run: `flocs-run vlbi delay-calibration LINC_target_L762475_2025_11_28-22_39_23/results_LINC_target/results --ms-suffix dp3concat --delay-calibrator=delay_calibrators.csv --runner=toil --scheduler singleMachine --record-toil-stats --image-catalogue=lotss_catalogue.csv --ddf-solsdir=./DDF/SOLSDIR/ --ddf-rundir=./DDF/ --do-subtraction --box-size=1.5 --subtract-chunk-hours=0.3 --max-dp3-threads=32 --rundir ./`
 
@@ -54,7 +54,6 @@ Output of `plot_toil_heatmap.py`:
 
 Output of `proc_toil_stats.py`: [stats_delaycalibration_withsubtraction.txt](https://github.com/user-attachments/files/25290998/stats_delaycalibration_withsubtraction.txt)
 
-## Next steps:
-* Continue to conduct trial runs of the various pipelines and processes involved in LOFAR-VLBI data processing
-* Add collected profiling stats to [profiling-results](profiling-results) as we go
+### Next steps:
+* continue with the pipeline (collecting stats too) and proceed with the DD calibration
 
