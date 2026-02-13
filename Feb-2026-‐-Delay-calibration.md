@@ -41,9 +41,9 @@ The french station was also erronously labeled as low quality at certain times. 
 General improvements to the code and functionality have been made:
 
 1. Input catalogues will be generated automatically by the pipeline if no delay calibrators list is given specified.
-2. Source lists are vetted more robustly after delay calibrator model generation to prevent spurious crashes and calibration continuine without a valid model.
-3. Phasediff calculation and selection has been made more consistent between DI and DD.
-4. Input data is no longer modified when doing a LoTSS subtract. This means the full unaveraged data is now copied once, but is much safer in the grand scheme of processing.
+2. Input data is no longer modified when doing a LoTSS subtract. This means the full unaveraged data is now copied once, but is much safer in the grand scheme of processing.
+3. Source lists are vetted more robustly after delay calibrator model generation to prevent spurious crashes and calibration continuine without a valid model.
+4. Phasediff calculation and selection has been made more consistent between DI and DD.
 5. Configuration files consolidated into a single directory as we were starting to get a bunch.
 
 ## Bug fixes
