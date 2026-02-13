@@ -2,7 +2,7 @@
 
 **General goals**: improve the validation and run the delay calibration on Tom and Benite's data to see how they perform, general improvements to the workflow
 
-## SOlution validation for automatic delay calibrator selection
+## Solution validation for automatic delay calibrator selection
 **Relevant ticket(s):** [PILOT|I90](https://github.com/LOFAR-VLBI/pilot/pull/90)
 
 **Relevant PR(s):** [PILOT|PR90](https://github.com/LOFAR-VLBI/pilot/pull/90)
