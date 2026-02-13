@@ -1,4 +1,4 @@
-**Implement delaycal step for LBA**
+## Implement delaycal step for LBA
 
 Aim: implement steps for delay calibration in the cwl pipeline for LBA data
 
@@ -17,7 +17,7 @@ Next steps:
 with the aim to complete the implementation in <= 1 yr to be ready for commissioning observations
 * test and debug the pipeline 
 
-**Update GNSS pre-correction**
+## Update GNSS pre-correction
 
 Aims:
 - Properly implement GNSS pre-correction to LiLF
