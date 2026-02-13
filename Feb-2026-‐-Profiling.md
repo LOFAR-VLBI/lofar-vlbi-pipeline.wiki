@@ -6,6 +6,20 @@ All of us have been using Frits' FLoCs runners (https://github.com/FLOCSoft/floc
 
 ## LINC Calibrator
 
+Command run:
+`flocs-run linc calibrator --runner toil --record-toil-stats --slurm-account hajduk --mspath /users/scratch1/hajduk/Data/LC20_037/Run2/Std2/`
+
+Output of `plot_toil_heatmap.py`:
+
+<p align="center">
+<img width="600" height="450" alt="cpu_vs_ram_heatmap_stat" src="https://github.com/user-attachments/assets/709378d3-c712-4cdd-badc-87a1f25deb3d" />
+</p>
+
+Output of `parse_toil_stats.py`:
+[stats_summary.txt](https://github.com/user-attachments/files/25290186/stats_summary.txt)
+
+Output of `proc_toil_stats.py`:
+[stats_proc.txt](https://github.com/user-attachments/files/25290206/stats_proc.txt)
 
 ## LINC Target
 
