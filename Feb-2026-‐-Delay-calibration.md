@@ -13,6 +13,12 @@ The pipeline has functionality automatically select the best candidate(s) based 
 
 **Relevant PR(s)**: [PILOT|PR93](https://github.com/LOFAR-VLBI/pilot/pull/93)
 
+General improvements to running the delay calibration workflow and adding functionality:
+
+1. Pipeline will generate the input catalogues if not specified (triggered by the delay calibrato catalogue not being given).
+2. Source lists are vetted more strictly during skymodel generation to prevent spurious crashes if this produces no models.
+3. Workflow has been cleaned up and streamlined and phasediff calculation and selection made more coherent between DI and DD.
+
 The Pipeline can validate calibration solutions <insert link to other busyweek>, but could fail in scenarios that looked acceptable to the eye. For example, these phase solutions were rejected with a score that would imply terrible, unusable quality:
 
 ![alt](https://github-production-user-asset-6210df.s3.amazonaws.com/2464769/548908432-9d4e7420-6ef3-4363-b6e7-c052153fde07.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20260213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260213T121024Z&X-Amz-Expires=300&X-Amz-Signature=3447b7f53edf76879964bec0868cda469d165472442119343201c51458cac140&X-Amz-SignedHeaders=host)
@@ -25,6 +31,6 @@ The french station was also erronously labeled as low quality at certain times. 
 |![alt](https://github.com/user-attachments/assets/b452d821-2deb-4c2c-b5fc-ef55863e8b36)|![alt](https://github.com/user-attachments/assets/cee5e96c-a52c-4381-a314-3308b5ac7f37)|
 
 ## General workflow
-**Relevant issue(s)**: [PILOT|I66](https://github.com/LOFAR-VLBI/pilot/issues/66), [PILOT|I69](https://github.com/LOFAR-VLBI/pilot/issues/69), [PILOT|I71](https://github.com/LOFAR-VLBI/pilot/issues/71), [PILOT|I77](https://github.com/LOFAR-VLBI/pilot/issues/77), [PILOT|I86](https://github.com/LOFAR-VLBI/pilot/issues/86)
+**Relevant issue(s)**: [PILOT|I66](https://github.com/LOFAR-VLBI/pilot/issues/66), [PILOT|I69](https://github.com/LOFAR-VLBI/pilot/issues/69), [PILOT|I71](https://github.com/LOFAR-VLBI/pilot/issues/71), [PILOT|I73](https://github.com/LOFAR-VLBI/pilot/issues/73), [PILOT|I77](https://github.com/LOFAR-VLBI/pilot/issues/77), [PILOT|I86](https://github.com/LOFAR-VLBI/pilot/issues/86)
 
-**Relevant PR(s)**: [PILOT|PR70](https://github.com/LOFAR-VLBI/pilot/pull/70), [PILOT|PR76](https://github.com/LOFAR-VLBI/pilot/pull/76), [PILOT|PR72](https://github.com/LOFAR-VLBI/pilot/pull/72), [PILOT|PR81](https://github.com/LOFAR-VLBI/pilot/pull/81), [PILOT|PR87](https://github.com/LOFAR-VLBI/pilot/pull/87)
+**Relevant PR(s)**: [PILOT|PR70](https://github.com/LOFAR-VLBI/pilot/pull/70), [PILOT|PR76](https://github.com/LOFAR-VLBI/pilot/pull/76), [PILOT|PR91](https://github.com/LOFAR-VLBI/pilot/pull/91), [PILOT|PR72](https://github.com/LOFAR-VLBI/pilot/pull/72), [PILOT|PR81](https://github.com/LOFAR-VLBI/pilot/pull/81), [PILOT|PR87](https://github.com/LOFAR-VLBI/pilot/pull/87)
