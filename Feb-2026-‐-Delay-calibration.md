@@ -1,6 +1,6 @@
 **Group members**: Tom Higginson, Jurjen de Jong, Frits Sweijen, Bénite Tantely
+**General goals**: improve the validation and run the delay calibration on Tom and Benite's data to see how they perform.
 
-# Feature updates
 ## Automatic delay calibration selection
 **Relevant ticket(s):** [PILOT|I90](https://github.com/LOFAR-VLBI/pilot/pull/90)
 
@@ -44,3 +44,6 @@ General improvements to the code and functionality have been made:
 3. Phasediff calculation and selection has been made more consistent between DI and DD.
 4. Input data is no longer modified when doing a LoTSS subtract. This means the full unaveraged data is now copied once, but is much safer in the grand scheme of processing.
 5. Configuration files consolidated into a single directory as we were starting to get a bunch.
+
+## Bug fixes
+Benite's running uncovered a subtle bug in facetselfcal related to the recent Sisco updates. This has now been fixed [lofar_facet_selfcal|PR339](https://github.com/rvweeren/lofar_facet_selfcal/pull/339).
