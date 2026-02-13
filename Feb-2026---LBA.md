@@ -54,5 +54,5 @@ we have deep field data of the ELAIS-N1 field (120 hrs). The dutch array is almo
 
 <img width="700" height="700" alt="Deep field" src="https://github.com/user-attachments/assets/b9838a19-d8b6-401b-82dd-8836fbdad2c1" title="15 arcsec image of ELAIS-N1 at 50 MHz. with rms at the centre of ~400 uJy. The bright source in the bottom left is our in-field calibrator."/>
 
-15 arcsec image of ELAIS-N1 at 50 MHz. with rms at the centre of ~400 uJy. The bright source in the bottom left is our in-field calibrator.
+15 arcsec image of ELAIS-N1 at 50 MHz. with rms at the centre of ~500 uJy. The bright source in the bottom left is our in-field calibrator.
 
