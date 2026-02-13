@@ -16,6 +16,5 @@ If the human wants to, at this point, they can go through the images and manuall
 
 <img width="720" height="630" alt="astrometry" src="https://github.com/user-attachments/assets/98ad02bb-1838-4c2b-a3af-459715d3e29d" />
 
-
-
+Next, a solution for the absolute flux scale needs to be found. We match the flux scale to LoTSS using sources that are compact in both LoTSS-HR and LoTSS. For these sources, there is the best chance that their complete radio emission is recovered by the fitting. Practice shows that many compact sources in LoTSS-HR are actually identified with 2 gaussians by PyBDSF, so we also allow two gaussians within 1 arcsecond to count as "compact", in addition to the trivial case of 1 gaussian with an SCode of "S". We initially only considered LoTSS sources with an SCode of "S" as well, but we find that many brighter LoTSS sources do not get assigned an SCode of "S" due to calibration artefacts around the source. Therefore, following Emmy's Bootes paper, we also consider LoTSS sources with a peak-to-total flux ratio of 0.7 or higher as compact.
 
