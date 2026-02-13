@@ -46,4 +46,4 @@ General improvements to the code and functionality have been made:
 5. Configuration files consolidated into a single directory as we were starting to get a bunch.
 
 ## Bug fixes
-Benite's running uncovered a subtle bug in facetselfcal related to the recent Sisco updates. This has now been fixed [lofar_facet_selfcal|PR339](https://github.com/rvweeren/lofar_facet_selfcal/pull/339).
+Benite's running uncovered a subtle bug in facetselfcal related to the recent Sisco updates. This has now been fixed [lofar_facet_selfcal|PR339](https://github.com/rvweeren/lofar_facet_selfcal/pull/339). The pipeline is now being rerun to compare the pipeline's automatic settings against a manual calibration.
