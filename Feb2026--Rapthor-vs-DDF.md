@@ -17,4 +17,4 @@ David is currently working on the subtraction, using the model images and h5parm
 
 **Next steps:**
 - Comparing DDF vs. Rapthor subtraction
-- Comparing subtraction with a sky model vs. with the FITS model images
+- Deciding if Rapthor will become the new default?
