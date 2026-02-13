@@ -1,6 +1,6 @@
 **Group members**: Tom Higginson, Jurjen de Jong, Frits Sweijen, Bénite Tantely
 
-**General goals**: improve the validation and run the delay calibration on Tom and Benite's data to see how they perform.
+**General goals**: improve the validation and run the delay calibration on Tom and Benite's data to see how they perform, general improvements to the workflow
 
 ## Automatic delay calibration selection
 **Relevant ticket(s):** [PILOT|I90](https://github.com/LOFAR-VLBI/pilot/pull/90)
