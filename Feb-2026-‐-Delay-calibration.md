@@ -23,3 +23,8 @@ The french station was also erronously labeled as low quality at certain times. 
 |-|-|
 |![alt](https://github.com/user-attachments/assets/67a9210d-3298-4d92-b69d-eb9420c39cff)|![alt](https://github.com/user-attachments/assets/f66d12ff-3c2a-46d1-903d-802f079d4b26)|
 |![alt](https://github.com/user-attachments/assets/b452d821-2deb-4c2c-b5fc-ef55863e8b36)|![alt](https://github.com/user-attachments/assets/cee5e96c-a52c-4381-a314-3308b5ac7f37)|
+
+## General workflow
+**Relevant issue(s)**: [PILOT|I66](https://github.com/LOFAR-VLBI/pilot/issues/66), [PILOT|I69](https://github.com/LOFAR-VLBI/pilot/issues/69), [PILOT|I71](https://github.com/LOFAR-VLBI/pilot/issues/71), [PILOT|I77](https://github.com/LOFAR-VLBI/pilot/issues/77), [PILOT|I86](https://github.com/LOFAR-VLBI/pilot/issues/86)
+
+**Relevant PR(s)**: [PILOT|PR70](https://github.com/LOFAR-VLBI/pilot/pull/70), [PILOT|PR76](https://github.com/LOFAR-VLBI/pilot/pull/76), [PILOT|PR72](https://github.com/LOFAR-VLBI/pilot/pull/72), [PILOT|PR81](https://github.com/LOFAR-VLBI/pilot/pull/81), [PILOT|PR87](https://github.com/LOFAR-VLBI/pilot/pull/87)
