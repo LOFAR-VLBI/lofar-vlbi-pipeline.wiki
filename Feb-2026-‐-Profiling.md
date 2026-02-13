@@ -39,6 +39,9 @@ Output of `plot_toil_heatmap.py`:
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/5e872ae5-f607-464f-9377-3d81f0bc12f5" />
 </p>
 
+Output of `parse_toil_stats.py`:
+[stats_summary-VLBI_delay_calibration-no_subtract.txt](https://github.com/user-attachments/files/25292799/stats_summary-VLBI_delay_calibration-no_subtract.txt)
+
 Output of `proc_toil_stats.py`:
 [stats-VLBI_delay_calibration-no_subtract.txt](https://github.com/user-attachments/files/25266540/stats-VLBI_delay_calibration-no_subtract.txt)
 
