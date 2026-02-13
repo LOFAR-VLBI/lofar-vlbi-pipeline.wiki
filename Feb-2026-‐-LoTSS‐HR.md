@@ -20,4 +20,15 @@ Next, a solution for the absolute flux scale needs to be found. We match the flu
 
 <img width="720" height="630" alt="flux_scale" src="https://github.com/user-attachments/assets/7275a7ca-6449-4ab7-8385-5e082bbd0463" />
 
+## Automated processing
+
+We have scripts for doing large-batch automated processing of fields for, e.g., a survey. These are written in python and meant to be run continuously in screen (or similar) on the login node of a cluster, and they handle everything from staging data through uploading final data products to a common surveys location. The scripts are a little outdated, and this week we wanted to make the following major changes:
+
+* Use the new Stager API from ASTRON - including use of macaroons for downloading
+* Use flocs-run instead of dedicated slurm scripts
+
+The updates for this are super boring as it is just a lot of book-keeping kind of updates to code. Suffice to say, these changes have been implemented, along with changing the way threading is done. This has been updated on the change-to-flocs branch of the lotss-hba-survey repository in the LOFAR-VLBI organisation.
+
+What remains to do is test everything, which requires processing a field from staging to finish. Usually this catches any final bugs in book-keeping. A known task still to do is to update the check_field function which looks at log files to see if a workflow has finished running, but for this we need to know what the log files will look like. 
+
 
