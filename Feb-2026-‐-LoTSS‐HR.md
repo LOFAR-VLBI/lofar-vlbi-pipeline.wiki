@@ -20,6 +20,11 @@ Next, a solution for the absolute flux scale needs to be found. We match the flu
 
 <img width="720" height="630" alt="flux_scale" src="https://github.com/user-attachments/assets/7275a7ca-6449-4ab7-8385-5e082bbd0463" />
 
+It was considered whether the low-flux outliers could form a problem for the fit, but their impact seems insignificant, and applying an algorithm to exclude these sources would also come with its own systematics. After the astrometric and flux scale corrections have been determined, these are applied to both the .fits files and the preliminary catalogues. With these corrections applied, a (public) inspection image is made with LoTSS contours to show what is detected in the LoTSS-HR image. Basic information about the source is included in the plot. An example is shown below:
+
+<img width="1779" height="1683" alt="ILTJ123912 68+371340 4" src="https://github.com/user-attachments/assets/549bac9e-4ea3-4b3a-a46a-2d85d8b35ed5" />
+
+
 ## Automated processing
 
 We have scripts for doing large-batch automated processing of fields for, e.g., a survey. These are written in python and meant to be run continuously in screen (or similar) on the login node of a cluster, and they handle everything from staging data through uploading final data products to a common surveys location. The scripts are a little outdated, and this week we wanted to make the following major changes:
