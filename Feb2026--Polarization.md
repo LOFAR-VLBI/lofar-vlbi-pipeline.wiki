@@ -14,7 +14,7 @@ A list of the supported arguments can be obtained with `flocs-run vlbi polarizat
 <img width="1208" height="482" alt="Screenshot 2026-02-13 at 14 50 55" src="https://github.com/user-attachments/assets/c1391a08-38b3-402f-a392-9dc32c00906d" />
 
 ### `wsclean_pol.cwl`
-This steps produces the channel images in different Stokes parameters. By default, `-pol IQUV` is used, to ensure the primary-beam correction within WSClean. Useful parameters for polarization, such as `-join-polarization` and `-squared-channel-joining` are also used. To limit the computational complexity of the imaging, we limited `-multiscale-max-scales 3`. By default, 480 channels are produces as outputs.
+This steps produces the channel images in different Stokes parameters. By default, `-pol IQUV` is used, to ensure the primary-beam correction within WSClean. Useful parameters for polarization, such as `-join-polarization` and `-squared-channel-joining` are also used. To limit the computational complexity of the imaging, we limited `-multiscale-max-scales 3`. By default, 480 channels are produced as outputs.
 
 
 ### `concat_pol.cwl`
