@@ -179,6 +179,6 @@ Below are before-and-after comparisons for each source. **Left images** show the
 ---
 ### Summary
 
-The self-calibration process successfully improved image quality for 6 out of 8 sources, with clearer source morphology and reduced contamination artifacts visible in the calibrated images.
+The self-calibration process successfully improved image quality for 6 out of 8 sources, with better contours and reduced contamination artifacts visible in the calibrated images.
 
 
