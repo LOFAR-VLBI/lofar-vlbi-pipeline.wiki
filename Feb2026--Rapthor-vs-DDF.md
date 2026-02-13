@@ -16,5 +16,5 @@ Rapthor did worse for one of the brightest sources in the field, but at other le
 David is currently working on the subtraction, using the model images and h5parm from Rapthor and using the subtraction method that we implemented last busy week: https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/1arcsec-upsample-subtract
 
 **Next steps:**
-- Comparing DDF vs. Rapthor subtraction
-- Deciding if DDF or Rapthor will be the default 6" pipeline
+- Comparing DDF vs. Rapthor subtraction.
+- Deciding if DDF or Rapthor will be the default 6" pipeline for source subtraction and initial calibration solutions.
