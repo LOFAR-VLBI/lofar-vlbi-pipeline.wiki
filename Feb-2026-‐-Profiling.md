@@ -12,7 +12,7 @@ All of us have been using Frits' FLoCs runners (https://github.com/FLOCSoft/floc
 
 ## Pilot (VLBI) Delay Calibration
 
-### Simple delay calibration run - no subtract, multiple 64-core nodes on LOFAR-UK cluster (Jonny)
+### Simple delay calibration run - no subtract, full dataset, multiple 64-core nodes on LOFAR-UK cluster (Jonny)
 
 Command run:
 `flocs-run vlbi delay-calibration --runner toil --scheduler slurm --slurm-time 24:00:00 --slurm-queue core64 --slurm-account car --record-toil-stats --ms_suffix dp3concat --delay-calibrator delay_calibrators.csv LINC_target_L662484_2026_02_08-03_03_36/results_LINC_target/results`
