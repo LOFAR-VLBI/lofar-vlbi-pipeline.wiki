@@ -12,5 +12,10 @@ The cataloguing is intended to take the image output from the self-calibration a
 
 First of all, the self-cal output needs to be evaluated to find the best (most reliable) fits image. All of the self-cal images are loaded (both original runs and optionally the re-run with DD-solutions applied), and the dynamic range and rms noise level is obtained for these images. If the dynamic range is below an acceptable threshold (currently set at 20), the selection automatically grabs the first image of the DD-applied run. Else, a score is calculated based on the rms, dynamic range and "negative" dynamic range with respect to the maxima of these metrics. This provides a score that ranges from 0 (worst) to 3 (best possible). The highest score is selected as the image to publish. At this point, inspection images are created in combination with contours from LoTSS for quality control, and a catalogue is written with the selected images per target.
 
-If the human wants to, at this point, they can go through the images and manually set a flag in the aforementioned catalogue to indicate that this image suffers substantial problems. Alternatively, the cataloguing can skip ahead to the next phase. 
+If the human wants to, at this point, they can go through the images and manually set a flag in the aforementioned catalogue to indicate that this image suffers substantial problems. Alternatively, the cataloguing can skip ahead to the next phase. In this next phase, a lot needs to happen. First, PyBDSF is run on the selected image to produce a source and gaussian catalogue per postage stamp. Second, we need solutions for the astrometry and the flux scale. The astrometry is fixed by querying the GAIA quasar catalogue per postage stamp within 20 arcseconds of the center of the image and matching that to the brightest (peak) radio component in the image. A weighted average by S/N is used to find the best-fitting astrometric offset between the LoTSS-HR field and the GAIA quasars. Outliers are identified and excluded from this fit. An example is shown below of this astrometric fit on the test field P190+37:
+
+<img width="2400" height="2100" alt="astrometry" src="https://github.com/user-attachments/assets/98ad02bb-1838-4c2b-a3af-459715d3e29d" />
+
+
+
 
