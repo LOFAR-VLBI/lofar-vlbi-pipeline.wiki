@@ -8,3 +8,8 @@ The most complicated part was to understood how cwl language works.
 
 
 **Update GNSS pre-correction**
+
+Aims:
+- Properly implement GNSS pre-correction to LiLF
+- Test accuracy of new ionospheric modelling in Spinifex on cal and target fields
+
