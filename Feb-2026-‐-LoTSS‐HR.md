@@ -45,3 +45,8 @@ The updates for this are super boring as it is just a lot of book-keeping kind o
 What remains to do is test everything, which requires processing a field from staging to finish. Usually this catches any final bugs in book-keeping. A known task still to do is to update the check_field function which looks at log files to see if a workflow has finished running, but for this we need to know what the log files will look like. 
 
 
+<img width="1473" height="1418" alt="ILTJ132626 48+314759 6_HR_LR_DESI" src="https://github.com/user-attachments/assets/fa21ad4a-d947-4538-a3f8-2382e3690d8b" />
+<img width="1473" height="1418" alt="ILTJ132626 48+314759 6_HR_LR_DESI" src="https://github.com/user-attachments/assets/53876324-af9c-4512-b5fb-49fb2273dfd7" />
+<img width="1473" height="1452" alt="ILTJ132626 48+314759 6" src="https://github.com/user-attachments/assets/78610c58-dbb1-4f54-9988-0736a2f35c71" />
+
+
