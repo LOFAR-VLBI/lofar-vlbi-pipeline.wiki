@@ -4,6 +4,8 @@ Here you will find information on how to run workflows to produce high-resolutio
 
 We **_strongly_** recommend that you read all of the documentation before starting. 
 
+This wiki is run and maintained by the LOFAR-VLBI working group. We are an active group of people with the common goal of processing LOFAR data to produce sub-arcsecond resolution images. The group holds regular telecons every two weeks and hosts busy weeks twice per year (one in person and one online). It is a welcoming group particularly for early career researchers and a great way to learn about processing LOFAR data at high resolution. We also have a Slack workspace for informal discussions or troubleshooting. The working group is also responsible for the high-resolution aspect of the LOFAR Two-metre Sky Survey. If you are interested in joining, please let the current chair know - Leah Morabito (leah.k.morabito) @ (durham.ac.uk)
+
 ## Start here (required reading): [Pipeline philosophy](Pipeline-philosophy)
 
 ## Before you begin: things to keep in mind
