@@ -23,3 +23,11 @@ Aims:
 - Properly implement GNSS pre-correction to LiLF
 - Test accuracy of new ionospheric modelling in Spinifex on cal and target fields
 
+**Update GNSS pre-correction**
+
+Aims:
+- Properly implement GNSS pre-correction to LiLF
+- Test accuracy of new ionospheric modelling in Spinifex on cal and target fields
+
+The pre-correction strategy is now implemented into LiLF for both the target and calibrator field. At the start of the calibrator pipeline, TEC (obtained from GPS data and modelled by Spinifex) scalar-phase is corrected for.  All calibration solutions are found on top of this. 
+For the target, we transfer solutions to the target field. Since these solutions are on top of TEC pre corrections, we have to, in theory, apply the calibrator GPS TEC and the *difference* between the calibrator field TEC and target field TEC. This is equivalent to only applying the target field GPS TEC.  
