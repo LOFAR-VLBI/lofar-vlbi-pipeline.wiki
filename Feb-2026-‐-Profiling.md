@@ -1,8 +1,8 @@
-**Group members: Jonny, Gabriella, Marcin, Sagar (+Frits)**
+**Group members: Jonny, Gabriella, Marcin, Sagar (+ Frits)**
 
 Our main goal for this Busy Week was to profile the computational requirements of the various different components of the LINC and Pilot pipelines, with a side goal of testing the running of the pipelines and debugging any issues. We ran LINC Calibrator, LINC Target and Pilot (VLBI) Delay Calibration using a variety of computing resources (e.g. single-node, multi-node runs). We have been adding our results to [profiling-results](profiling-results) as we collect the relevant information for our runs.
 
-All of us have been using Frits' FLoCs runners (https://github.com/FLOCSoft/flocs-runners) to run the pipelines with Toil, with the --record-toil-stats option added to ensure that the relevant job information is kept to allow the profiling stats to be produced (some examples of the commands run are included below). 
+All of us have been using Frits' FLoCs runners (https://github.com/FLOCSoft/flocs-runners) to run the pipelines with Toil, with the --record-toil-stats option added to ensure that the relevant job information is kept to allow the profiling stats to be produced (some examples of the commands run are included below). The stats plots and summaries were obtained using the instructions and scripts at https://github.com/LOFAR-VLBI/profiling.
 
 ## LINC Calibrator
 
@@ -11,3 +11,14 @@ All of us have been using Frits' FLoCs runners (https://github.com/FLOCSoft/floc
 
 
 ## Pilot (VLBI) Delay Calibration
+
+### Simple delay calibration run - no subtract, multiple 64-core nodes on LOFAR-UK cluster (Jonny)
+
+Command run:
+`flocs-run vlbi delay-calibration --runner toil --scheduler slurm --slurm-time 24:00:00 --slurm-queue core64 --slurm-account car --record-toil-stats --ms_suffix dp3concat --delay-calibrator delay_calibrators.csv LINC_target_L662484_2026_02_08-03_03_36/results_LINC_target/results`
+
+Output of `plot_toil_heatmap.py`:
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/5e872ae5-f607-464f-9377-3d81f0bc12f5" />
+
+Output of `proc_toil_stats.py`:
+
