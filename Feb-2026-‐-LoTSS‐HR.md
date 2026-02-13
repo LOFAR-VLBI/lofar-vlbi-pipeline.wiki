@@ -22,7 +22,7 @@ Next, a solution for the absolute flux scale needs to be found. We match the flu
 
 It was considered whether the low-flux outliers could form a problem for the fit, but their impact seems insignificant, and applying an algorithm to exclude these sources would also come with its own systematics. After the astrometric and flux scale corrections have been determined, these are applied to both the .fits files and the preliminary catalogues. With these corrections applied, a (public) inspection image is made with LoTSS contours to show what is detected in the LoTSS-HR image. Basic information about the source is included in the plot. An example is shown below:
 
-<img width="1779" height="1683" alt="ILTJ123912 68+371340 4" src="https://github.com/user-attachments/assets/549bac9e-4ea3-4b3a-a46a-2d85d8b35ed5" />
+<img width="720" height="681" alt="ILTJ123912 68+371340 4" src="https://github.com/user-attachments/assets/549bac9e-4ea3-4b3a-a46a-2d85d8b35ed5" />
 
 
 ## Automated processing
