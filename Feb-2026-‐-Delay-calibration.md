@@ -2,14 +2,14 @@
 
 **General goals**: improve the validation and run the delay calibration on Tom and Benite's data to see how they perform, general improvements to the workflow
 
-## Automatic delay calibration selection
+## SOlution validation for automatic delay calibrator selection
 **Relevant ticket(s):** [PILOT|I90](https://github.com/LOFAR-VLBI/pilot/pull/90)
 
 **Relevant PR(s):** [PILOT|PR90](https://github.com/LOFAR-VLBI/pilot/pull/90)
 
-Users provide a list of delay calibrator candidates to the pipeline. These are sorted by a quality metric derived by comparing LBCS and the "phasediff score" and finding a reasonably well correlating parameter space.
+Users provide a list of delay calibrator candidates to the pipeline. These are sorted by a quality metric derived by comparing LBCS and the "phasediff score" and finding a reasonably well correlating parameter space, which was derived [here](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/2024-11-28).
 
-The pipeline has functionality automatically select the best candidate(s) based on the phasediff score by trying all of them, but could not yet validate the solutions. The pipeline will now validate the delay calibration solutions of all of the best calibrator candidates that are requested. For details on the validation itself, [see here](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Validation).
+The pipeline has functionality automatically select the best candidate(s) based on the phasediff score by actually trying all of them, but could not yet validate the resulting calibration solutions. The pipeline will now validate the delay calibration solutions of all of the best calibrator candidates that are requested. For details on the validation itself, [see here](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Validation).
 
 ## Delay calibration validation
 **Relevant issue(s)**: [PILOT|I92](https://github.com/LOFAR-VLBI/pilot/issues/92)
