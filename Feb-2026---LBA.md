@@ -31,6 +31,6 @@ Aims:
 
 The pre-correction strategy is now implemented into LiLF for both the target and calibrator field. At the start of the calibrator pipeline, TEC (obtained from GPS data and modelled by Spinifex) scalar-phase is corrected for.  All calibration solutions are found on top of this. 
 For the target, we transfer solutions to the target field. Since these solutions are on top of TEC pre corrections, we have to, in theory, apply the calibrator GPS TEC and the *difference* between the calibrator field TEC and target field TEC. This is equivalent to only applying the target field GPS TEC.  
-<img width="2250" height="1122" alt="Screenshot 2026-02-13 at 14 00 41" src="https://github.com/user-attachments/assets/233166fc-f64e-494b-8e1f-2a76f85d16b9" />
+<img width="1125" height="611" alt="Screenshot 2026-02-13 at 14 00 41" src="https://github.com/user-attachments/assets/233166fc-f64e-494b-8e1f-2a76f85d16b9" />
 
 
