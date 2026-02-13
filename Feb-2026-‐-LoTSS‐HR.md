@@ -26,6 +26,13 @@ It was considered whether the low-flux outliers could form a problem for the fit
 
 If the source was flagged during inspection, this is indicated with red capital letters in the bottom-right corner. The inspection plot is also used for component association. Several image contain either other LoTSS-HR sources or serendipitous detections. To correctly associate gaussian components with the targeted sources, the LoTSS contours are used to define the region within which gaussian components are considered to belong to the source. The base layer is selected, and of all the contours corresponding to the base layer, the contour that contains the LoTSS coordinate for the source is selected as the reference region. Outside of that, components are considered serendipitous detections. This _usually_ works well enough, though some LoTSS sources are so close together that their contours overlap.
 
+Finally, the catalogues per target are combined into 1) a catalogue containing information per targeted LoTSS-HR source, 2) a gaussian component catalogue with all components associated with the previous catalogue, and 3) a serendipitous catalogue containing all detections that do not correspond to targeted sources.
+
+To-do list:
+- Write out the final catalogues
+- Find and remove duplicates
+- Try to further disentangle nearby sources using higher contours
+
 ## Automated processing
 
 We have scripts for doing large-batch automated processing of fields for, e.g., a survey. These are written in python and meant to be run continuously in screen (or similar) on the login node of a cluster, and they handle everything from staging data through uploading final data products to a common surveys location. The scripts are a little outdated, and this week we wanted to make the following major changes:
