@@ -28,6 +28,8 @@ Output of `proc_toil_stats.py`:
 
 ## Pilot (VLBI) Delay Calibration
 
+Note that both the below runs encountered issues at the validation stage, but were considered as essentially finished.
+
 ### Simple delay calibration run - no subtract, full dataset, multiple 64-core nodes on LOFAR-UK cluster (Jonny)
 
 Command run:
