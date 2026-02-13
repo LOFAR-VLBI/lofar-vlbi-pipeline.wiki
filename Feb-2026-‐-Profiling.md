@@ -18,7 +18,10 @@ Command run:
 `flocs-run vlbi delay-calibration --runner toil --scheduler slurm --slurm-time 24:00:00 --slurm-queue core64 --slurm-account car --record-toil-stats --ms_suffix dp3concat --delay-calibrator delay_calibrators.csv LINC_target_L662484_2026_02_08-03_03_36/results_LINC_target/results`
 
 Output of `plot_toil_heatmap.py`:
+
+<p align="center">
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/5e872ae5-f607-464f-9377-3d81f0bc12f5" />
+</p>
 
 Output of `proc_toil_stats.py`:
-
+[stats-VLBI_delay_calibration-no_subtract.txt](https://github.com/user-attachments/files/25266540/stats-VLBI_delay_calibration-no_subtract.txt)
