@@ -24,6 +24,7 @@ It was considered whether the low-flux outliers could form a problem for the fit
 
 <img width="720" height="681" alt="ILTJ123912 68+371340 4" src="https://github.com/user-attachments/assets/549bac9e-4ea3-4b3a-a46a-2d85d8b35ed5" />
 
+If the source was flagged during inspection, this is indicated with red capital letters in the bottom-right corner. The inspection plot is also used for component association. Several image contain either other LoTSS-HR sources or serendipitous detections. To correctly associate gaussian components with the targeted sources, the LoTSS contours are used to define the region within which gaussian components are considered to belong to the source. The base layer is selected, and of all the contours corresponding to the base layer, the contour that contains the LoTSS coordinate for the source is selected as the reference region. Outside of that, components are considered serendipitous detections. This _usually_ works well enough, though some LoTSS sources are so close together that their contours overlap.
 
 ## Automated processing
 
