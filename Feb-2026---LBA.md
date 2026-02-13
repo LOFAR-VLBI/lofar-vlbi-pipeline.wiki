@@ -50,4 +50,4 @@ For the target, we transfer solutions to the target field. Since these solutions
 ### Continue work on ionospheric modelling
 ### LBA VLBI wide field: Serious test case
 
-we have deep field data of the ELAIS-N1 field (120 hrs). The dutch array is almost finished processing. We are putting everything in place to asses the feasibility of long baseline science for this field. Since the data was taken in 2024, we expect very bad ionospheric conditions. Therefore we choose a bright in-field calibrator: NVSS J161507+554540 (L331142) with flux density of ~2 Jy
+we have deep field data of the ELAIS-N1 field (120 hrs). The dutch array is almost finished processing. We are putting everything in place to asses the feasibility of long baseline science for this field. Since the data was taken in 2024, we expect very bad ionospheric conditions. Therefore we choose a bright in-field calibrator: NVSS J161507+554540 (L331142) with flux density of ~2 Jy at 50 MHz
