@@ -17,7 +17,7 @@ The pipeline has functionality automatically select the best candidate(s) based 
 
 General improvements to running the delay calibration workflow and adding functionality:
 
-1. Pipeline will generate the input catalogues if not specified (triggered by the delay calibrato catalogue not being given).
+1. Pipeline will generate the input catalogues if not specified (triggered by the delay calibration catalogue not being given).
 2. Source lists are vetted more strictly during skymodel generation to prevent spurious crashes if this produces no models.
 3. Workflow has been cleaned up and streamlined and phasediff calculation and selection made more coherent between DI and DD.
 
