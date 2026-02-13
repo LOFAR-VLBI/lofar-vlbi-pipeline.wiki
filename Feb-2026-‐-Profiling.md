@@ -6,7 +6,7 @@ All of us have been using Frits' FLoCs runners (https://github.com/FLOCSoft/floc
 
 ## LINC Calibrator
 
-### Standard LINC calibrator run - (Marcin) - on 40 subbands using one node, tryton plus computer in Centre of Informatics Tricity Academic Supercomputer and networK
+### Standard LINC calibrator run - 40 subbands, one node, tryton plus computer in Centre of Informatics Tricity Academic Supercomputer and networK (Marcin)
 
 Command run:
 `flocs-run linc calibrator --runner toil --record-toil-stats --slurm-account hajduk --mspath /users/scratch1/hajduk/Data/LC20_037/Run2/Std2/`
@@ -38,6 +38,9 @@ Output of `plot_toil_heatmap.py`:
 <p align="center">
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/5e872ae5-f607-464f-9377-3d81f0bc12f5" />
 </p>
+
+Output of `parse_toil_stats.py`:
+[stats_summary-VLBI_delay_calibration-no_subtract.txt](https://github.com/user-attachments/files/25290875/stats_summary-VLBI_delay_calibration-no_subtract.txt)
 
 Output of `proc_toil_stats.py`:
 [stats-VLBI_delay_calibration-no_subtract.txt](https://github.com/user-attachments/files/25266540/stats-VLBI_delay_calibration-no_subtract.txt)
