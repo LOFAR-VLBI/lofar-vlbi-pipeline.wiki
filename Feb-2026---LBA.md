@@ -21,13 +21,7 @@ with the aim to complete the implementation in <= 1 yr to be ready for commissio
 
 ## Update GNSS pre-correction
 
-Aims:
-- Properly implement GNSS pre-correction to LiLF
-- Test accuracy of new ionospheric modelling in Spinifex on cal and target fields
-
-**Update GNSS pre-correction**
-
-Aims:
+### Aims:
 - Properly implement GNSS pre-correction to LiLF
 - Test accuracy of new ionospheric modelling in Spinifex on cal and target fields
 
