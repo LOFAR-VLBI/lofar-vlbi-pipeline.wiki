@@ -9,7 +9,7 @@ Implemented the applycal and phaseup steps, still working on source subtraction 
 
 Successfully ran a WIP version of "process-lilf.cwl", that internally applies the solutions to multiple MS
 
-<img width="1371" height="771" alt="immagine" src="https://github.com/user-attachments/assets/3304b199-93df-4456-957f-c04c10fa23ee" />
+<img width="2250" height="1122" alt="immagine" src="https://github.com/user-attachments/assets/3304b199-93df-4456-957f-c04c10fa23ee" />
 
 
 Next steps: 
