@@ -1,4 +1,5 @@
-![alt](url)**Group members**: Tom Higginson, Jurjen de Jong, Frits Sweijen, Bénite Tantely
+**Group members**: Tom Higginson, Jurjen de Jong, Frits Sweijen, Bénite Tantely
+
 **General goals**: improve the validation and run the delay calibration on Tom and Benite's data to see how they perform.
 
 ## Automatic delay calibration selection
