@@ -14,12 +14,6 @@ Successfully ran a WIP version of "process-lilf.cwl", that internally applies th
 
 <img width="2250" height="700" alt="immagine" src="https://github.com/user-attachments/assets/3304b199-93df-4456-957f-c04c10fa23ee" />
 
-
-Next steps: 
-* continue to work during next busy week(s), 
-with the aim to complete the implementation in <= 1 yr to be ready for commissioning observations
-* test and debug the pipeline 
-
 ## Update GNSS pre-correction
 
 ### Aims:
@@ -46,6 +40,11 @@ For the target, we transfer solutions to the target field. Since these solutions
 
 
 ## Future Plans
+
+### CWL next steps 
+- Continue to work during next busy week(s), 
+with the aim to complete the implementation in <= 1 yr to be ready for commissioning observations
+- Test and debug the pipeline 
 
 ### Continue work on ionospheric modelling
 THe LBA calibration data provides new insights in where the GNSS model fails. THis is not only useful for LBA calibration but will also help all other users of Farday rotation models (specifically for  polarization work )
