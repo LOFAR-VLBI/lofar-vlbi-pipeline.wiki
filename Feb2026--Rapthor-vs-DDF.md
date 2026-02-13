@@ -17,4 +17,4 @@ David is currently working on the subtraction, using the model images and h5parm
 
 **Next steps:**
 - Comparing DDF vs. Rapthor subtraction
-- Deciding if Rapthor will become the new default?
+- Deciding if DDF or Rapthor will be the default 6" pipeline
