@@ -148,6 +148,37 @@ Below are before-and-after comparisons for each source. **Left images** show the
 
 ---
 
+#### Source: ILTJ132155.69+351037.5
+
+<table>
+<tr>
+<td><img width="700" alt="Before self-calibration" src="https://github.com/user-attachments/assets/cf56e521-db41-4110-bb35-0b17e6d3dc3c" /></td>
+<td><img width="700" alt="After self-calibration" src="https://github.com/user-attachments/assets/ae23e2ff-cde7-43d0-9fb6-8ec85dd98dc2" /></td>
+</tr>
+<tr>
+<td align="center"><b>Before</b></td>
+<td align="center"><b>After</b></td>
+</tr>
+</table>
+
+---
+
+#### Source: ILTJ134041.96+300834.8
+
+<table>
+<tr>
+<td><img width="700" alt="Before self-calibration" src="https://github.com/user-attachments/assets/9ddb69b0-10b7-4752-b67d-f9aff1c8a3af" /></td>
+<td><img width="700" alt="After self-calibration" src="https://github.com/user-attachments/assets/e70f24c8-0402-4e86-b8a4-c3db80e0ab78" /></td>
+</tr>
+<tr>
+<td align="center"><b>Before</b></td>
+<td align="center"><b>After</b></td>
+</tr>
+</table>
+
+---
 ### Summary
 
 The self-calibration process successfully improved image quality for 6 out of 8 sources, with clearer source morphology and reduced contamination artifacts visible in the calibrated images.
+
+
