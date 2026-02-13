@@ -7,9 +7,9 @@ We currently subtract sources outside our 2.5 × 2.5 degree field of view using 
 Andre ran Rapthor on a dataset from the Lockman Hole (processed by Frits).
 
 We compare Rapthor (left) and DDF (right) below:
-<img width="2058" height="1017" alt="image" src="https://github.com/user-attachments/assets/bb6bc873-fc61-4c2c-b103-e660ffc67f2d" />
-<img width="2058" height="1017" alt="image" src="https://github.com/user-attachments/assets/9acb40a5-c222-4eec-b9bf-edb7e23bad2c" />
-<img width="2058" height="1017" alt="image" src="https://github.com/user-attachments/assets/f66e9b14-9c81-4be0-af11-fb386f4f4022" />
+<img width="2058" height="500" alt="image" src="https://github.com/user-attachments/assets/bb6bc873-fc61-4c2c-b103-e660ffc67f2d" />
+<img width="2058" height="500" alt="image" src="https://github.com/user-attachments/assets/9acb40a5-c222-4eec-b9bf-edb7e23bad2c" />
+<img width="2058" height="500" alt="image" src="https://github.com/user-attachments/assets/f66e9b14-9c81-4be0-af11-fb386f4f4022" />
 
 Rapthor did worse on one of the brightest sources in the field, but at other less bright sources, Rapthor performs better.
 
