@@ -44,7 +44,9 @@ The updates for this are super boring as it is just a lot of book-keeping kind o
 
 What remains to do is test everything, which requires processing a field from staging to finish. Usually this catches any final bugs in book-keeping. A known task still to do is to update the check_field function which looks at log files to see if a workflow has finished running, but for this we need to know what the log files will look like. 
 
-[text](url)
+**Self-calibration on contaminated sources **
+***
+
 I performed phase-only self-calibration on contaminated LOFAR sources using the facetselfcal.py pipeline within a Singularity container environment. I solved for scalar phase corrections with 2-minute solution intervals, which allowed me to track rapid ionospheric variations while maintaining sufficient signal-to-noise for stable calibration.
 
 To mitigate contamination from extended diffuse emission, I used imaging settings with uniform-like weighting (robust = −1.5) and a uv-cut of 40 kλ, which effectively suppressed large-scale structure and focused
@@ -73,3 +75,4 @@ on compact emission. I applied temporal smoothness constraints to the phase solu
 
 
 
+````
