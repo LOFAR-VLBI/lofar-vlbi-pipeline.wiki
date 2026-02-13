@@ -42,6 +42,9 @@ Output of `plot_toil_heatmap.py`:
 Output of `proc_toil_stats.py`:
 [stats-VLBI_delay_calibration-no_subtract.txt](https://github.com/user-attachments/files/25266540/stats-VLBI_delay_calibration-no_subtract.txt)
 
+### Next steps:
+* Continue to conduct trial runs of the various pipelines and processes involved in LOFAR-VLBI data processing
+* Add collected profiling stats to [profiling-results](profiling-results) as we go
 
 
 
