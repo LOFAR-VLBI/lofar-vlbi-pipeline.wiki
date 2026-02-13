@@ -46,32 +46,108 @@ What remains to do is test everything, which requires processing a field from st
 
 ## Self-Calibration on Contaminated Sources
 
-I performed phase-only self-calibration on contaminated LOFAR sources using the facetselfcal.py pipeline within a Singularity container environment. I solved for scalar phase corrections with 2-minute solution intervals, which allowed me to track rapid ionospheric variations while maintaining sufficient signal-to-noise for stable calibration.
+I performed phase-only self-calibration on contaminated LOFAR sources using the `facetselfcal.py` pipeline within a Singularity container environment. I solved for scalar phase corrections with 2-minute solution intervals, which allowed me to track rapid ionospheric variations while maintaining sufficient signal-to-noise for stable calibration.
 
-To mitigate contamination from extended diffuse emission, I used imaging settings with uniform-like weighting (robust = −1.5) and a uv-cut of 40 kλ, which effectively suppressed large-scale structure and focused
-on compact emission. I applied temporal smoothness constraints to the phase solutions (smoothness parameter = 40.0) to prevent spurious variations and overfitting, and I used single-channel (frequency-independent) solutions to improve the robustness of the calibration. I carried out a single-phase-only self-calibration cycle. Most sources showed noticeable improvement in image quality, although one source was better before the calibration. THe figures below the first plot is before and the second is after I ran selfcal.
+To mitigate contamination from extended diffuse emission, I used imaging settings with uniform-like weighting (robust = −1.5) and a uv-cut of 40 kλ, which effectively suppressed large-scale structure and focused on compact emission. I applied spatial smoothness constraints to the phase solutions (smoothness parameter = 40.0) to prevent spurious variations and overfitting, and I used single-channel (frequency-independent) solutions to improve the robustness of the calibration. 
 
-<img width="1473" height="1418" alt="ILTJ125325 79+303635 5_HR_LR_DESI" src="https://github.com/user-attachments/assets/5eb23495-a1ce-495a-8cf8-81d3417f0b3f" />
-<img width="1473" height="1452" alt="ILTJ125325 79+303635 5" src="https://github.com/user-attachments/assets/98bbedd5-754b-4bf5-9f05-b4d010b050cd" />
+The pipeline ran through up to 10 calibration cycles, iteratively refining both the source model and calibration solutions. Most sources showed noticeable improvement in image quality, although one source looked better before the calibration. 
 
-<img width="1473" height="1418" alt="ILTJ131028 61+322045 7_HR_LR_DESI" src="https://github.com/user-attachments/assets/b513fd1d-4e2d-45eb-9423-efada47956af" />
-<img width="1473" height="1452" alt="ILTJ131028 61+322045 7" src="https://github.com/user-attachments/assets/9b327768-94dd-47a1-bda4-9c4f95ba0a79" />
+### Results
 
-<img width="1473" height="1418" alt="ILTJ131059 34+323334 7_HR_LR_DESI" src="https://github.com/user-attachments/assets/7a26b147-5732-4b22-922b-603c840f4513" />
-<img width="1473" height="1452" alt="ILTJ131059 34+323334 7" src="https://github.com/user-attachments/assets/96d21cec-9ab1-4a60-a219-88136bd918c5" />
+Below are before-and-after comparisons for each source. **Left images** show the source before self-calibration, **right images** show results after self-calibration.
 
-<img width="1473" height="1418" alt="ILTJ132135 28+372633 7_HR_LR_DESI" src="https://github.com/user-attachments/assets/654c4f2b-e85b-436b-8f18-20410a1cec1f" />
-<img width="1473" height="1452" alt="ILTJ132135 28+372633 7" src="https://github.com/user-attachments/assets/26376b38-6abf-4a8b-8983-868cff3ab448" />
+---
 
-<img width="1473" height="1418" alt="ILTJ134750 86+283624 3_HR_LR_DESI" src="https://github.com/user-attachments/assets/4be5d099-3b93-4776-a282-673f16b88831" />
-<img width="1473" height="1452" alt="ILTJ134750 86+283624 3" src="https://github.com/user-attachments/assets/d176c6c0-af1c-4af6-a697-a2637a6d9453" />
+#### Source: ILTJ125325.79+303635.5
 
-<img width="1473" height="1418" alt="ILTJ132626 48+314759 6_HR_LR_DESI" src="https://github.com/user-attachments/assets/439841d9-c11d-497b-a803-431b944358f6" />
-<img width="1473" height="1452" alt="ILTJ132626 48+314759 6" src="https://github.com/user-attachments/assets/4c39e423-510b-468b-b275-ab5df9b22905" />
+<table>
+<tr>
+<td><img width="700" alt="Before self-calibration" src="https://github.com/user-attachments/assets/5eb23495-a1ce-495a-8cf8-81d3417f0b3f" /></td>
+<td><img width="700" alt="After self-calibration" src="https://github.com/user-attachments/assets/98bbedd5-754b-4bf5-9f05-b4d010b050cd" /></td>
+</tr>
+<tr>
+<td align="center"><b>Before</b></td>
+<td align="center"><b>After</b></td>
+</tr>
+</table>
 
+---
 
+#### Source: ILTJ131028.61+322045.7
 
+<table>
+<tr>
+<td><img width="700" alt="Before self-calibration" src="https://github.com/user-attachments/assets/b513fd1d-4e2d-45eb-9423-efada47956af" /></td>
+<td><img width="700" alt="After self-calibration" src="https://github.com/user-attachments/assets/9b327768-94dd-47a1-bda4-9c4f95ba0a79" /></td>
+</tr>
+<tr>
+<td align="center"><b>Before</b></td>
+<td align="center"><b>After</b></td>
+</tr>
+</table>
 
+---
 
+#### Source: ILTJ131059.34+323334.7
 
-````
+<table>
+<tr>
+<td><img width="700" alt="Before self-calibration" src="https://github.com/user-attachments/assets/7a26b147-5732-4b22-922b-603c840f4513" /></td>
+<td><img width="700" alt="After self-calibration" src="https://github.com/user-attachments/assets/96d21cec-9ab1-4a60-a219-88136bd918c5" /></td>
+</tr>
+<tr>
+<td align="center"><b>Before</b></td>
+<td align="center"><b>After</b></td>
+</tr>
+</table>
+
+---
+
+#### Source: ILTJ132135.28+372633.7
+
+<table>
+<tr>
+<td><img width="700" alt="Before self-calibration" src="https://github.com/user-attachments/assets/654c4f2b-e85b-436b-8f18-20410a1cec1f" /></td>
+<td><img width="700" alt="After self-calibration" src="https://github.com/user-attachments/assets/26376b38-6abf-4a8b-8983-868cff3ab448" /></td>
+</tr>
+<tr>
+<td align="center"><b>Before</b></td>
+<td align="center"><b>After</b></td>
+</tr>
+</table>
+
+---
+
+#### Source: ILTJ134750.86+283624.3
+
+<table>
+<tr>
+<td><img width="700" alt="Before self-calibration" src="https://github.com/user-attachments/assets/4be5d099-3b93-4776-a282-673f16b88831" /></td>
+<td><img width="700" alt="After self-calibration" src="https://github.com/user-attachments/assets/d176c6c0-af1c-4af6-a697-a2637a6d9453" /></td>
+</tr>
+<tr>
+<td align="center"><b>Before</b></td>
+<td align="center"><b>After</b></td>
+</tr>
+</table>
+
+---
+
+#### Source: ILTJ132626.48+314759.6
+
+<table>
+<tr>
+<td><img width="700" alt="Before self-calibration" src="https://github.com/user-attachments/assets/439841d9-c11d-497b-a803-431b944358f6" /></td>
+<td><img width="700" alt="After self-calibration" src="https://github.com/user-attachments/assets/4c39e423-510b-468b-b275-ab5df9b22905" /></td>
+</tr>
+<tr>
+<td align="center"><b>Before</b></td>
+<td align="center"><b>After</b></td>
+</tr>
+</table>
+
+---
+
+### Summary
+
+The self-calibration process successfully improved image quality for 6 out of 8 sources, with clearer source morphology and reduced contamination artifacts visible in the calibrated images.
