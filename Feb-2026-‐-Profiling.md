@@ -6,7 +6,7 @@ All of us have been using Frits' FLoCs runners (https://github.com/FLOCSoft/floc
 
 ## LINC Calibrator
 
-### Standard LINC calibrator run - 40 subbands, one 48-core node, tryton plus computer in Centre of Informatics Tricity Academic Supercomputer and networK (Marcin)
+### Standard LINC calibrator run -  (Marcin)
 
 Command run:
 `flocs-run linc calibrator --runner toil --record-toil-stats --slurm-account hajduk --mspath /users/scratch1/hajduk/Data/LC20_037/Run2/Std2/`
@@ -39,12 +39,24 @@ Output of `plot_toil_heatmap.py`:
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/5e872ae5-f607-464f-9377-3d81f0bc12f5" />
 </p>
 
-Output of `parse_toil_stats.py`:
-[stats_summary-VLBI_delay_calibration-no_subtract.txt](https://github.com/user-attachments/files/25290875/stats_summary-VLBI_delay_calibration-no_subtract.txt)
-
 Output of `proc_toil_stats.py`:
 [stats-VLBI_delay_calibration-no_subtract.txt](https://github.com/user-attachments/files/25266540/stats-VLBI_delay_calibration-no_subtract.txt)
 
 ## Next steps:
 * Continue to conduct trial runs of the various pipelines and processes involved in LOFAR-VLBI data processing
 * Add collected profiling stats to [profiling-results](profiling-results) as we go
+
+
+### Delay calibration run including source subtraction outside box of 1.5 deg; full dataset, on local machine in Bologna with 128 CPU and 500 GB RAM (Gabriella) ###
+
+Command run: `flocs-run vlbi delay-calibration LINC_target_L762475_2025_11_28-22_39_23/results_LINC_target/results --ms-suffix dp3concat --delay-calibrator=delay_calibrators.csv --runner=toil --scheduler singleMachine --record-toil-stats --image-catalogue=lotss_catalogue.csv --ddf-solsdir=./DDF/SOLSDIR/ --ddf-rundir=./DDF/ --do-subtraction --box-size=1.5 --subtract-chunk-hours=0.3 --max-dp3-threads=32 --rundir ./`
+
+Output of `plot_toil_heatmap.py`: 
+
+<p align="center">
+<img width="600" height="600" alt="cpu_vs_ram_heatmap_stat" src="https://github.com/user-attachments/assets/19a6e91f-e88c-484b-a615-0a841150bf84" />
+</p>
+
+Output of `proc_toil_stats.py`:
+
+[stats_delaycalibration_withsubtraction.txt](https://github.com/user-attachments/files/25290998/stats_delaycalibration_withsubtraction.txt)
