@@ -43,3 +43,11 @@ For the target, we transfer solutions to the target field. Since these solutions
 <img width="440" height="330" alt="Image" src="https://github.com/user-attachments/assets/8a8b6147-27c1-4fe1-ba1a-32b1ea134e70" />
 <img width="440" height="330" alt="Image" src="https://github.com/user-attachments/assets/8d03b858-8b24-4126-99f1-2e163f3e9826" />
 <img width="440" height="330" alt="Image" src="https://github.com/user-attachments/assets/583b93ff-a036-41e9-a9bb-b5db0e02eb68" />
+
+
+## Future Plans
+
+### Continue work on ionospheric modelling
+### LBA VLBI wide field: Serious test case
+
+we have deep field data of the ELAIS-N1 field (120 hrs). The dutch array is almost finished processing. We are putting everything in place to asses the feasibility of long baseline science for this field. Since the data was taken in 2024, we expect very bad ionospheric conditions. 
