@@ -48,5 +48,5 @@ General improvements to the code and functionality have been made:
 ## Bug fixes
 Benite's running uncovered a subtle bug in facetselfcal related to the recent Sisco updates. This has now been fixed [lofar_facet_selfcal|PR339](https://github.com/rvweeren/lofar_facet_selfcal/pull/339). The pipeline is now being rerun to compare the pipeline's automatic settings against a manual calibration.
 
-<img width="2880" height="2160" alt="image_009" src="https://github.com/user-attachments/assets/52774a52-2c67-4f73-8f3a-9138144bce31" />
-<img width="2880" height="2160" alt="image_009" src="https://github.com/user-attachments/assets/e30643e3-6a80-4776-94bf-bc52ce2a49dd" />
+<img width="2880" alt="image_009" src="https://github.com/user-attachments/assets/52774a52-2c67-4f73-8f3a-9138144bce31" />
+<img width="2880" alt="image_009" src="https://github.com/user-attachments/assets/e30643e3-6a80-4776-94bf-bc52ce2a49dd" />
