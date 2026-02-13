@@ -57,6 +57,4 @@ Output of `plot_toil_heatmap.py`:
 <img width="600" height="600" alt="cpu_vs_ram_heatmap_stat" src="https://github.com/user-attachments/assets/19a6e91f-e88c-484b-a615-0a841150bf84" />
 </p>
 
-Output of `proc_toil_stats.py`:
-
-[stats_delaycalibration_withsubtraction.txt](https://github.com/user-attachments/files/25290998/stats_delaycalibration_withsubtraction.txt)
+Output of `proc_toil_stats.py`: [stats_delaycalibration_withsubtraction.txt](https://github.com/user-attachments/files/25290998/stats_delaycalibration_withsubtraction.txt)
