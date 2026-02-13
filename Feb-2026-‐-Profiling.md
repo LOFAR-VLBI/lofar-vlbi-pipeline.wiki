@@ -6,8 +6,7 @@ All of us have been using Frits' FLoCs runners (https://github.com/FLOCSoft/floc
 
 ## LINC Calibrator
 
-### Standard LINC calibrator run - (Marcin) - on 40 subbands using one node, tryton plus computer on Centre of Informatics
-Tricity Academic Supercomputer and networK
+### Standard LINC calibrator run - (Marcin) - on 40 subbands using one node, tryton plus computer in Centre of Informatics Tricity Academic Supercomputer and networK
 
 Command run:
 `flocs-run linc calibrator --runner toil --record-toil-stats --slurm-account hajduk --mspath /users/scratch1/hajduk/Data/LC20_037/Run2/Std2/`
