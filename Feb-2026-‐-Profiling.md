@@ -47,6 +47,10 @@ Output of `proc_toil_stats.py`:
 
 ### Delay calibration run including source subtraction outside box of 1.5 deg; full dataset, on local machine in Bologna with 128 CPU and 500 GB RAM (Gabriella)
 
+* Targeted observations (not using LoTSS pointings)
+* `plot_field.py --continue_no_lotss` ran outside of the pipeline
+* in-field calibrator chosen by the user (not automatically with the pipeline)
+
 Command run: `flocs-run vlbi delay-calibration LINC_target_L762475_2025_11_28-22_39_23/results_LINC_target/results --ms-suffix dp3concat --delay-calibrator=delay_calibrators.csv --runner=toil --scheduler singleMachine --record-toil-stats --image-catalogue=lotss_catalogue.csv --ddf-solsdir=./DDF/SOLSDIR/ --ddf-rundir=./DDF/ --do-subtraction --box-size=1.5 --subtract-chunk-hours=0.3 --max-dp3-threads=32 --rundir ./`
 
 Output of `plot_toil_heatmap.py`: 
