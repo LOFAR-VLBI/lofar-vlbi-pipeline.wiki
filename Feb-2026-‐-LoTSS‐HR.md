@@ -54,7 +54,7 @@ The pipeline ran through up to 10 calibration cycles, iteratively refining both 
 
 ### Results
 
-Below are before-and-after comparisons for each source. **Left images** show the source before self-calibration, **right images** show results after self-calibration.
+Below are before-and-after comparisons for each source. **Left images** show the source before self-calibration; **right images** show results after self-calibration.
 
 ---
 
@@ -179,6 +179,6 @@ Below are before-and-after comparisons for each source. **Left images** show the
 ---
 ### Summary
 
-The self-calibration process successfully improved image quality for 6 out of 8 sources, with better contours and reduced contamination artifacts visible in the calibrated images.
+The self-calibration process successfully improved image quality for 6 out of 8 sources, with better contours and reduced contamination artefacts visible in the calibrated images.
 
 
