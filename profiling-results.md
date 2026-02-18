@@ -47,6 +47,11 @@ Toil separately tracks used core hours and the time that jobs spend waiting, but
 |a5a91f3| UHHPC (64-core) | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 170.480 | 223.505 | 393.985 | 35.07 GB | 12 | L662484 | P210+32 H-ATLAS field, no subtract, no auto delay cal selection, multi-node, full dataset |
 |cd2662b| local machine (128 CPU 500 GB RAM) | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 1432.752 | 776.901 | 2209.653 | 46.97 GB | 12 | L762475 | targeted field, with subtraction, no auto delay cal selection |
 
+### DD-calibration
+| Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
+|-|-|-|-|-|-|-|-|-|-|
+|996f89c| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0-test_znver2_znver2.sif) | 3982.082 | 1000.93 | 1843.81 | 5.4 GB | 8 | L727112 | This run performs selection and validation |
+
 ### facet subtraction
 | Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
 |-|-|-|-|-|-|-|-|-|-|
