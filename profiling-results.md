@@ -50,7 +50,7 @@ Toil separately tracks used core hours and the time that jobs spend waiting, but
 ### DD-calibration
 | Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
 |-|-|-|-|-|-|-|-|-|-|
-|996f89c| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0-test_znver2_znver2.sif) | 3982.082 | 1000.93 | 1843.81 | 5.4 GB | 8 | L727112 | This run performs selection and validation |
+|996f89c| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0-test_znver2_znver2.sif) | 2844.74 | 1000.93 | 1843.81 | 5.4 GB | 8 | L727112 | This run performs selection and validation |
 
 ### facet subtraction
 | Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
