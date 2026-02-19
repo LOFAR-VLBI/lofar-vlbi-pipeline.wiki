@@ -27,6 +27,7 @@ Toil separately tracks used core hours and the time that jobs spend waiting, but
 |-|-|-|-|-|-|-|-|-|-|
 |b435632| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 233.936 | 1032.378 | 1266.314 | 74.11 GB | 10 | L337626 | 24kHz/2s data; directioniterative solver used. See [LINC issue 84](https://git.astron.nl/RD/LINC/-/issues/84). |
 |f4d9e23| UHHPC (96-core) | [FLOCS 6.1.0 zen2 ('test')](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0-test_znver2_znver2.sif) | 681.086 | 2246.955 | 2928.040 | 52.01 GB | 10 | L662488 | P210+32 H-ATLAS field, multi-node, full dataset. Individual node issue caused unusually long wait. |
+|f4d9e23| UHHPC (64-core) | [FLOCS 6.1.0 zen2 ('test')](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0-test_znver2_znver2.sif) | 1049.578 | 1323.678 | 2373.255 | 68.33 GB | 10 | L701783 | P192+35 H-ATLAS field, multi-node, full dataset. |
 
 ## DDF-pipeline
 | Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
