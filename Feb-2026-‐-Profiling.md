@@ -27,9 +27,11 @@ Output of `proc_toil_stats.py`:
 
 ### Run with ddf (Gabriella, no stats recorded)
 
+Command run:
 `flocs-run linc target /target/Data/ /calibrators/3C196/Pre-Facet-Calibrator/results/cal_values/cal_solutions.h5 --rundir=/target --selfcal --selfcal-strategy=HBA --output-fullres-data`
 
-DDF run (necessary to subtract the model in the delay calibration; inside `flocs`, about 3 days run): `pipeline.py config.cfg`
+DDF run (necessary to subtract the model in the delay calibration; inside `flocs`, about 3 days run): 
+`pipeline.py config.cfg`
 
 [config.cfg](https://github.com/user-attachments/files/25482874/config.txt)
 [big-mslist.txt](https://github.com/user-attachments/files/25482880/big-mslist.txt)
