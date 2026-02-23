@@ -38,7 +38,6 @@ Pre-DDF run (preferably, not in the same folder as the LINC target, to avoid to 
 
 DDF run (necessary to subtract the model in the delay calibration; inside `flocs`, about 3 days run): 
 `pipeline.py config.cfg`
-
 [config.cfg](https://github.com/user-attachments/files/25482874/config.txt)
 [big-mslist.txt](https://github.com/user-attachments/files/25482880/big-mslist.txt)
 [mslist.txt](https://github.com/user-attachments/files/25482881/mslist.txt)
