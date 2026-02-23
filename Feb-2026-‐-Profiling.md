@@ -28,7 +28,7 @@ Output of `proc_toil_stats.py`:
 ### Run with ddf (Gabriella, no stats recorded)
 
 Command run:
-`flocs-run linc target /target/Data/ /calibrators/3C196/Pre-Facet-Calibrator/results/cal_values/cal_solutions.h5 --rundir=/target --selfcal --selfcal-strategy=HBA --output-fullres-data`
+`flocs-run linc target /target/Data/ /calibrators/3C196/Pre-Facet-Calibrator/results/cal_values/cal_solutions.h5 --rundir=/target --runner=toil --scheduler singleMachine --selfcal --selfcal-strategy=HBA --output-fullres-data`
 
 Pre-DDF run:
 
