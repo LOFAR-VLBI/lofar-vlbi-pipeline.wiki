@@ -30,6 +30,12 @@ Output of `proc_toil_stats.py`:
 Command run:
 `flocs-run linc target /target/Data/ /calibrators/3C196/Pre-Facet-Calibrator/results/cal_values/cal_solutions.h5 --rundir=/target --selfcal --selfcal-strategy=HBA --output-fullres-data`
 
+Pre-DDF run:
+
+    MSs = sorted(glob.glob("target/LINC_target_*/results_LINC_target/results/*pre-cal.ms"))
+    for ms in MSs:
+      os.system("DP3 msin="+ms+" msout="+ms.split("results/")[1]+" msout.storagemanager=dysco msout.uvwcompression=false msout.antennacompression=False steps=[]")
+
 DDF run (necessary to subtract the model in the delay calibration; inside `flocs`, about 3 days run): 
 `pipeline.py config.cfg`
 
