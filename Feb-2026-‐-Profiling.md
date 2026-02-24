@@ -34,7 +34,7 @@ Pre-DDF run (preferably, not in the same folder as the LINC target, to avoid to 
 
     MSs = sorted(glob.glob("target/LINC_target_*/results_LINC_target/results/*pre-cal.ms"))
     for ms in MSs:
-      os.system("DP3 msin="+ms+" msout="+ms.split("results/")[1]+" msout.storagemanager=dysco msout.uvwcompression=false msout.antennacompression=False steps=[]")
+      os.system("DP3 msin="+ms+" msout=. msout.storagemanager=dysco msout.uvwcompression=false msout.antennacompression=False steps=[]")
 
 DDF run (necessary to subtract the model in the delay calibration; inside `flocs`, about 3 days run): 
 `pipeline.py config.cfg`
