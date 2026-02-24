@@ -30,7 +30,7 @@ Output of `proc_toil_stats.py`:
 Command run:
 `flocs-run linc target /target/Data/ /calibrators/3C196/Pre-Facet-Calibrator/results/cal_values/cal_solutions.h5 --rundir=/target --runner=toil --scheduler singleMachine --selfcal --selfcal-strategy=HBA --output-fullres-data`
 
-Pre-DDF run (preferably, not in the same folder as the LINC target, to avoid to overwrite MSes):
+Pre-DDF run:
 
     MSs = sorted(glob.glob("target/LINC_target_*/results_LINC_target/results/*pre-cal.ms"))
     for ms in MSs:
