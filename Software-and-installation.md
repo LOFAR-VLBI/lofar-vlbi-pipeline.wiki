@@ -29,7 +29,7 @@ The recommended way to run the pipeline is with singularity/apptainer. Please se
 You will also need a way to run the CWL workflows, either [cwltool](https://pypi.org/project/cwltool/) or [toil-cwl-runner](https://pypi.org/project/toil-cwl-runner/). They are installable using `pip` but please see their webpages for more information. 
 
 In addition, you will need the following github repostitories:
-* [https://git.astron.nl/RD/VLBI-cwl](https://git.astron.nl/RD/VLBI-cwl)
+* [https://github.com/LOFAR-VLBI/pilot](https://github.com/LOFAR-VLBI/pilot)
 * [https://git.astron.nl/RD/LINC](https://git.astron.nl/RD/LINC)
 * [https://github.com/rvweeren/lofar_facet_selfcal](https://github.com/rvweeren/lofar_facet_selfcal)
 * [https://github.com/jurjen93/lofar_helpers](https://github.com/jurjen93/lofar_helpers)
@@ -42,7 +42,7 @@ We recommend that you install these in a single software directory, to make refe
 cd ${HOME}
 mkdir Software
 cd Software
-git clone https://git.astron.nl/RD/VLBI-cwl
+git clone https://github.com/LOFAR-VLBI/pilot
 git clone https://git.astron.nl/RD/LINC
 git clone https://github.com/rvweeren/lofar_facet_selfcal
 git clone https://github.com/jurjen93/lofar_helpers
