@@ -18,6 +18,7 @@ Toil separately tracks used core hours and the time that jobs spend waiting, but
 | Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
 |-|-|-|-|-|-|-|-|-|-|
 |b435632| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 14.795 | 138.602 | 153.397 | 16.37 GB | 10 | L749280 | directioniterative solver used. See [LINC issue 84](https://git.astron.nl/RD/LINC/-/issues/84). |
+|b435632| Spider | [FLOCS 6.1.1 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.1_znver2_znver2.sif) | 80.38 | 17.60 | 62.78 | 187.5 GB | 32 | L749280 | directioniterative solver; SSD node scratch; cwltool |
 |1ccaf1c| Tryton Plus | [FLOCS 6.0.0 sandybridge](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.0.0_sandybridge_sandybridge.sif) | 2.915 | 12.424 | 15.339 | 3.092 GB |  | L2027565 | NOTE: 40 subbands only |
 
 
