@@ -34,5 +34,5 @@ Telecons happen at 13:30 UK / 14:30 Europe on Zoom, at a cadence of once every t
 
 **Technical Round Table**
 
-**AOB
+**AOB**
 * date of next meeting
