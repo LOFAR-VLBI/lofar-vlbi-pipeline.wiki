@@ -2,6 +2,8 @@ Telecons happen at 13:30 UK / 14:30 Europe on Zoom, at a cadence of once every t
 
 ## Minutes
 
+[2026-04/23](2026-04-23)
+
 [2026-04-09](2026-04-09)
 
 [2026-03-26](2026-03-26)
@@ -34,7 +36,6 @@ Telecons happen at 13:30 UK / 14:30 Europe on Zoom, at a cadence of once every t
 
 **LoTSS reprocessing**
 
-**Technical Round Table**
+**Technical Round Table & AOB**
 
-**AOB**
-* date of next meeting
+**date of next meeting**
