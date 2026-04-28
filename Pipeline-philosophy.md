@@ -33,7 +33,7 @@ __Module 3: pilot: dd-calibration__
 
 This module selects calibrator sources with enough high S/N from the given source_catalogue, based on the phasediff_score threshold, and splits out these directions in smaller datasets with a data resolution of 32 seconds and 390.72 kHz. These directions are then self-calibrated with [facetselfcal](https://github.com/rvweeren/lofar_facet_selfcal). The config files for these self-calibration runs are automatically determined, using the phasediff socres. The final solutions and calibration images are then validated and those that pass the validation are merged together in a multi-directional h5parm. The strategy and rational behind this approach is outlined in [de Jong et al. (2025)](https://arxiv.org/pdf/2508.12115). In case of wide-field imaging: do not adjust the phasediff_score. In case of postage stamp imaging of target sources: it is recommend to put the phasediff_score to 5.0 in case the target source is too low S/N for being a DD-calibrator according to wide-field imaging statistics.
 
-__Module 4A: pilot (WIDE-FIELD MODE): image_intermedaite_resolution__
+__Module 4A: pilot (WIDE-FIELD MODE): image_intermediate_resolution__
 
 This module returns as a final product a wide-field image with a resolution of 1 arcsecond. This resolution allows extra averaging of the UV data, which speeds up imaging by a factor 4 compared to 0.3 arcsecond imaging ([Ye et al. 2025](https://ui.adsabs.harvard.edu/abs/2023arXiv230916560Y/abstract); [de Jong et al. 2024](https://arxiv.org/pdf/2407.13247))
 
