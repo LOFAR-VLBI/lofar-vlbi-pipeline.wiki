@@ -1,6 +1,6 @@
 The pipeline is built in a modular way, where the desired outcome can be achieved by stringing the different modules together. The modules should be interoperable, but this is still in development to ensure the "glue" between modules works every time.
 
-The setup and running of `LINC` and `pilot` modules can be accomplished using the [FLoCS runners](https://github.com/FLOCSoft/flocs-runners/) although the submission scripts may need cluster-specific adjustments. 
+The setup and running of LINC and PILOT modules can be accomplished using the [FLoCS runners](https://github.com/FLOCSoft/flocs-runners/) although the submission scripts may need cluster-specific adjustments. 
 
 Below is a flowchart showing the different modules. These are described individually below with an overview of each module, and links to more detailed descriptions.
 
@@ -8,7 +8,7 @@ Below is a flowchart showing the different modules. These are described individu
 
 __Module 0: Pipeline preparation__
 
-Run the [plot_field.py](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/blob/master/plot_field.py) script using [instructions here](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Plot-Field), which queries online databases for LotSS and LBCS to construct catalogues of sources in the field, and provides an initial graphical representation. The catalogues that this step generates are input for `pilot` to search for calibrators. It will also provide a short summary of the observation parameters, to help the user understand if the data is suitable for `pilot` processing. *It is recommended to run this step before downloading the data to avoid wasting time and resources on an unsuitable dataset!*
+Run the [plot_field.py](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/blob/master/plot_field.py) script using [instructions here](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Plot-Field), which queries online databases for LotSS and LBCS to construct catalogues of sources in the field, and provides an initial graphical representation. The catalogues that this step generates are input for PILOT to search for calibrators. It will also provide a short summary of the observation parameters, to help the user understand if the data is suitable for PILOT processing. *It is recommended to run this step before downloading the data to avoid wasting time and resources on an unsuitable dataset!*
 
 
 __Module 1: LINC__
@@ -25,22 +25,22 @@ __Module 1A: WIDE-FIELD MODE: ddf-pipeline__
 
 This is the direction-dependent processing for the Dutch array. Solutions from this are used to subtract sources outside the field of view of the international stations when performing wide-field high-resolution imaging.  If you are only processing "postage stamp" images of individual targets in the field, this step is not required.
 
-__Module 2: pilot: delay-calibration__
+__Module 2: PILOT: delay-calibration__
 
 If output_fullres_data was not set to true for LINC target, this workflow applies all relevant solutions from the previous modules and performs A-team clipping. It then concatenates subbands into bands of 10 (2 MHz bandwidth) and performs aoflagging. For wide-field imaging (or optionally for postage-stamp imaging), you can use the do_subtraction option to subtract sources outside the 2.5x2.5 degrees field of view with the direction-dependent DDF solutions. This module splits after this, the direction(s) for delay-calibration and performs automated self-calibration with [facetselfcal](https://github.com/rvweeren/lofar_facet_selfcal), where the parameters are generated using phasediff scores (see [de Jong et al. 2024](https://arxiv.org/pdf/2407.13247)) and by counting phase wraps. Finally, solutions are returned and can optionally be applied to the full datasets.
 
-__Module 3: pilot: dd-calibration__
+__Module 3: PILOT: dd-calibration__
 
 This module selects calibrator sources with enough high S/N from the given source_catalogue, based on the phasediff_score threshold, and splits out these directions in smaller datasets with a data resolution of 32 seconds and 390.72 kHz. These directions are then self-calibrated with [facetselfcal](https://github.com/rvweeren/lofar_facet_selfcal). The config files for these self-calibration runs are automatically determined, using the phasediff scores. The final solutions and calibration images are then validated and those that pass the validation are merged together in a multi-directional h5parm. The strategy and rational behind this approach is outlined in [de Jong et al. (2025)](https://arxiv.org/pdf/2508.12115). In case of wide-field imaging: do not adjust the phasediff_score. In case of postage stamp imaging of target sources: it is recommend to put the phasediff_score to 5.0 in case the target source is too low S/N for being a DD-calibrator according to wide-field imaging statistics.
 
-__Module 4A: pilot (WIDE-FIELD MODE): image_intermediate_resolution__
+__Module 4A: PILOT (WIDE-FIELD MODE): image_intermediate_resolution__
 
 This module returns as a final product a wide-field image with a resolution of 1 arcsecond. This resolution allows extra averaging of the UV data, which speeds up imaging by a factor 4 compared to 0.3 arcsecond imaging ([Ye et al. 2025](https://ui.adsabs.harvard.edu/abs/2023arXiv230916560Y/abstract); [de Jong et al. 2024](https://arxiv.org/pdf/2407.13247))
 
-__Module 5A: pilot (WIDE-FIELD MODE): facet_subtract__
+__Module 5A: PILOT (WIDE-FIELD MODE): facet_subtract__
 
 This module splits out each facet in an individual dataset with calibration solutions applied, where each dataset is averaged based on the size of the facet. This helps speeding up the final imaging. The strategy and rational behind the current optimised approach is outlined in [de Jong et al. (2025)](https://arxiv.org/pdf/2508.12115).
 
-__Module 6A: pilot (WIDE-FIELD MODE): facet_imaging__
+__Module 6A: PILOT (WIDE-FIELD MODE): facet_imaging__
 
 This model returns as a final product a wide-field image with a sub-arcsecond resolution. The highest resolution with the current available LOFAR stations is 0.3 arcseconds ([Sweijen et al. 2022](https://ui.adsabs.harvard.edu/abs/2022NatAs...6..350S/abstract). To complement the intermediate resolution, it is also possible to go for a 0.6 arcsecond resolution, which speeds up the the imaging by a factor 2 compared to 0.3 arcsecond imaging.
