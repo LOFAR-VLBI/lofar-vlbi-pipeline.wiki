@@ -24,27 +24,12 @@ A pre-dysco compression dataset will be around 20 TB and you will need about 50 
 
 # Software Requirements
 
-The recommended way to run the pipeline is with singularity/apptainer. Please see the [singularity](singularity) page for more information and what you need to download.
+The recommended way to run the pipeline is with singularity/apptainer. Please see the [singularity](singularity) page for more information and what you need to download. It is strongly recommended to use the latest FLoCS containers, which you can download [here](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/). These contain all the relevant software.
 
-You will also need a way to run the CWL workflows, either [cwltool](https://pypi.org/project/cwltool/) or [toil-cwl-runner](https://pypi.org/project/toil-cwl-runner/). They are installable using `pip` but please see their webpages for more information. 
+You will need a way to run the CWL workflows, either [cwltool](https://pypi.org/project/cwltool/) or [toil-cwl-runner](https://pypi.org/project/toil-cwl-runner/). They are installable using `pip` but please see their webpages for more information. 
 
-In addition, you will need the following github repostitories:
+In addition, you will need the following github repostitories for running LINC and the DDF pipeline before running PILOT:
 * [https://github.com/LOFAR-VLBI/pilot](https://github.com/LOFAR-VLBI/pilot)
 * [https://git.astron.nl/RD/LINC](https://git.astron.nl/RD/LINC)
-* [https://github.com/rvweeren/lofar_facet_selfcal](https://github.com/rvweeren/lofar_facet_selfcal)
-* [https://github.com/jurjen93/lofar_helpers](https://github.com/jurjen93/lofar_helpers)
-* [https://github.com/tikk3r/flocs/](https://github.com/tikk3r/flocs)
 * [https://github.com/mhardcastle/ddf-pipeline](https://github.com/mhardcastle/ddf-pipeline) if using wide-field mode (see the [Pipeline Philosophy](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Pipeline-philosophy))
 
-We recommend that you install these in a single software directory, to make referencing their location easier when using singularity/apptainer. For example, the set of commands below creates a software directory in your home directory and clones the repositories inside it:
-  
-```
-cd ${HOME}
-mkdir Software
-cd Software
-git clone https://github.com/LOFAR-VLBI/pilot
-git clone https://git.astron.nl/RD/LINC
-git clone https://github.com/rvweeren/lofar_facet_selfcal
-git clone https://github.com/jurjen93/lofar_helpers
-git clone https://github.com/tikk3r/flocs
-```
