@@ -15,9 +15,9 @@ __Module 1: LINC__
 
 ***Required** before any pipeline run.*
 
-*Option 1:* Suitable `LINC` solutions exist for the target field, i.e. the international stations were included in the calibrator run. In this case, all you need is the final `cal_solutions.h5` from the target run (which contains the calibrator solutions). Check that the solutions are good before proceeding. 
+*Option 1:* Suitable LINC solutions exist for the target field, i.e. the international stations were included in the calibrator run. In this case, all you need is the final cal_solutions.h5 from the target run (which contains the calibrator solutions). Check that the solutions are good before proceeding. 
 
-*Option 2:* Suitable calibrator / target solutions do not already exist. You need to run `LINC` for the calibrator and the target to generate the final `cal_solutions.h5` from the target run (which contains the calibrator solutions). You can use the output_fullres_data setting in LINC target to return MeasurementSets at the full data resolution with LINC solutions and flagging applied. Do not change any of the other default settings for either the calibrator or target, but please do check that your solutions are good before proceeding.
+*Option 2:* Suitable calibrator / target solutions do not already exist. You need to run LINC for the calibrator and the target to generate the final cal_solutions.h5 from the target run (which contains the calibrator solutions). You can use the output_fullres_data setting in LINC target to return MeasurementSets at the full data resolution with LINC solutions and flagging applied. Do not change any of the other default settings for either the calibrator or target, but please do check that your solutions are good before proceeding.
 
 __Module 1A: WIDE-FIELD MODE: ddf-pipeline__
 
