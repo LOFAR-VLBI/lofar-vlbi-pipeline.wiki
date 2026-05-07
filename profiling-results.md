@@ -58,7 +58,7 @@ Toil separately tracks used core hours and the time that jobs spend waiting, but
 ### facet subtraction
 | Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
 |-|-|-|-|-|-|-|-|-|-|
-|a2edd26| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 2654.72 | 1018.91 | 3673.62 | 119.20 | 8 | L816272 | This dataset was averaged to 2sec, so there was less data |
+|a2edd26| Spider | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 2654.72 | 1018.91 | 3673.62 | 119.20 GB | 8 | L816272 | This dataset was averaged to 2sec, so there was less data |
 |f16d13f| Spider | [FLOCS 6.1.1 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.1_znver2_znver2.sif) | 3179.37 | 4607.34 | 7786.71 | 174.22 GB | 8 | L726710 | EDFN dataset |
 
 
