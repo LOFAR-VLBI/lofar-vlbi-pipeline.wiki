@@ -4,15 +4,10 @@ The pipeline is implemented in the [Common Workflow Language]() (CWL) framework.
 It is designed to run non-interactively on a cluster via submission to a job queue.
 The pipeline has been tested on the following type of computing node:
 
-## Spider
 |CPU|RAM|
 |---|---|
 |AMD EPYC 7702P 64-core | 1TB|
 |AMD EPYC 9754 128-core | 1.5TB|
-
-## LOFAR-UK (UHHPC)
-|CPU|RAM|
-|---|---|
 | Xeons (Gold 6130) 32-core | 192GB |
 | AMD EPYC 7452 64-core | 256GB |
 | AMD EPYC 7452 96-core | 256GB |
