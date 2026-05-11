@@ -85,16 +85,19 @@ NEEDS TO BE UPDATED: EXAMPLE GOOD AND BAD SOLUTIONS FOR LINC-CAL and LINC-TARGET
 
 There are two main workflows: 
 
- - **delay calibration**  which 
-    - applies LINC solutions to target data,
-    - reduces the total dataset,
+ - **delay-calibration**  which 
+    - applies LINC solutions to target data if they were not applied yet during LINC target,
+    - (optionally) subtracts sources outside the 2.5x.2.5 degrees field of view using output from the DDF-pipeline,
     - creates a MeasurementSet with data phase-shifted to a given delay calibrator,
-    - performs the direction independent calibration of the international antenna array based in this phase-shifted data.
+    - performs the direction independent calibration of the international antenna array based in this phase-shifted data,
+    - (optionally) performs validation on the output.
 
- - **split direction**  which
-     - splits MeasurementSet formatted data into various target directions.
-     - applies delay calibrator solutions.
-     - (optionally) performs self-calibration on the target directions.
+ - **dd-calibration**  which
+     - splits MeasurementSet formatted data into various target directions,
+     - applies delay calibrator solutions if they were not applied yet during the delay-calibration workflow,
+     - (optionally) selects the sources with enough S/N for self-calibration,
+     - performs self-calibration on the target directions using automatically generated configuration files,
+     - performs validation on the output data.
 
 
 ## <u>**1. To run the pipeline according to a minimum standard**<u>
