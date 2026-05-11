@@ -2,7 +2,7 @@
 
 The pipeline is implemented in the [Common Workflow Language]() (CWL) framework.
 It is designed to run non-interactively on a cluster via submission to a job queue.
-The pipeline has been tested on the following type of computing node:
+The pipeline has been tested on the following compute node types:
 
 |CPU|RAM|
 |---|---|
