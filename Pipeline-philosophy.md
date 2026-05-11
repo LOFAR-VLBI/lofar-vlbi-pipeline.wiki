@@ -43,4 +43,4 @@ This module splits out each facet in an individual dataset with calibration solu
 
 __Module 6A: PILOT (WIDE-FIELD MODE): facet_imaging__
 
-This model returns as a final product a wide-field image with a sub-arcsecond resolution. The highest resolution with the current available LOFAR stations is 0.3 arcseconds ([Sweijen et al. 2022](https://ui.adsabs.harvard.edu/abs/2022NatAs...6..350S/abstract). To complement the intermediate resolution, it is also possible to go for a 0.6 arcsecond resolution, which speeds up the the imaging by a factor 2 compared to 0.3 arcsecond imaging.
+This model returns as a final product images of the individual facets and a wide-field mosaiced image with a sub-arcsecond resolution. The highest resolution with the current available LOFAR stations is 0.3 arcseconds ([Sweijen et al. 2022](https://ui.adsabs.harvard.edu/abs/2022NatAs...6..350S/abstract). To complement the intermediate resolution, it is also possible to go for a 0.6 arcsecond resolution, which speeds up the the imaging by a factor 2 compared to 0.3 arcsecond imaging.
