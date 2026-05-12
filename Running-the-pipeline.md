@@ -1,8 +1,8 @@
 # Overview
-You will need to run workflows from [LINC](https://git.astron.nl/RD/LINC) and from [LOFAR-VLBI](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline) pipeline. Please assess the quality of the LINC outputs before starting the LOFAR-VLBI pipeline. 
+You will need to run workflows from [LINC](https://git.astron.nl/RD/LINC) and from [PILOT](https://github.com/LOFAR-VLBI/pilot). Please assess the quality of the LINC outputs before starting PILOT. 
 
 ## Running workflows
-We strongly recommend using the runners from [flocs](https://github.com/tikk3r/flocs) to set up and run your workflows. This can be used with both LINC and LOFAR-VLBI workflows. More detailed information about them can be found on the [FLoCs homepage](https://tikk3r.github.io/flocs/), but in short the runners manage the environment, create the required JSON input configuration file and deal with CWL on your behalf.
+We strongly recommend using the runners from [flocs](https://github.com/tikk3r/flocs) to set up and run your workflows. This can be used with both LINC and PILOT workflows. More detailed information about them can be found on the [FLoCs homepage](https://tikk3r.github.io/flocs/), but in short the runners manage the environment, create the required JSON input configuration file and deal with CWL on your behalf.
 
 ### Generating input configurations with FLoCs
 If you are only interested in generating the input JSON file, then `flocs-run` is used, with the addition of `--config-only`. Its input arguments are all the settings that the main CWL workflows of the pipelines take as well, with the addition of a data directory pointing to where the input data is stored. As an example, generating an input JSON for LINC Target would look like this:
@@ -83,14 +83,14 @@ NEEDS TO BE UPDATED: EXAMPLE GOOD AND BAD SOLUTIONS FOR LINC-CAL and LINC-TARGET
 
 ## Running the LOFAR-VLBI pipeline
 
-There are two main workflows: 
+There are two main calibration workflows: 
 
  - **delay-calibration**  which 
     - applies LINC solutions to target data if they were not applied yet during LINC target,
     - (optionally) subtracts sources outside the 2.5x.2.5 degrees field of view using output from the DDF-pipeline,
-    - creates a MeasurementSet with data phase-shifted to a given delay calibrator,
+    - creates an averaged MeasurementSet phase-shifted to a given delay calibrator,
     - performs the direction independent calibration of the international antenna array based in this phase-shifted data,
-    - (optionally) performs validation on the output.
+    - performs validation on the output.
 
  - **dd-calibration**  which
      - splits MeasurementSet formatted data into various target directions,
@@ -99,6 +99,23 @@ There are two main workflows:
      - performs self-calibration on the target directions using automatically generated configuration files,
      - performs validation on the output data.
 
+There are three main wide-field imaging workflows:
+
+ - **image_intermediate_resolution.cwl**  which
+     - applies averaging on the full MeasurementSets for 1.2" imaging,
+     - performs 1.2" wide-field imaging,
+     - performs validation on the output data.
+
+ - **facet_subtract.cwl**  which
+     - predicts all sources from all facets,
+     - splits the MeasurementSets in individual datasets corresponding to each facet,
+     - subtract sources outside each facet,
+     - applies direction-dependent calibration solutions
+
+ - **facet_imaging.cwl**  which
+     - calculates images sizes for each facet,
+     - performs imaging,
+     - and mosaicing
 
 ## <u>**1. To run the pipeline according to a minimum standard**<u>
 
