@@ -28,7 +28,7 @@ This wiki is run and maintained by the LOFAR-VLBI working group. We are an activ
 
 ## I already know how to run LINC in a container using a batch job on a queue
 
-* [Software and installation](Software-and-installation)
+* [Software and installation](Software-and-hardware-requirements)
 * [Running the pipeline](Running-the-pipeline)
 * [Validating the outputs](validating-outputs)
 
