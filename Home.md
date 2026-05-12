@@ -34,7 +34,7 @@ This wiki is run and maintained by the LOFAR-VLBI working group. We are an activ
 
 ## I'm an advanced user or a developer and want more details about the main PILOT CWL workflows
 
-* [delay-calibration.cwl](direction-independent-calibration)
+* [delay-calibration.cwl](Direction‐independent-calibration)
 * [dd-calibration.cwl](direction-dependent-calibration)
 * [image_intermediate_resolution.cwl](image-intermediate-resolution)
 * [facet_subtract.cwl](facet-subtract)
