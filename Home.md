@@ -17,7 +17,7 @@ This wiki is run and maintained by the LOFAR-VLBI working group. We are an activ
 
 ## Help! I've never run a LOFAR pipeline
 
-* [Software and installation](Software-and-installation)
+* [Software and hardware requirements](Software-and-hardware-requirements)
 * [Getting started with singularity/apptainer](singularity)
 * [Running jobs on an interactive session](interactive-run)
 * [Help yourself by using a queue](batch-jobs)
