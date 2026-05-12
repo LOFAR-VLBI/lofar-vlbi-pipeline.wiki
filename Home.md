@@ -32,7 +32,7 @@ This wiki is run and maintained by the LOFAR-VLBI working group. We are an activ
 * [Running the pipeline](Running-the-pipeline)
 * [Validating the outputs](validating-outputs)
 
-## I'm a developer and want more details about the main PILOT workflows
+## I'm an advanced user or a developer and want more details about the main PILOT CWL workflows
 
 * [delay-calibration.cwl](delay-calibration)
 * [dd-calibration.cwl](dd-calibration)
