@@ -49,7 +49,7 @@ For the automated self-calibration, the workflow needs the location of the neura
 
 During validation, sources may be rejected if their images or calibration solutions are of poor quality. Adjusting this value controls the maximum fraction of potential calibrator sources that can be rejected.
 
-### `chunk_size_directions`: ...
+### `chunk_size_directions`: Number of directions for each source splitting chunk
 
 The direction splitting uses the `explode` option in DP3 to process multiple source directions simultaneously. To improve performance, sources are grouped into chunks so that the splitting can run as multiple parallel jobs, making the explode step more efficient. Changing this value, changes the chunk sizes. We recommend a number between 5 and 10 for optimal performance.
 
