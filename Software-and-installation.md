@@ -32,5 +32,5 @@ You will need a way to run the CWL workflows, either [cwltool](https://pypi.org/
 In addition, you will need the following github repostitories for running LINC and the DDF pipeline before running PILOT:
 * [https://github.com/LOFAR-VLBI/pilot](https://github.com/LOFAR-VLBI/pilot)
 * [https://git.astron.nl/RD/LINC](https://git.astron.nl/RD/LINC)
-* [https://github.com/mhardcastle/ddf-pipeline](https://github.com/mhardcastle/ddf-pipeline) if using wide-field mode (see the [Pipeline Philosophy](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Pipeline-philosophy))
+* [https://github.com/mhardcastle/ddf-pipeline](https://github.com/mhardcastle/ddf-pipeline) if performing wide-field imaging (see the [Pipeline Philosophy](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Pipeline-philosophy))
 
