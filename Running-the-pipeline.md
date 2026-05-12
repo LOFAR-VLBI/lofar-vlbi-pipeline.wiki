@@ -81,7 +81,7 @@ It's also important that your target isn't too close to the brightest radio sour
 
 NEEDS TO BE UPDATED: EXAMPLE GOOD AND BAD SOLUTIONS FOR LINC-CAL and LINC-TARGET. INFORMATION FROM FLAGGING LOG. 
 
-## Running the LOFAR-VLBI pipeline
+## Running PILOT
 
 There are two main calibration workflows: 
 
