@@ -32,6 +32,14 @@ This wiki is run and maintained by the LOFAR-VLBI working group. We are an activ
 * [Running the pipeline](Running-the-pipeline)
 * [Validating the outputs](validating-outputs)
 
+## I'm a developer and want more details about the main PILOT workflows
+
+* [delay-calibration.cwl](delay-calibration)
+* [dd-calibration.cwl](dd-calibration)
+* [image_intermediate_resolution.cwl](image-intermediate-resolution)
+* [facet_subtract.cwl](facet-subtract)
+* [facet_imaging.cwl](facet-imaging)
+
 ***
 
 ## Help sections - FAQs
