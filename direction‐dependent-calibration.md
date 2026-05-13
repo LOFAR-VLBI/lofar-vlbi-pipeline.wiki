@@ -26,7 +26,7 @@ If the direction-independent solutions were not yet applied by the delay-calibra
 
 Optionally, one can pre-apply corrections for the Dutch LOFAR stations by providing a multi-directional h5parm containing direction-dependent solutions for the Dutch LOFAR stations. This has proven to provide better results [(see de Jong et al. 2025)](https://ui.adsabs.harvard.edu/abs/2025MNRAS.542.3253D/abstract)
 
-### `phasediff_score`: The phase-difference score
+### `phasediff_score`: The RR-LL phase-difference score
 
 The phasediff_score is the circular standard deviation on the solutions for RR-LL polarisation difference calibration. This is a good estimator for the calibration stability and therefore the S/N of a given calibrator source. See [de Jong et al. 2024](https://ui.adsabs.harvard.edu/abs/2024A%26A...689A..80D/abstract) for more details. This is used for both selection of calibrator sources as well as setting the calibration parameters. 
 
@@ -49,16 +49,16 @@ For the automated self-calibration, the workflow needs the location of the neura
 
 During validation, sources may be rejected if their images or calibration solutions are of poor quality. Adjusting this value controls the maximum fraction of potential calibrator sources that can be rejected.
 
-### `chunk_size_directions`: Number of directions for each source splitting chunk
+### `chunk_size_directions`: Number of directions for each split-directions chunk
 
-The direction splitting uses the `explode` option in DP3 to process multiple source directions simultaneously. To improve performance, sources are grouped into chunks so that the splitting can run as multiple parallel jobs, making the explode step more efficient. Changing this value, changes the chunk sizes. We recommend a number between 5 and 10 for optimal performance.
+The direction splitting with split-directions uses the `explode` option in DP3 to split multiple source directions simultaneously. To improve performance, sources are grouped into chunks so that the splitting can run as multiple parallel jobs, making the split step more efficient and faster. Changing this value, changes the chunk sizes. We recommend a number between 5 and 10 for optimal performance.
 
 ## Workflow Structure
 
 The workflow is divided into several logical stages:
 
 ```text
-Split Direction
+Split Directions
   ↓
 Self-Calibration
   ↓
@@ -67,27 +67,19 @@ Validation
 Store Outputs
 ```
 
-The workflow processes each direction independently, allowing parallel execution across multiple targets.
-
 ---
 
-## Step 1: Split Direction
+## Step 1: Split Directions
 
-The first stage extracts a smaller dataset centred on a specific target direction.
-
-This stage:
-
-- phase-shifts the data to the target position,
-- averages the data over time and frequency to 32 seconds and 48.48 kHz.
-
-The purpose of this step is to isolate a single direction so that calibration can be solved independently for that source.
-The averaging significantly reduces computational cost and improves calibration stability by smearing the signal from other sources in the field of view.
+The first stage extracts smaller datasets centred on all specific target directions, by phase-shifting and averaging over time and frequency to 32 seconds and 48.48 kHz with DP3. Depending on the peak_flux_cut and phasediff_score parameters, sources with enough S/N are being selected. The purpose of this step is to isolate single directions centred on calibrator or target sources, so that calibration can be solved independently on these sources during the next stage. The averaging significantly reduces computational cost and improves calibration stability by smearing the signal from other sources in the field of view.
 
 ## Step 2: Self-Calibration
 
-This is the main stage of the workflow.
+In the next stage, the selected sources are self-calibrated. By providing DD-calibration solutions for the Dutch LOFAR stations, these solutions can be optionally pre-applied before the self-calibration of the international LOFAR stations. The calibration parameters supplied to facetselfcal are determined using the phasediff_score. The self-calibration process is then validated after each iteration using image and calibration solution assessment metrics (see [de Jong et al. 2024](https://ui.adsabs.harvard.edu/abs/2024A%26A...689A..80D/abstract)) together with the neural network provided through model_cache (see [de Jong et al. 2025](https://ui.adsabs.harvard.edu/abs/2025MNRAS.542.3253D/abstract)).
 
 ## Step 3: Validation
+
+Finally, after calibration, a final validation step is performed to reject poorly calibrated sources. This validation is based on assessing both the calibration solutions and the image quality using the methods outlined in [this document](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Validation) from the 2025 Busy Week at ASTRON. The parameter max_rejected_fraction defines the maximum fraction of directions that may be rejected while still allowing the pipeline to complete successfully.
 
 ## Step 4: Store Outputs
 
@@ -95,49 +87,14 @@ The final stage collects all generated products and diagnostics.
 
 This includes:
 
-- calibrated Measurement Sets,
-- h5parm solution tables,
+- The splitted Measurement Sets,
+- h5parm solution tables (including a multi-directional h5parm),
 - FITS images,
+- PNG inspection images,
 - masks,
-- log files,
-- diagnostic plots.
+- CSV with phasediff_scores,
+- CSV with validation scores.
 
 The workflow organises these products in the configured results directory.
 
----
 
-## Outputs
-
-The workflow generates several output products.
-
----
-
-### `final_merged_h5`: 
-
-### `phasediff_score_csv`:
-
-### `validation_csv`:
-
-### `FITS_images`:
-
-### `calibration_solutions`:
-
-### `solution_inspection_images`:
-
-### `selfcal_PNG_images`:
-
-### `msout`:
-
----
-
-## Relationship to Other Workflows
-
-`dd-calibration.cwl` is part of the later stages of the LOFAR-VLBI processing chain.
-
-The workflow depends on outputs from:
-
-- `delay-calibration.cwl`
-
-and its outputs are typically used by:
-
-- ...
