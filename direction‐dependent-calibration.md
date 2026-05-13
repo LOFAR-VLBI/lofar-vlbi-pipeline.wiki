@@ -2,7 +2,7 @@
 
 The workflow [`dd-calibration.cwl`](https://github.com/LOFAR-VLBI/pilot/blob/master/workflows/dd-calibration.cwl) performs the direction-dependent calibration stage of PILOT. It operates on datasets that have already passed through the direction-independent calibration from the delay-calibration workflow.
 
-The workflow splits out directions from target or calibrator sources, followed by iterative self-calibration and imaging of these directions. It generates improved calibration solutions and images that can already be used for science or for final wide-field imaging.
+The workflow splits out directions from target or calibrator sources, followed by iterative self-calibration and imaging of these directions. It generates improved calibration solutions and images that can already be used for science or for wide-field imaging.
 
 ---
 
