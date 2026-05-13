@@ -72,7 +72,7 @@ Store Outputs
 
 ## Step 1: Split Directions
 
-The first stage extracts smaller datasets centred on all specific target directions, by phase-shifting and averaging over time and frequency to 32 seconds and 48.48 kHz with DP3. Depending on the `peak_flux_cut` and `phasediff_score` parameters, sources with enough S/N are being selected. The purpose of this step is to isolate single directions centred on calibrator or target sources, so that calibration can be solved independently on these sources during the next stage. The averaging reduces computational cost significantly and improves calibration stability by smearing the signal from other sources out in the field of view.
+The first stage extracts smaller datasets centred on all potential calibrator or target directions, by phase-shifting and averaging over time and frequency to 32 seconds and 48.48 kHz with DP3. Depending on the `peak_flux_cut` and `phasediff_score` parameters, sources with enough S/N are being selected. The purpose of this step is to isolate single directions centred on calibrator or target sources, so that calibration can be solved independently on these sources during the next stage. The averaging reduces computational cost significantly and improves calibration stability by smearing the signal from other sources out in the field of view.
 
 ## Step 2: Self-Calibration
 
