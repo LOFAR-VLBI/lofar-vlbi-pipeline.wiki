@@ -50,11 +50,11 @@ For the automated self-calibration, the workflow needs the path to the neural ne
 
 #### `max_rejected_fraction`: The maximum fraction of source rejection
 
-During validation, sources may be rejected if their images or calibration solutions are of poor quality. Adjusting this value controls the maximum fraction of potential calibrator sources that can be rejected.
+During validation, sources may be rejected if their images or calibration solutions are of poor quality. Adjusting this value controls the maximum fraction of potential calibrator sources that can be rejected. This means that a value closer to 0.0 makes the validation stricter.
 
 #### `chunk_size_directions`: Number of directions for each split-directions chunk
 
-The direction splitting with split-directions uses DP3 to split multiple source directions simultaneously. To improve performance, sources are grouped into chunks so that the splitting can run as multiple parallel jobs, making the source splitting more efficient and faster. Changing this value, changes the chunk sizes. We recommend a number between 5 and 10 for optimal performance.
+The split-directions workflow uses DP3 to split multiple source directions simultaneously. To improve performance, sources are grouped into chunks so that the splitting can run as multiple parallel jobs, making the source splitting more efficient and faster. Changing this value, changes the chunk sizes. We recommend a number between 5 and 10 for optimal performance.
 
 ## Workflow Structure
 
