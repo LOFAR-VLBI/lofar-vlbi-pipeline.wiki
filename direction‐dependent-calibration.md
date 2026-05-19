@@ -46,7 +46,7 @@ Changing this value changes the peak intensity threshold used to select sources 
 
 #### `model_cache`: Neural network model cache
 
-For the automated self-calibration, the workflow needs the path to the neural network that determines convergence of self-calibration and is used for validation. The neural network is in detailed described in [de Jong et al. 2025](https://ui.adsabs.harvard.edu/abs/2024A%26A...689A..80D/abstract) and can be download with the `download_NN` tool in a FLoCS container, which can be installed by installing [lofar_facet_selfcal](https://github.com/rvweeren/lofar_facet_selfcal).
+For the automated self-calibration, the workflow needs the path to the neural network that determines convergence of self-calibration and is used for validation. The neural network is in detailed described in [de Jong et al. 2025](https://ui.adsabs.harvard.edu/abs/2024A%26A...689A..80D/abstract) and can be download with the `download_NN` tool in a FLoCS container or by installing [lofar_facet_selfcal](https://github.com/rvweeren/lofar_facet_selfcal).
 
 #### `max_rejected_fraction`: The maximum fraction of source rejection
 
