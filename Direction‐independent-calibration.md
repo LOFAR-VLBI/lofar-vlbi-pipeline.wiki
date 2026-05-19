@@ -10,7 +10,7 @@ The workflow handles several optional upstream corrections, (optionally) LINC so
 
 ## Inputs
 
-#### `msin`: Raw MeasurementSets
+#### `msin`: Input MeasurementSets
 
 An array of raw MeasurementSets, one per subband or frequency group, covering the target field. This can be both the 'raw' LTA data or the LINC-VLBI corrected data.
 
