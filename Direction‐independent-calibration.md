@@ -1,6 +1,6 @@
 # `delay-calibration.cwl`
 
-The workflow [`delay-calibration.cwl`](https://github.com/LOFAR-VLBI/pilot/blob/master/workflows/delay-calibration.cwl) performs direction-independent (DI) calibration. It takes raw (LTA) or pre-processed MeasurementSets (by LINC) and produces optionally fully concatenated DI calibrated datasets and DI calibration solutions, ready for the direction-dependent calibration stage.
+The workflow [`delay-calibration.cwl`](https://github.com/LOFAR-VLBI/pilot/blob/master/workflows/delay-calibration.cwl) performs direction-independent (DI) calibration. It takes raw (LTA) or pre-processed MeasurementSets (by LINC) and produces (optionally) fully concatenated DI calibrated datasets and DI calibration solutions, ready for the direction-dependent calibration stage.
 
 The workflow handles several optional upstream corrections, (optionally) LINC solution application, A-team flagging, (optionally) DDF direction-dependent corrections, and LoTSS model subtraction, before phase-shifting the data to the delay calibrator, running self-calibration with [`lofar_facet_selfcal`](https://github.com/rvweeren/lofar_facet_selfcal), and (optionally) applying the resulting solutions back to the full concatenated dataset. An automated delay calibrator selection mode is also supported, in which multiple candidates are scored by phasediff scores and the best-performing one is selected.
 
@@ -16,13 +16,13 @@ An array of raw MeasurementSets, one per subband or frequency group, covering th
 
 #### `solset`: LINC target pipeline solutions *(optional)*
 
-An HDF5 solution table produced by the LINC target pipeline. When provided, these direction-independent solutions are applied to the target data and A-team sources are flagged before further processing. If omitted, the setup and concatenate-flag stages are skipped. Hence, this depends which type of `msin` input is given.
+An h5parm solution table produced by the LINC target pipeline. When provided, these direction-independent solutions are applied to the target data and A-team sources are flagged before further processing. If omitted, the setup and concatenate-flag stages are skipped. Hence, this depends which type of `msin` input is given (LTA or LINC output).
 
 #### `delay_calibrator`: Delay calibrator catalogue *(optional)*
 
 A CSV file identifying the delay calibrator source(s), with columns `Observation`, `Source_id`, `RA`, `DEC`, `Total_flux`, and `Peak_flux`. If not provided, the workflow runs `lofar-vlbi-plot` automatically to generate this catalogue from the data (requires internet access).
 
-#### `image_catalogue`: Image catalogue *(optional)*
+#### `image_catalogue`: Image catalogue 
 
 An additional CSV catalogue used during the phaseup and calibrator selection stages.
 
@@ -34,29 +34,29 @@ The sky model used for clipping bright A-team sources from the data during the s
 
 The AOFlagger strategy file applied during the concatenate-flag stage to flag radio frequency interference on the international stations.
 
-#### `filter_baselines`: Baseline filter string *(optional, default: `"*&"`)*
+#### `filter_baselines`: Baseline filter string *(optional)*
 
 A DP3 baseline filter expression applied during the preparation step.
 
-#### `flag_baselines`: Baselines to flag *(optional, default: `[]`)*
+#### `flag_baselines`: Baselines to flag *(optional)*
 
 An explicit list of baseline patterns to flag with DP3, for example to exclude known bad stations.
 
-#### `phasesol`: Phase solution table name *(optional, default: `"TGSSphase"`)*
+#### `phasesol`: Phase solution table name *(optional)*
 
 The name of the solution table to extract from the LINC `solset` for application to the target data.
 
-#### `reference_stationSB`: Reference station subband *(optional, default: `104`)*
+#### `reference_stationSB`: Reference station subband *(optional)*
 
 The subband index used as the reference when concatenating subbands in the concatenate-flag stage.
 
-#### `number_cores`: Number of CPU cores *(optional, default: `12`)*
+#### `number_cores`: Number of CPU cores *(optional)*
 
 The number of cores made available to I/O- or memory-intensive steps.
 
-#### `max_dp3_threads`: Threads per DP3 process *(optional, default: `5`)*
+#### `max_dp3_threads`: Threads per DP3 process *(optional)*
 
-Controls the thread count within each DP3 invocation.
+Controls the thread count for DP3.
 
 #### `ddf_solsdir`: DDF-pipeline SOLSDIR directory *(optional)*
 
@@ -66,15 +66,15 @@ Path to the `SOLSDIR` directory of a DDF-pipeline run containing direction-depen
 
 Path to the DDF-pipeline run directory containing auxiliary files needed for the LoTSS model subtraction. Required together with `ddf_solsdir`.
 
-#### `box_size`: LoTSS subtraction box size in degrees *(optional, default: `2.5`)*
+#### `box_size`: LoTSS subtraction box size in degrees *(optional)*
 
 Defines the box region around the phase centre outside which the LoTSS model is subtracted from the data. Only used when `do_subtraction` is `true`.
 
-#### `subtract_chunk_hours`: Time chunk size for LoTSS subtraction *(optional, default: `0.5`)*
+#### `subtract_chunk_hours`: Time chunk size for LoTSS subtraction *(optional)*
 
 The length in hours of each time chunk processed during LoTSS model prediction. Smaller values reduce peak memory usage at the cost of longer runtimes.
 
-#### `do_subtraction`: Enable LoTSS model subtraction *(optional, default: `false`)*
+#### `do_subtraction`: Enable LoTSS model subtraction *(optional)*
 
 When `true`, the LoTSS sky model is subtracted from the DDF-corrected data outside the box defined by `box_size`.
 
@@ -82,19 +82,19 @@ When `true`, the LoTSS sky model is subtracted from the DDF-corrected data outsi
 
 A FITS image used to generate a starting sky model for the DI (self-)calibration.
 
-#### `apply_delay_solutions`: Apply delay solutions to full MS *(optional, default: `true`)*
+#### `apply_delay_solutions`: Apply delay solutions to full MS *(optional)*
 
 When `true`, the delay calibration solutions are applied back to the full concatenated MeasurementSets after calibration.
 
-#### `do_validation`: Validate DI calibration solutions *(optional, default: `true`)*
+#### `do_validation`: Validate DI calibration solutions *(optional)*
 
 When `true`, the merged output calibration solutions are assessed and a validation CSV is produced.
 
-#### `rm_correction`: Rotation measure correction method *(default: `"spinifex"`)*
+#### `rm_correction`: Rotation measure correction method *(optional)*
 
 Selects the method used for ionospheric rotation measure corrections. Either `"RMextract"` or `"spinifex"`.
 
-#### `select_best_n_delay_calibrators`: Number of delay calibrator candidates *(optional, default: `1`)*
+#### `select_best_n_delay_calibrators`: Number of delay calibrator candidates *(optional)*
 
 When automatic delay calibrator selection is enabled, controls how many top-scoring candidates are calibrated before the best is chosen.
 
@@ -102,7 +102,7 @@ When automatic delay calibrator selection is enabled, controls how many top-scor
 
 An array of FITS sky model files used to kick-start the delay calibration when `do_auto_delay_selection` is enabled. The number of models must equal `select_best_n_delay_calibrators`, and they must sort into the same order as the corresponding delay calibrator MSes.
 
-#### `do_auto_delay_selection`: Automatically select the best delay calibrator *(optional, default: `false`)*
+#### `do_auto_delay_selection`: Automatically select the best delay calibrator *(optional)*
 
 When `true`, multiple delay calibrator candidates are calibrated and scored by phasediff, and the best-performing one is automatically selected. Mutually exclusive with the standard `phaseup` path.
 
@@ -170,7 +170,7 @@ The full-bandwidth concatenated MeasurementSets after A-team clipping, optional 
 
 #### `solutions`: Delay calibration solutions
 
-The calibration solutions produced by `lofar_facet_selfcal` in HDF5 format. May be a single file or an array depending on whether automatic selection was used.
+The calibration solutions produced by `lofar_facet_selfcal` in h5parm format. May be a single file or an array depending on whether automatic selection was used.
 
 #### `validation_csv`: Calibration validation scores *(optional)*
 
