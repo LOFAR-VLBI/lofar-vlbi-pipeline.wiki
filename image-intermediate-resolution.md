@@ -1,6 +1,6 @@
 # `image_intermediate_resolution.cwl`
 
-The workflow [`image_intermediate_resolution.cwl`](https://github.com/LOFAR-VLBI/pilot/blob/master/workflows/image_intermediate_resolution.cwl) produces an intermediate 1.2" resolution wide-field image with direction-dependent calibration solutions and DI-calibrated MeasurementSets. The workflow follows on the `dd-calibration.cwl` workflow and generates a 1.2″ tapered image suitable for science and as input for the `facet_subtract.cwl` workflow..
+The workflow [`image_intermediate_resolution.cwl`](https://github.com/LOFAR-VLBI/pilot/blob/master/workflows/image_intermediate_resolution.cwl) produces an intermediate 1.2" resolution wide-field image with direction-dependent calibration solutions and DI-calibrated MeasurementSets. The workflow follows on the `dd-calibration.cwl` workflow and generates a 1.2″ tapered image suitable for science and as input for the `facet_subtract.cwl` workflow.
 
 The workflow averages the input data to a lower resolution, optionally derives a facet layout, runs WSClean with direction-dependent solution application across all facets, and validates the resulting image.
 
