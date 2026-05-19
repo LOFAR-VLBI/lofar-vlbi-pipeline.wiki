@@ -1,8 +1,8 @@
 # `delay-calibration.cwl`
 
-The workflow [`delay-calibration.cwl`](https://github.com/LOFAR-VLBI/pilot/blob/master/workflows/delay-calibration.cwl) performs direction-independent (DI) calibration. It takes raw (LTA) or pre-processed MeasurementSets (by LINC) and produces (optionally) fully concatenated DI calibrated datasets and DI calibration solutions, ready for the direction-dependent calibration stage.
+The workflow [`delay-calibration.cwl`](https://github.com/LOFAR-VLBI/pilot/blob/master/workflows/delay-calibration.cwl) performs direction-independent (DI) calibration. It takes raw (LTA) or pre-processed MeasurementSets (by LINC) and produces DI calibration solutions and fully concatenated DI calibrated datasets, ready for the direction-dependent calibration with the following `dd-calibration.cwl` workflow.
 
-The workflow handles several optional upstream corrections, (optionally) LINC solution application, A-team flagging, (optionally) DDF direction-dependent corrections, and LoTSS model subtraction, before phase-shifting the data to the delay calibrator, running self-calibration with [`lofar_facet_selfcal`](https://github.com/rvweeren/lofar_facet_selfcal), and (optionally) applying the resulting solutions back to the full concatenated dataset. An automated delay calibrator selection mode is also supported, in which multiple candidates are scored by phasediff scores and the best-performing one is selected.
+The workflow (optionally) applies LINC calibration solution + A-team flagging, (optionally) applies DDF direction-dependent corrections + LoTSS sky model subtraction for sources outside of the field, before phase-shifting the data to the delay calibrator and running self-calibration with [`lofar_facet_selfcal`](https://github.com/rvweeren/lofar_facet_selfcal). The DI solutions can (optionally) be applied to  the full data resolution MeasurementSets. An automated delay calibrator selection mode is also supported, in which multiple candidates are scored by phasediff scores and the best-performing one is selected.
 
 >The phasediff score is based on the circular standard deviation on the solutions for RR-LL polarisation difference calibration. This is a good estimator for the calibration stability and therefore the S/N of a given calibrator source. See [de Jong et al. 2024](https://ui.adsabs.harvard.edu/abs/2024A%26A...689A..80D/abstract) for more details. This is used for both selection of calibrator sources as well as setting the calibration parameters.
 
@@ -16,7 +16,7 @@ An array of raw MeasurementSets, one per subband or frequency group, covering th
 
 #### `solset`: LINC target pipeline solutions *(optional)*
 
-An h5parm solution table produced by the LINC target pipeline. When provided, these direction-independent solutions are applied to the target data and A-team sources are flagged before further processing. If omitted, the setup and concatenate-flag stages are skipped. Hence, this depends which type of `msin` input is given (LTA or LINC output).
+An h5parm solution table produced by the LINC pipeline (with target and calibration solutions). When provided, these direction-independent solutions are applied to the MeasurementSet data and A-team sources are subtracted before further processing. If omitted, the setup and concatenate-flag stages are skipped. Hence, this depends which type of `msin` input is given (LTA or LINC output).
 
 #### `delay_calibrator`: Delay calibrator catalogue *(optional)*
 
@@ -32,7 +32,7 @@ The sky model used for clipping bright A-team sources from the data during the s
 
 #### `rfi_strategy`: AOFlagger RFI strategy
 
-The AOFlagger strategy file applied during the concatenate-flag stage to flag radio frequency interference on the international stations.
+The AOFlagger strategy file applied during the concatenate-flag stage to flag radio frequency interference.
 
 #### `filter_baselines`: Baseline filter string *(optional)*
 
