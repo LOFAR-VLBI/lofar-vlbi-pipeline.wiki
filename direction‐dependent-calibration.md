@@ -24,7 +24,7 @@ If the direction-independent solutions were not yet applied by the delay-calibra
 
 #### `dd_dutch_solutions`: Direction-dependent calibration solutions from Dutch stations
 
-Optionally, one can pre-apply corrections for the Dutch LOFAR stations by providing a multi-directional h5parm containing direction-dependent solutions for the Dutch LOFAR stations. This has proven to provide better results [(see de Jong et al. 2025)](https://ui.adsabs.harvard.edu/abs/2025MNRAS.542.3253D/abstract)
+Optionally, one can pre-apply corrections for the Dutch LOFAR stations by providing a multi-directional h5parm containing direction-dependent solutions for core and remote stations. This has proven to provide better results [(see de Jong et al. 2025)](https://ui.adsabs.harvard.edu/abs/2025MNRAS.542.3253D/abstract)
 
 #### `phasediff_score`: The RR-LL phase-difference score
 
