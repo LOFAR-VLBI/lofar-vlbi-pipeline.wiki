@@ -6,6 +6,8 @@ The workflow (optionally) applies LINC calibration solution + A-team flagging, (
 
 >The phasediff score is based on the circular standard deviation on the solutions for RR-LL polarisation difference calibration. This is a good estimator for the calibration stability and therefore the S/N of a given calibrator source. See [de Jong et al. 2024](https://ui.adsabs.harvard.edu/abs/2024A%26A...689A..80D/abstract) for more details. This is used for both selection of calibrator sources as well as setting the calibration parameters.
 
+Most parts of the strategy of this workflow are discussed by [Morabito et al. 2022](https://ui.adsabs.harvard.edu/abs/2022A%26A...658A...1M/abstract).
+
 ---
 
 ## Inputs
