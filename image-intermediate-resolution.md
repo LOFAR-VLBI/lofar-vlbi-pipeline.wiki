@@ -16,11 +16,11 @@ An array of MeasurementSets that will be jointly imaged coming from the `delay-c
 
 A multi-directional h5parm containing amplitude and phase solutions for all facet directions from the `dd-calibration.cwl` workflow. These are applied per-facet during imaging by WSClean.
 
-#### `image_size`: Image dimensions in pixels *(optional, default: [22500, 22500])*
+#### `image_size`: Image dimensions in pixels *(optional)*
 
 The size of the output image in pixels. The facet layout step uses a value 10% larger than this internally to ensure full coverage of the image edges, which prevents deconvolution issues near the edge of the field.
 
-#### `pixel_scale`: Pixel size in arcseconds *(optional, default: 0.4″)*
+#### `pixel_scale`: Pixel size in arcseconds *(optional)*
 
 Sets the angular size of each pixel in the output image. At the default of 0.4″ per pixel, a 22500-pixel image covers roughly 2.5° on a side.
 
@@ -28,11 +28,11 @@ Sets the angular size of each pixel in the output image. At the default of 0.4�
 
 A DS9 region file describing the facet tessellation. If provided, the automatic facet layout derivation step is skipped and this file is used directly. This is useful when a consistent facet layout is required across multiple runs.
 
-#### `number_cores`: Number of CPU cores *(optional, default: 24)*
+#### `number_cores`: Number of CPU cores *(optional)*
 
 The minimum number of cores made available to I/O-heavy steps such as WSClean reordering and imaging.
 
-#### `tmpdir_wsclean`: Temporary directory for WSClean *(optional, default: `.`)*
+#### `tmpdir_wsclean`: Temporary directory for WSClean *(optional)*
 
 Path to a temporary directory used by WSClean during the visibility reordering phase. Pointing this at fast local storage can significantly reduce runtime.
 
