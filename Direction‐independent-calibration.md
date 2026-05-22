@@ -1,6 +1,6 @@
 # `delay-calibration.cwl`
 
-The workflow [`delay-calibration.cwl`](https://github.com/LOFAR-VLBI/pilot/blob/master/workflows/delay-calibration.cwl) performs direction-independent (DI) calibration. It takes raw (LTA) or pre-processed MeasurementSets (by LINC) and produces DI calibration solutions and fully concatenated DI calibrated datasets, ready for the direction-dependent calibration with the following `dd-calibration.cwl` workflow.
+The workflow [`delay-calibration.cwl`](https://github.com/LOFAR-VLBI/pilot/blob/master/workflows/delay-calibration.cwl) performs direction-independent (DI) calibration. It takes raw (LTA) or pre-processed MeasurementSets (by LINC) and produces DI calibration solutions and fully concatenated DI calibrated datasets, ready for the direction-dependent calibration with the `dd-calibration.cwl` workflow.
 
 The workflow (optionally) applies LINC calibration solution + A-team flagging, (optionally) applies DDF direction-dependent corrections + LoTSS sky model subtraction for sources outside of the field, before phase-shifting the data to the delay calibrator and running self-calibration with [`lofar_facet_selfcal`](https://github.com/rvweeren/lofar_facet_selfcal). The DI solutions can (optionally) be applied to  the full data resolution MeasurementSets. An automated delay calibrator selection mode is also supported, in which multiple candidates are scored by phasediff scores and the best-performing one is selected.
 
