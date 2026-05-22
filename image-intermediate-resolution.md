@@ -4,7 +4,7 @@ The workflow [`image_intermediate_resolution.cwl`](https://github.com/LOFAR-VLBI
 
 The workflow averages the input data to a lower resolution, optionally derives a facet layout, runs WSClean with direction-dependent solution application across all facets, and validates the resulting image.
 
-1.2" imaging is in more detail discussed by [Ye et al. 2025](https://ui.adsabs.harvard.edu/abs/2023arXiv230916560Y/abstract) and [de Jong et al. 2024](https://arxiv.org/pdf/2407.13247).
+1.2" imaging is in more detail discussed by [Ye et al. 2024](https://ui.adsabs.harvard.edu/abs/2023arXiv230916560Y/abstract) and [de Jong et al. 2024](https://arxiv.org/pdf/2407.13247).
 
 ---
 
