@@ -2,7 +2,7 @@
 
 The workflow [`delay-calibration.cwl`](https://github.com/LOFAR-VLBI/pilot/blob/master/workflows/delay-calibration.cwl) performs direction-independent (DI) calibration. It takes raw (LTA) or pre-processed MeasurementSets (by LINC) and produces DI calibration solutions and fully concatenated DI calibrated datasets, ready for the direction-dependent calibration with the `dd-calibration.cwl` workflow.
 
-The workflow (optionally) applies LINC calibration solution + A-team flagging, (optionally) applies DDF direction-dependent corrections + LoTSS sky model subtraction for sources outside of the field, before phase-shifting the data to the delay calibrator and running self-calibration with [`lofar_facet_selfcal`](https://github.com/rvweeren/lofar_facet_selfcal). The DI solutions can (optionally) be applied to  the full data resolution MeasurementSets. An automated delay calibrator selection mode is also supported, in which multiple candidates are scored by phasediff scores and the best-performing one is selected.
+The workflow applies LINC calibration solution + A-team flagging if LTA input is given, but will skip this if LINC-VLBI output is given. The workflow also (optionally) applies DDF direction-dependent corrections + LoTSS sky model subtraction for sources outside of the field, before phase-shifting the data to the delay calibrator and running self-calibration with [`lofar_facet_selfcal`](https://github.com/rvweeren/lofar_facet_selfcal). The DI solutions can (optionally) be applied to  the full data resolution MeasurementSets. An automated delay calibrator selection mode is also supported, in which multiple candidates are scored by phasediff scores and the best-performing one is selected.
 
 >The phasediff score is based on the circular standard deviation on the solutions for RR-LL polarisation difference calibration. This is a good estimator for the calibration stability and therefore the S/N of a given calibrator source. See [de Jong et al. 2024](https://ui.adsabs.harvard.edu/abs/2024A%26A...689A..80D/abstract) for more details. This is used for both selection of calibrator sources as well as setting the calibration parameters.
 
@@ -66,7 +66,7 @@ Path to the `SOLSDIR` directory of a DDF-pipeline run containing direction-depen
 
 #### `ddf_rundir`: DDF-pipeline run directory *(optional)*
 
-Path to the DDF-pipeline run directory containing auxiliary files needed for the LoTSS model subtraction. Required together with `ddf_solsdir`.
+Path to the DDF-pipeline run directory containing model data needed for the LoTSS sky model subtraction. Required together with `ddf_solsdir`.
 
 #### `box_size`: LoTSS subtraction box size in degrees *(optional)*
 
@@ -136,7 +136,7 @@ If a LINC `solset` is provided, this step applies the LINC direction-independent
 
 ## Step 2: Sort, Concatenate & Flag *(conditional)*
 
-The pre-processed MSes are sorted by subband, concatenated in groups relative to the `reference_stationSB`, and flagged for RFI on the international baselines using AOFlagger with the provided `rfi_strategy`. This step runs only when the setup step produced output.
+The pre-processed MeasurementSets are sorted by subband, concatenated in groups relative to the `reference_stationSB`, and flagged for RFI on the international baselines using AOFlagger with the provided `rfi_strategy`. This step runs only when the setup step produced output.
 
 ## Step 3: Process DDF *(conditional)*
 
