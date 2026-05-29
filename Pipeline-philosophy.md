@@ -1,4 +1,4 @@
-The pipeline is built in a modular way, where the desired outcome can be achieved by stringing the different modules together. These modules are interoperable. The setup and running of LINC and PILOT modules can be accomplished using the [FLoCS runners](https://github.com/FLOCSoft/flocs-runners/) although the submission scripts may need cluster-specific adjustments. 
+The pipeline is built in a modular way, where the desired outcome can be achieved by stringing the different modules together. The setup and running of LINC and PILOT modules can be accomplished using the [FLoCS runners](https://github.com/FLOCSoft/flocs-runners/) although the submission scripts may need cluster-specific adjustments. 
 
 Below is a flowchart showing the different modules. These are described individually below with an overview of each module, and links to more detailed descriptions.
 
