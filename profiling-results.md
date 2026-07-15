@@ -49,6 +49,11 @@ Toil separately tracks used core hours and the time that jobs spend waiting, but
 |a5a91f3| UHHPC (64-core) | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 170.480 | 223.505 | 393.985 | 35.07 GB | 12 | L662484 | P210+32 H-ATLAS field, no subtract, no auto delay cal selection, multi-node, full dataset |
 |cd2662b| local machine (128 CPU 500 GB RAM) | [FLOCS 6.1.0 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.0_znver2_znver2.sif) | 1432.752 | 776.901 | 2209.653 | 46.97 GB | 12 | L762475 | targeted field, with subtraction, no auto delay cal selection |
 
+### process-ddf
+| Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
+|-|-|-|-|-|-|-|-|-|-|
+|7c0cbc9| COSMA | FLOCS 6.3.0 zen2 | 767.320 | 96.712 | 864.032 | 99.757GB | 24 | L846940 | writing to fast SSD file system (~1.4 GB/s) |
+
 ### DD-calibration
 | Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
 |-|-|-|-|-|-|-|-|-|-|
