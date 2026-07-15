@@ -52,7 +52,7 @@ Toil separately tracks used core hours and the time that jobs spend waiting, but
 ### process-ddf
 | Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
 |-|-|-|-|-|-|-|-|-|-|
-|7c0cbc9| COSMA | FLOCS 6.3.0 zen2 | 767.320 | 96.712 | 864.032 | 99.757GB | 24 | L846940 | writing to fast SSD file system (~1.4 GB/s) |
+|7c0cbc9| COSMA | FLOCS 6.3.0 Sandy Bridge | 767.320 | 96.712 | 864.032 | 99.757GB | 24 | L846940 | writing to fast SSD file system (~1.4 GB/s) |
 
 ### DD-calibration
 | Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
