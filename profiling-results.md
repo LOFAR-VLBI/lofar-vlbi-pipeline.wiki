@@ -72,6 +72,11 @@ Toil separately tracks used core hours and the time that jobs spend waiting, but
 ## Spider
 |CPU|RAM|
 |---|---|
+|Intel Xeon Gold 6430 32-core/64-thread | 2TB|
+
+## Spider
+|CPU|RAM|
+|---|---|
 |AMD EPYC 7702P 64-core | 1TB|
 |AMD EPYC 9754 128-core | 1.5TB|
 
