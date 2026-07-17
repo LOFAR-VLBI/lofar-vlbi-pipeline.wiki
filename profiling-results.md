@@ -69,7 +69,9 @@ Toil separately tracks used core hours and the time that jobs spend waiting, but
 
 
 # Hardware
-## Spider
+## COSMA
+8 nodes
+
 |CPU|RAM|
 |---|---|
 |Intel Xeon Gold 6430 32-core/64-thread | 2TB|
