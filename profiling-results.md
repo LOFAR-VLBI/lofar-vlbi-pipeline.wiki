@@ -61,6 +61,12 @@ Toil separately tracks used core hours and the time that jobs spend waiting, but
 |9492b61| Spider | [FLOCS 6.1.1 zen2](https://public.spider.surfsara.nl/project/lofarvwf/fsweijen/containers/flocs_v6.1.1_znver2_znver2.sif) | 1130.38 | 3229.45 | 4359.83 | 150.36 GB | 12 | L733079 | This run performs selection and validation |
 |7c0cbc9| COSMA | FLOCS 6.3.0 Sandy Bridge | 3264.489 | 205.352 | 3469.842 | 21.606 GB | 12 | L846940 | 119 directions with selection and validation; writing to fast SSD file system (~1.4 GB/s) |
 
+
+### Intermediate-resolution imaging
+| Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
+|-|-|-|-|-|-|-|-|-|-|
+|7c0cbc9| COSMA | FLOCS 6.3.0 Sandy Bridge | 853.592 | 828.859 | 1682.450 | 314.781GB | 24 | L846940 | 37 facets |
+
 ### facet subtraction
 | Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Observation | Notes |
 |-|-|-|-|-|-|-|-|-|-|
