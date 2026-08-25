@@ -1,13 +1,14 @@
 # Download your data
 
 The description below may be outdated due to recent changes to the LTA. 
-We advice using [FLoCS LTA](github.com/FLOCSoft/flocs-lta) for a more up to date and automated way to download LTA data easier.
+We advice using [FLoCS LTA](github.com/FLOCSoft/flocs-lta) for a more up to date and automated way to download LTA data more easily.
 
 ---
 
 To download your data, you must have an account in the LOFAR Long-Term Archive (LTA).
 
 1. Visit the [LOFAR Long-Term Archive](https://lta.lofar.eu/).
+
 2. Go to "SEARCH DATA".
 
     * Use the "Basic Search" option to download the data using RA, DEC.
