@@ -4,17 +4,17 @@ Below is an introduction to the `plot_field.py` script which should be run at th
 
 ## Running the script 
 
-The script requires a direction in which to query various catalogues. This can either provided by the `--RA` and `--DEC` command line arguments or by providing a measurement set with a phase center of your field of interest via the `--MS` argument (note that this needs to be just one measurement set, not several as selected by *.MS). 
+The script requires a direction in which to query various catalogues. This can either provided by the `--RA` and `--DEC` command line arguments or by providing a measurement set with a phase center of your field of interest via the `--MS` argument (note that this needs to be just one measurement set, not several as selected by e.g. *.MS). 
 
-I will present various options using the pointing `P038+36` from the LoTSS DR2 release.
+Below, various options using the pointing `P038+36` from the LoTSS DR2 release are presented.
 
 The minimal version of the script to run would be: 
 
 `python3 plot_field.py --RA 38.599 --DEC 36.276`
 
-This will download the LBCS catalogue within 1.5 degrees (`lbcs_catalogue.csv`), the LoTSS catalogue within 1.5 degrees (`lotss_catalogue.csv`) and any sources greater than 5Jy within 10 degrees (`extreme_catalogue.csv`). 
+This will download the LBCS catalogue within 1.5 degrees (`lbcs_catalogue.csv`), the LoTSS catalogue within 1.5 degrees (`lotss_catalogue.csv`) and any sources greater than 5 Jy within 10 degrees (`extreme_catalogue.csv`). 
 
-After this, it cross-matches LBCS and LoTSS information to produce the `delay_calibrators.csv` file and filters all LoTSS sources within 1.24 degrees and above 10mJy for the `image_catalogue.csv`. 
+After this, it cross-matches LBCS and LoTSS information to produce the `delay_calibrators.csv` file and filters all LoTSS sources within 1.24 degrees and above 10 mJy for the `image_catalogue.csv`. 
 
 All of the previous radius limits and flux limits can be changed via command line options specific to your need. The defaults are chosen to align with the goals of the high-resolution reprocessing of LoTSS.
 
@@ -36,7 +36,7 @@ With the creation of these catalogues, the script continues by plotting a summar
 
 ![Standard Output](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/53266085/96924b1c-b31a-47a8-ad4c-df45b1204c3e)
 
-The plot also indicates the distance between the pointing centre and the closest potential delay calibrator. The shaded regions indicate the loss of flux with radius based on standard frequency and time averaging used in the pipeline. 
+The plot also indicates the distance between the pointing centre and the closest potential delay calibrator. The shaded regions indicate the loss of flux with radius based on the standard frequency and time averaging used in the pipeline. 
 
 If you are interested in seeing information regarding a different delay calibrator, you can simply place the calibrator of interest as the first entry in `delay_calibrators.csv` and re-run the script. It will ask you whether you intend to re-download the catalogues, if you enter `n` the plot should update with your change. 
 
@@ -68,7 +68,7 @@ In this case, cutouts will be downloaded for all 8 calibrators in the `delay_cal
 
 ![L449628_vlass](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/53266085/3f29fb99-223e-4eef-a55c-b7246b1d232a)
 
-The second closest calibrator the pointing centre is shown below. This source is far brighter which may make it appealing but it does show some structure in VLASS. If we select it instead, having this VLASS image can verify that our LOFAR calibration is proceeding well as we expect to observe a similar structure.
+The second closest calibrator the pointing centre is shown below. This source is far brighter, which may make it appealing, but it does show some structure in VLASS. If we select it instead, having this VLASS image can verify that our LOFAR calibration is proceeding well as we expect to observe a similar structure.
 
 ![L396323_vlass](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/assets/53266085/a399d00c-0120-47b3-a9d2-4c53dfb2a1ae)
 
