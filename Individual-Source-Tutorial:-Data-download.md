@@ -45,7 +45,7 @@ You will receive multiple .tar files for both the calibrator and target datasets
 
 `find /path/to/tar_file/directory/ -name "*.tar" -exec tar -xvf {} -C /path/to/untar_file/directory/ \;`
 
-Once the data are unpacked, you will be ready to proceed to the next steps (**Note**: make sure you have carried out all of the above steps for both the target field and calibrator before proceeding).
+Once the data are unpacked, you will be ready to move onto the next steps. **Note**: make sure you have carried out all of the above steps for both the target field and calibrator before proceeding.
 
 
 <!--"For details on how to stage and download the relevant data, please refer to our page on [downloading data](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/download)."--->
