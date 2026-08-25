@@ -2,6 +2,8 @@ In this tutorial, we outline the standard steps for processing LOFAR-VLBI data f
 
 __Data download__
 
+The data used for this tutorial are public, available to download via the [LOFAR Long Term Archive (LTA)](https://lta.lofar.eu/). 
+For details on how to stage and download the relevant data, please refer to our page on [downloading data](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/download).
 
 
 __LINC Calibrator__
