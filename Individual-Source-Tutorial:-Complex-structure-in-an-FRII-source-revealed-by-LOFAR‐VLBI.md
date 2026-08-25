@@ -10,9 +10,9 @@ __[LINC Calibrator](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Indiv
 
 __[LINC Target](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-LINC-Target)__
 
-__Delay calibration__
+__[Delay calibration](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-PILOT-Delay-Calibration)__
 
-__Direction dependent (DD) calibration__
+__[Direction dependent (DD) calibration](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-PILOT-Direction-Dependent-Calibration)__
 
 __Imaging__
 
