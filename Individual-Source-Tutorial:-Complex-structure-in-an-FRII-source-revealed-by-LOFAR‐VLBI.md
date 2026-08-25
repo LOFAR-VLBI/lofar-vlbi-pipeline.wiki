@@ -6,9 +6,9 @@ The data used for this tutorial are public, available to download via the [LOFAR
 For details on how to stage and download the relevant data, please refer to our page on [downloading data](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/download).
 
 
-__LINC Calibrator__
+__[LINC Calibrator](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-LINC-Calibrator)__
 
-__LINC Target__
+__[LINC Target](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-LINC-Target)__
 
 __Delay calibration__
 
