@@ -14,6 +14,6 @@ __[Delay calibration](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Ind
 
 __[Direction dependent (DD) calibration](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-PILOT-Direction-Dependent-Calibration)__
 
-__Imaging__
+__[Imaging](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Imaging)__
 
 __Final image__
