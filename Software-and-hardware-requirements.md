@@ -15,7 +15,7 @@ The pipeline has been tested on the following compute node types:
 For basic pipeline profiling, please see our [profiling page](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/profiling-results).
 While the configuration can be adapted to your particular cluster specifications, we recommend for postage stamp imaging at least 32 cores and 192 GB RAM. For wide-field imaging, you will need an HPC system with multiple nodes, as on a single node it will require a too long wall-time for the imaging part (see de Jong et al. 2025). A larger number of cores across nodes will help reduce the runtime of the pipeline.
 
-The total data volume will reach up to 20 TB during processing (twice lower for postage stamp imaging), which is 5 times larger than that of the raw dataset downloaded from the [LTA](https://lta.lofar.eu/). The final data volume of the fully calibrated MeasurementSets for wide-field imaging vary between 7 and 12 TB, depending on the number and sizes of the facet polygons.
+The total data volume will reach up to 20 TB during processing (twice lower for postage stamp imaging), which is 5 times larger than that of the raw dataset downloaded from the LTA (see our page on [downloading data](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/download)). The final data volume of the fully calibrated MeasurementSets for wide-field imaging vary between 7 and 12 TB, depending on the number and sizes of the facet polygons.
 These numbers assume the use of [dysco compression](https://github.com/aroffringa/dysco) ([A. Offringa (2016)](https://www.aanda.org/articles/aa/full_html/2016/11/aa29565-16/aa29565-16.html)).
 
 > [!Note]
