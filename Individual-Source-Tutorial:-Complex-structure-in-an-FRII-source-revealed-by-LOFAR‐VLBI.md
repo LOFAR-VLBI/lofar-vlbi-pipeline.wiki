@@ -4,14 +4,14 @@ Follow the steps below in order and check your outputs against those shown as yo
 
 __1) [Data download](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Data-download)__
 
-__[LINC Calibrator](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-LINC-Calibrator)__
+__2) [LINC Calibrator](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-LINC-Calibrator)__
 
-__[LINC Target](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-LINC-Target)__
+__3) [LINC Target](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-LINC-Target)__
 
-__[Delay calibration](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-PILOT-Delay-Calibration)__
+__4) [Delay calibration](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-PILOT-Delay-Calibration)__
 
-__[Direction dependent (DD) calibration](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-PILOT-Direction-Dependent-Calibration)__
+__5) [Direction dependent (DD) calibration](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-PILOT-Direction-Dependent-Calibration)__
 
-__[Imaging](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Imaging)__
+__6) [Imaging](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Imaging)__
 
 __Final image__
