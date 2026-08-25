@@ -4,7 +4,7 @@ Below is an introduction to the `plot_field.py` script which should be run at th
 
 ## Running the script 
 
-The script requires a direction in which to query various catalogues. This can either provided by the `--RA` and `--DEC` command line arguments or by providing a measurement set with a phase center of your field of interest via the `--MS` argument. 
+The script requires a direction in which to query various catalogues. This can either provided by the `--RA` and `--DEC` command line arguments or by providing a measurement set with a phase center of your field of interest via the `--MS` argument (note that this needs to be just one measurement set, not several as selected by *.MS). 
 
 I will present various options using the pointing `P038+36` from the LoTSS DR2 release.
 
