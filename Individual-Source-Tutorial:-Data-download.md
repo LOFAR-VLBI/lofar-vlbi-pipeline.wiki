@@ -41,9 +41,11 @@ Copy this text file to the directory on your cluster or personal computer in whi
 
 `wget -i 969459_urllist_macaroons.txt --no-check-certificate`
 
-You will receive multiple .tar files for both the calibrator and target datasets. These can be extracted using the following bash script:
+You will receive multiple .tar files for both the calibrator and target datasets. When in the directory with these .tar files in, these can be unpacked using the following bash script:
 
-`find /path/to/tar_file/directory/ -name "*.tar" -exec tar -xvf {} -C /path/to/untar_file/directory/ \;`
+`for f in *.tar*; do tar -xf "$f"; done`
+
+(Note that once unpacked successfully, you have the option of deleting these .tar files to clear up space, if required.)
 
 Once the data are unpacked, you will be ready to move onto the next step: [LINC Calibrator](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-LINC-Calibrator). 
 
