@@ -34,7 +34,7 @@ You should see the following page, with a Total filesize of 4.0 TB listed at the
 Once your data have been staged successfully, you will be able to download them -- a "Request status" of "success" indicates that your data has been staged and are available to be downloaded. Click on "With macaroons" to download a text file containing the list of .
 
 <p align="center">
-<img width="900" height="400" alt="Screenshot 2026-08-25 at 17 09 34" src="https://github.com/user-attachments/assets/878a794c-5023-4140-ad95-d15bc1140836" />
+<img width="850" height="400" alt="Screenshot 2026-08-25 at 17 09 34" src="https://github.com/user-attachments/assets/878a794c-5023-4140-ad95-d15bc1140836" />
 </p>
 
 Copy this text file to the directory on your cluster or personal computer in which you wish to download the data. You can download the data using the following command:
