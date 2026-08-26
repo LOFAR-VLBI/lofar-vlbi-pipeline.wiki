@@ -2,7 +2,7 @@ In this tutorial, we outline the standard steps for processing LOFAR-VLBI data f
 
 Follow the steps below in order and check your outputs against those shown as you go along!
 
-__1) [Software and setup](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Data-download)__
+__1) [Software and setup](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Software-and-setup)__
 
 __2) [Data download](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Data-download)__
 
