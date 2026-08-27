@@ -54,11 +54,7 @@ Once the data are unpacked, you will be ready to move onto the next step: [LINC 
 
 ***
 
-<p align="left">
-[Main tutorial menu](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Complex-structure-in-an-FRII-source-revealed-by-LOFAR%E2%80%90VLBI)
-</p>
-<p align="left">
-[Next step](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-LINC-Calibrator)
-</p>
+[Main tutorial menu](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Complex-structure-in-an-FRII-source-revealed-by-LOFAR%E2%80%90VLBI)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Next step](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-LINC-Calibrator)
+
 
 <!--"For details on how to stage and download the relevant data, please refer to our page on [downloading data](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/download)."--->
