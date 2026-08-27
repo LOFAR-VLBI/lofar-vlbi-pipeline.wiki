@@ -4,9 +4,9 @@ Before you begin LOFAR-VLBI processing, you will need to make sure that you have
 
 ## Singularity
 
-As the LOFAR software installation and maintenance can be quite complex, we strongly recommend the use of [Singularity (now Apptainer)](https://apptainer.org/documentation) for your data processing. This uses _containers_ which have all of the relevant software installed for you. LOFAR containers are available at [FLoCs](https://tikk3r.github.io/flocs/) and you should in general use the latest version for your specific software architecture (use the `arch` command to find out). 
+As the LOFAR software installation and maintenance can be quite complex, we strongly recommend the use of [Singularity (now Apptainer)](https://apptainer.org/documentation) for your data processing. This uses _containers_ which have all of the relevant software installed for you. LOFAR containers are available at [FLoCs](https://tikk3r.github.io/flocs/) and you should in general use the latest version for your specific software architecture (use the `arch` command to find out). More information on Singularity images can be found at [Singularity](Singularity).
 
-The container used to carry out the data processing in this tutorial was **v6.2.3 (Intel Sandy Bridge)**, but you should use the latest Singularity container from the [FLoCS webpage](https://tikk3r.github.io/flocs/) since these are continuously updated.
+The container used to carry out the data processing in this tutorial was **v6.2.3 (Intel Sandy Bridge)**, but you should use the latest Singularity container from the [FLoCS webpage](https://tikk3r.github.io/flocs/), since these are continuously updated.
 
 ***
 
