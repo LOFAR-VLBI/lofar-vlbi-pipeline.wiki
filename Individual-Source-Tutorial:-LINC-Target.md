@@ -28,7 +28,7 @@ Finally, because LINC is very I/O intensive, it is beneficial to run LINC on hig
 
 ***
 
-[Previous step](Individual-Source-Tutorial%3A-LINC-Target) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Next step](Individual-Source-Tutorial%3A-PILOT-Delay-Calibration)
+[Previous step](Individual-Source-Tutorial%3A-LINC-Calibrator) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Next step](Individual-Source-Tutorial%3A-PILOT-Delay-Calibration)
 
 ***
 
