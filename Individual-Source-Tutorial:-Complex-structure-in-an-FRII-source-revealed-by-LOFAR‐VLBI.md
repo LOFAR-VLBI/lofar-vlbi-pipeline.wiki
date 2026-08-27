@@ -1,4 +1,4 @@
-In this tutorial, we outline the standard steps for processing LOFAR-VLBI data for an individual target. We use a bright FRII source from LoTSS with complex extended structure that is revealed by LOFAR-VLBI imaging. 
+In this tutorial, we outline the standard steps for processing LOFAR-VLBI data for an individual target. We use a bright FRII source from LoTSS field P147+52 with complex extended structure revealed by LOFAR-VLBI imaging. 
 
 Follow the steps below in order and check your outputs against those shown as you go along!
 
