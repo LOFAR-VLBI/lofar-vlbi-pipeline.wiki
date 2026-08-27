@@ -33,13 +33,13 @@ Run the above command in your `screen` session and wait for it to complete (it s
 We will go through the plots in the order they are derived. The first step in the calibration is the polarization alignment. The main plots here are:
 
 Difference in phase between the XX and YY polarizations in the data: **L767847_polalign_ph_poldif.png**
-<img width="3034" height="2093" alt="L767847_polalign_ph_poldif" src="https://github.com/user-attachments/assets/320e3ad6-0e77-491e-8524-0aad1efedf83" />
+<img width="894" height="616" alt="L767847_polalign_ph_poldif" src="https://github.com/user-attachments/assets/320e3ad6-0e77-491e-8524-0aad1efedf83" />
 
 Model obtained based on the data: **L767847_polalign.png**
-<img width="3034" height="2093" alt="L767847_polalign" src="https://github.com/user-attachments/assets/f66b97cc-004a-4976-9b20-bb910519e31a" />
+<img width="894" height="616" alt="L767847_polalign" src="https://github.com/user-attachments/assets/f66b97cc-004a-4976-9b20-bb910519e31a" />
 
 Residuals of the phase differences in the data after correction: **L767847_polalign_ph-res_poldif.png**
-<img width="3034" height="2093" alt="L767847_polalign_ph-res_poldif" src="https://github.com/user-attachments/assets/c5c00f04-7c99-41e0-a9cf-3a671a6b54ab" />
+<img width="894" height="616" alt="L767847_polalign_ph-res_poldif" src="https://github.com/user-attachments/assets/c5c00f04-7c99-41e0-a9cf-3a671a6b54ab" />
 
 If all goes well, the first two plots should look like each other. The first plot can contain a bit of noise, depending on the data quality. The second plot shows a linear trend of phase as a function of frequency fitted through the data. After applying this correction, the third plot is obtained. The phases in this plot should be entirely uniform.
 
