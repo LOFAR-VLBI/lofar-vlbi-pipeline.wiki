@@ -6,7 +6,7 @@ The first step of LOFAR data processing is to solve for any slowly-varying instr
 
 We can only apply one set of calibration solutions to the target data, so we typically aim to process the data from both primary calibrator sources and then select the set that is of the highest quality. Later this page, we will discuss what to look for in the calibration inspection plots, but if in doubt, the set with the lowest fraction of flagged solutions is typically best.
 
-To perform this first step, we will be using the `flocs-run` command. We recommend running this within a `screen` session, because it can take a little while to finish. To run `flocs-run` for a LINC calibrator data set, we start with
+To perform this first step, we will be using the `flocs-run` command. We recommend running this within a `screen` session, because it can take a little while to finish. To run `flocs-run` for a LINC calibrator data set, our command starts with
 
 `flocs-run linc calibrator`
 
