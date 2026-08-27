@@ -38,7 +38,7 @@ The LOFAR processing pipelines are organised by the Common Workflow Language (CW
 
 ***
 
-## Environment variables
+## Environment variables
 
 
 
