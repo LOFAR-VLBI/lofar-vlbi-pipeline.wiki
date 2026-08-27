@@ -30,6 +30,8 @@ Run the above command in your `screen` session and wait for it to complete (it s
 
 ## Inspection of results
 
+### Polarization alignment
+
 We will go through the plots in the order they are derived. The first step in the calibration is the polarization alignment. The main plots here are:
 
 Difference in phase between the XX and YY polarizations in the data: **L767847_polalign_ph_poldif.png**
@@ -43,6 +45,8 @@ Residuals of the phase differences in the data after correction: **L767847_polal
 
 If all goes well, the first two plots should look like each other. The first plot can contain a bit of noise, depending on the data quality. The second plot shows a linear trend of phase as a function of frequency fitted through the data. After applying this correction, the third plot is obtained. The phases in this plot should be entirely uniform. Usually, only the `ph-res-poldif` plot needs to be inspected.
 
+### Bandpass
+
 Next, we get to the bandpass. There are a few different visualizations of the same solutions here, but the two most useful are probably:
 
 The joint bandpass calibration solutions for one polarization: **L767847_bandpass_time5087249202.00278_polXX.png**
@@ -50,6 +54,10 @@ The joint bandpass calibration solutions for one polarization: **L767847_bandpas
 
 And the bandpass plotted separately for both polarizations: **L767847_bandpass_time5087249202.00278.png**
 <img width="894" height="616" alt="L767847_bandpass_time5087249202 00278" src="https://github.com/user-attachments/assets/534e767b-70fa-48c9-967a-b5c75f987d60" />
+
+The bandpasses should be relatively smooth as a function of frequency, although above 168 MHz there is a step-like pattern expected due to gaps between subbands. The Dutch stations should all show a relatively low sensitivity. Most of the international stations should be more sensitive as they are physically larger. Two of the Polish stations, however, are not full-size international stations.
+
+### Clock offsets
 
 ***
 
