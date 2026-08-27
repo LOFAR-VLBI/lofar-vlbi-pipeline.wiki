@@ -9,3 +9,11 @@ We can only apply one set of calibration solutions to the target data, so we typ
 To perform this first step, we 
 
 `flocs-run linc calibrator $BASEDIR/$PROJECT/$EPOCH/$CAL/Data/ --runner cwltool --scheduler slurm --slurm-time 24:00:00 --slurm-queue dine2,cosma8-ska --slurm-account do011 --do-smooth  --rundir $SCRATCH_DIR/$PROJECT/$EPOCH/$CAL`
+
+***
+
+[Previous step](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Data-download) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Next step](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-LINC-Target)
+
+***
+
+[Main tutorial menu](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Complex-structure-in-an-FRII-source-revealed-by-LOFAR%E2%80%90VLBI)
