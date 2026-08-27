@@ -1,3 +1,5 @@
+## Aims of this calibration step
+
 The first step of LOFAR data processing is to solve for any slowly-varying instrumental effects. To do this, LOFAR observations typically consist of a 10-minute scan on a well known primary calibrator, followed by your science observation, and then another 10-minute scan on a primary calibrator again. These can be the same calibrator or different calibrators, depending on which of the standard primary calibrators are best visible. Because these calibrators are both very bright and well modeled, we can quickly derive calibration solutions using a brief scan. The main effects that we aim to solve for on these primary calibrators are:
 
 * The polarization alignment: each station will record data for both polarizations separately, which means that these can get out-of-sync. With this step, we derive the delay between these two data streams to bring them back in-sync.
@@ -5,6 +7,8 @@ The first step of LOFAR data processing is to solve for any slowly-varying instr
 * Clock offsets between stations: the international LOFAR stations are all on physically separate clocks. These are relatively stable, but can slowly drift over time. To ensure that the geometric delays of the interferometer are accurate, it is critical that the times at which radio signals are recorded at each station are accurate. Because the ionosphere also introduces a delay, this step requires clock/TEC separation. While the clock offsets introduce a phase error that scales linearly with frequency, the ionosphere causes phase offsets that scale inversely proportionally with frequency. This way, the contribution of both of these terms can be identified and separated, and the clock component is stored as calibration solutions for the target data.
 
 We can only apply one set of calibration solutions to the target data, so we typically aim to process the data from both primary calibrator sources and then select the set that is of the highest quality. Later this page, we will discuss what to look for in the calibration inspection plots, but if in doubt, the set with the lowest fraction of flagged solutions is typically best.
+
+## Running the calibration software
 
 To perform this first step, we will be using the `flocs-run` command. We recommend running this within a `screen` session, because it can take a little while to finish. To run `flocs-run` for a LINC calibrator data set, our command starts with
 
@@ -24,7 +28,20 @@ Finally, because LINC is very I/O intensive, it is beneficial to run LINC on hig
 
 Run the above command in your `screen` session and wait for it to complete (it should take on the order of a few hours, depending on hardware). If everything goes well, you should see `Final process status is success` at the end of the output. Also, a folder should appear named `LINC_calibrator_L767847`. This folder contains all data products which we will need next. First, the folder contains another folder called `results_LINC_calibrator`. Within that folder, there is a `cal_solutions.h5` file. This contains all the calibration solutions derived by LINC target. There should also be a folder titled `inspection`. This folder contains all the inspection plots produced during the calibration, which we should assess.
 
+## Inspection of results
 
+We will go through the plots in the order they are derived. The first step in the calibration is the polarization alignment. The main plots here are:
+
+Difference in phase between the XX and YY polarizations in the data: **L767847_polalign_ph_poldif.png**
+<img width="3034" height="2093" alt="L767847_polalign_ph_poldif" src="https://github.com/user-attachments/assets/320e3ad6-0e77-491e-8524-0aad1efedf83" />
+
+Model obtained based on the data: **L767847_polalign.png**
+<img width="3034" height="2093" alt="L767847_polalign" src="https://github.com/user-attachments/assets/f66b97cc-004a-4976-9b20-bb910519e31a" />
+
+Residuals of the phase differences in the data after correction: **L767847_polalign_ph-res_poldif.png**
+<img width="3034" height="2093" alt="L767847_polalign_ph-res_poldif" src="https://github.com/user-attachments/assets/c5c00f04-7c99-41e0-a9cf-3a671a6b54ab" />
+
+If all goes well, the first two plots should look like each other. The first plot can contain a bit of noise, depending on the data quality. The second plot shows a linear trend of phase as a function of frequency fitted through the data. After applying this correction, the third plot is obtained. The phases in this plot should be entirely uniform.
 
 ***
 
