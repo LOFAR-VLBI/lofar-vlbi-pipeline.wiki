@@ -61,7 +61,26 @@ The bandpasses should be relatively smooth as a function of frequency, although 
 
 ### Clock offsets
 
-Finally, there is the clock/TEC separation. LINC calibrator will first derive phase solutions 
+Finally, there is the clock/TEC separation. LINC calibrator will first derive phase solutions:
+
+**L767847_ion_ph.png**
+<img width="894" height="616" alt="L767847_ion_ph" src="https://github.com/user-attachments/assets/2c0cb5c6-d594-4002-9261-f857111e77f7" />
+
+This plot shows the phases varying as a function of time and frequency. It is okay if these vary strongly, but they should ideally be smooth. Next, LINC calibrator will derive two plots from this:
+
+The clock offsets (constant in time): **L767847_clock.png**
+<img width="894" height="637" alt="L767847_clock" src="https://github.com/user-attachments/assets/6999d17a-e4a1-4271-8709-363f10839585" />
+
+and the total electron content (TEC) of the ionosphere: **L767847_tec.png**
+
+These can vary as a function of time, but should do so smoothly. Note that only the clock offsets are stored and transfered to the science target. Finally, both of these terms are again converted to phases and removed from the total phases:
+
+Phase residuals: **L767847_ion_ph-res.png**
+<img width="894" height="616" alt="L767847_ion_ph-res" src="https://github.com/user-attachments/assets/95a03ca3-c8cd-4e46-b659-e87dd738a484" />
+
+This should show uniform phases as a function of time and frequency per station. Unlike with the polarization alignment, they are not expected to be flat at a phase of zero. As long as they are constant, everything is in order.
+
+In this tutorial, we are only running LINC calibrator on one data set, but in most real scenarios you would run both of the available calibrator. In that case, inspect both of your LINC calibrator outputs and decide which one is best.
 
 ***
 
