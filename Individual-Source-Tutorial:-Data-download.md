@@ -2,7 +2,7 @@
 
 The data used for this tutorial are public, available to download via the [LOFAR Long Term Archive (LTA)](https://lta.lofar.eu/). In order to get these data, you will need to have accounts for both the LOFAR LTA and the linked StageIT service. Please follow the instructions on the LTA webpage to set up your accounts. Note that you made need to wait for a while for your accounts to be approved, so it is advised to carry this out as soon as possible.
 
-The target data for the field have the obsid L767841, and the calibrator data (for 3C295) have obsid L767847. You can search for these data by clicking on the "SEARCH DATA" tab at the top of the LOFAR LTA webpage, then clicking on "Advanced search" > "All Observations and Pipelines" (as below). 
+The target data for the field have the obsid L767841, and the calibrator data (for 3C295) have obsid L767847. You can search for these data by clicking on the **"SEARCH DATA"** tab at the top of the LOFAR LTA webpage, then clicking on **"Advanced search"** > **"All Observations and Pipelines"** (as below). 
 
 
 <p align="center">
