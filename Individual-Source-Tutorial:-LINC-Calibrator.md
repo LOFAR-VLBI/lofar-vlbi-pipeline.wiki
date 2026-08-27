@@ -6,7 +6,13 @@ The first step of LOFAR data processing is to solve for any slowly-varying instr
 
 We can only apply one set of calibration solutions to the target data, so we typically aim to process the data from both primary calibrator sources and then select the set that is of the highest quality. Later this page, we will discuss what to look for in the calibration inspection plots, but if in doubt, the set with the lowest fraction of flagged solutions is typically best.
 
-To perform this first step, we 
+To perform this first step, we will be using the `flocs-run` command. We recommend running this within a `screen` session, because it can take a little while to finish. To run `flocs-run` for a LINC calibrator data set, we start with
+
+`flocs-run linc calibrator`
+
+Next, the main mandatory argument is the path to the folder in which you have your calibrator measurement sets stored. Note: ONLY the measurement sets for one particular calibrator should be contained within this folder:
+
+`flocs-run linc calibrator /path/to/folder/with/calibrator/data` (replace the path with the correct path on your system)
 
 `flocs-run linc calibrator $BASEDIR/$PROJECT/$EPOCH/$CAL/Data/ --runner cwltool --scheduler slurm --slurm-time 24:00:00 --slurm-queue dine2,cosma8-ska --slurm-account do011 --do-smooth  --rundir $SCRATCH_DIR/$PROJECT/$EPOCH/$CAL`
 
