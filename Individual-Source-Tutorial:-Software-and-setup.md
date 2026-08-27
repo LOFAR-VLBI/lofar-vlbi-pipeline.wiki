@@ -12,12 +12,17 @@ The container used to carry out the data processing in this tutorial was **v6.2.
 
 ## Python environment 
 
-We strongly recommend that you set up a Python environment to use for the processing, since this will ensure that all the relevant Python packages and versions will be installed for the processing will be kept in one place.
+We strongly recommend that you set up a Python environment to use for the processing, since this will ensure that all the relevant Python packages and versions will be installed for the processing will be kept in one place. We recommend using Python 3.12 to run the pipelines.
 
 To set up a Python environment, you can use the following command, where `lofar_vlbi_processing` is the name of the environment to be created and can be changed if desired:
 
 `python -m venv lofar-vlbi_processing`
 
+This should create a directory with the name of your environment (e.g. `lofar_vlbi_processing`). To launch it in your terminal, use the command:
+
+`source lofar-vlbi_processing/bin/activate`
+
+Once launched, you can begin to install the relevant packages.
 
 ***
 
