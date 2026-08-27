@@ -2,31 +2,45 @@ Before you begin LOFAR-VLBI processing, you will need to make sure that you have
 
 ***
 
-## Singularity
+## Singularity container
 
-As the LOFAR software installation and maintenance can be quite complex, we strongly recommend the use of [Singularity (now Apptainer)](https://apptainer.org/documentation) for your data processing. This uses _containers_ which have all of the relevant software installed for you. LOFAR containers are available at [FLoCs](https://tikk3r.github.io/flocs/) and you should in general use the latest version for your specific software architecture (use the `arch` command to find out). More information on Singularity images can be found at [Singularity](Singularity).
+As the LOFAR software installation and maintenance can be quite complex, we strongly recommend the use of [Singularity (now Apptainer)](https://apptainer.org/documentation) for your data processing. This uses _containers_ which have all of the relevant software installed for you. LOFAR containers are available at [FLoCs](https://tikk3r.github.io/flocs/) and you should in general use the latest version for your specific software architecture (use the `arch` command to find out). More information on Singularity images can be found on the [Singularity](Singularity) page.
 
-The container used to carry out the data processing in this tutorial was **v6.2.3 (Intel Sandy Bridge)**, but you should use the latest Singularity container from the [FLoCS webpage](https://tikk3r.github.io/flocs/), since these are continuously updated.
+(The container used to carry out the data processing in this tutorial was **v6.2.3 (Intel Sandy Bridge)**, but you should use the latest Singularity container from the [FLoCS webpage](https://tikk3r.github.io/flocs/), since these are continuously updated.)
 
 ***
 
 ## Python environment 
 
-We strongly recommend that you set up a Python environment to use for the processing, since this will ensure that all the relevant Python packages and versions will be installed for the processing will be kept in one place. We recommend using Python 3.12 to run the pipelines.
+We strongly recommend that you set up a Python environment to use for LOFAR-VLBI data processing, since this will ensure that all the required Python packages and versions will be kept in one place. We recommend using Python 3.12 to run the pipelines.
 
-To set up a Python environment, you can use the following command, where `lofar_vlbi_processing` is the name of the environment to be created and can be changed if desired:
+To set up a Python environment, you can use the following command (`lofar_vlbi_processing` is the name of the environment to be created and can be changed if desired):
 
 `python -m venv lofar-vlbi_processing`
 
-This should create a directory with the name of your environment (e.g. `lofar_vlbi_processing`). To launch it in your terminal, use the command in your install directory:
+This should create a directory with the name of your environment (here `lofar_vlbi_processing`). To launch it in your terminal, use the command in your install directory:
 
 `source lofar-vlbi_processing/bin/activate`
 
-Once launched, you can begin to install the relevant packages.
+Once launched, you can begin to install the relevant packages. The following command should `pip install` the latest version of the FLoCs runner scripts for the pipelines as well their Python package dependencies. The `--no-cache` option ensures that the latest versions of the scripts will be downloaded even when you have an existing installation.
+
+`pip install --no-cache git+https://github.com/FLOCSoft/flocs-runners.git`
 
 ***
 
 ## Other software
+
+The LOFAR processing pipelines are organised by the Common Workflow Language (CWL).
+
+- LINC
+- PILOT
+- NodeJS
+
+***
+
+## Environment variables
+
+
 
 ***
 
