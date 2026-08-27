@@ -9,3 +9,5 @@ Organized by: Jurjen de Jong, Cathy Horellou, Leah Morabito, Roland Timmerman
 ***
 
 [Polarization](2026-polarization)
+
+[Automated processing](2026-automated-processing)
