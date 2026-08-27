@@ -14,7 +14,13 @@ Next, the main mandatory argument is the path to the folder in which you have yo
 
 `flocs-run linc calibrator /path/to/folder/with/calibrator/data` (replace the path with the correct path on your system)
 
-`flocs-run linc calibrator $BASEDIR/$PROJECT/$EPOCH/$CAL/Data/ --runner cwltool --scheduler slurm --slurm-time 24:00:00 --slurm-queue dine2,cosma8-ska --slurm-account do011 --do-smooth  --rundir $SCRATCH_DIR/$PROJECT/$EPOCH/$CAL`
+If you are running this on a cluster managed with slurm, you can also pass the relevant parameters for this to the `flocs` runner. We typically use the `cwltool` runner for LINC calibrator:
+
+`flocs-run linc calibrator $BASEDIR/$PROJECT/$EPOCH/$CAL/Data/ --runner cwltool --scheduler slurm --slurm-time 24:00:00 --slurm-queue <your_queues> --slurm-account <your_account>`
+
+Finally, because LINC is very I/O intensive, it is beneficial to run LINC on high-speed storage like SSDs if you have such storage available. You can direct LINC to use such storage locations using the `rundir` argument:
+
+`flocs-run linc calibrator $BASEDIR/$PROJECT/$EPOCH/$CAL/Data/ --runner cwltool --scheduler slurm --slurm-time 24:00:00 --slurm-queue <your_queues> --slurm-account <your_account> --rundir /path/to/scratch/dir`
 
 ***
 
