@@ -16,11 +16,15 @@ Next, the main mandatory argument is the path to the folder in which you have yo
 
 If you are running this on a cluster managed with slurm, you can also pass the relevant parameters for this to the `flocs` runner. We typically use the `cwltool` runner for LINC calibrator:
 
-`flocs-run linc calibrator $BASEDIR/$PROJECT/$EPOCH/$CAL/Data/ --runner cwltool --scheduler slurm --slurm-time 24:00:00 --slurm-queue <your_queues> --slurm-account <your_account>`
+`flocs-run linc calibrator /path/to/folder/with/calibrator/data --runner cwltool --scheduler slurm --slurm-time 24:00:00 --slurm-queue <your_queues> --slurm-account <your_account>`
 
 Finally, because LINC is very I/O intensive, it is beneficial to run LINC on high-speed storage like SSDs if you have such storage available. You can direct LINC to use such storage locations using the `rundir` argument:
 
-`flocs-run linc calibrator $BASEDIR/$PROJECT/$EPOCH/$CAL/Data/ --runner cwltool --scheduler slurm --slurm-time 24:00:00 --slurm-queue <your_queues> --slurm-account <your_account> --rundir /path/to/scratch/dir`
+`flocs-run linc calibrator /path/to/folder/with/calibrator/data --runner cwltool --scheduler slurm --slurm-time 24:00:00 --slurm-queue <your_queues> --slurm-account <your_account> --rundir /path/to/scratch/dir`
+
+Run the above command in your `screen` session and wait for it to complete (it should take on the order of a few hours, depending on hardware). If everything goes well, you should see `Final process status is success` at the end of the output. Also, a folder should appear named `LINC_calibrator_L767847`. This folder contains all data products which we will need next. First, the folder contains another folder called `results_LINC_calibrator`. Within that folder, there is a `cal_solutions.h5` file. This contains all the calibration solutions derived by LINC target. There should also be a folder titled `inspection`. This folder contains all the inspection plots produced during the calibration, which we should assess.
+
+
 
 ***
 
