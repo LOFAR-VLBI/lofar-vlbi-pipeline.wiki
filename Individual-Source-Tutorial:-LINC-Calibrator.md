@@ -12,8 +12,8 @@ To perform this first step, we
 
 ***
 
-[Previous step](Individual-Source-Tutorial:-Data-download) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Next step](Individual-Source-Tutorial:-LINC-Target)
+[Previous step](Individual-Source-Tutorial%3A-Data-download) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Next step](Individual-Source-Tutorial%3A-LINC-Target)
 
 ***
 
-[Main tutorial menu](Individual-Source-Tutorial:-Complex-structure-in-an-FRII-source-revealed-by-LOFAR%E2%80%90VLBI)
+[Main tutorial menu](Individual-Source-Tutorial%3A-Complex-structure-in-an-FRII-source-revealed-by-LOFAR%E2%80%90VLBI)
