@@ -1,0 +1,11 @@
+**2026 Long Baseline Busy Week**
+
+Held at Chalmers University, Goteburg, Sweden
+
+_24-28 August, 2026_
+
+Organized by: Jurjen de Jong, Cathy Horellou, Leah Morabito, Roland Timmerman
+
+***
+
+[Polarization](2026-polarization)
