@@ -10,7 +10,9 @@ We can only apply one set of calibration solutions to the target data, so we typ
 
 ## Running the calibration software
 
-To perform this first step, we will be using the `flocs-run` command. We recommend running this within a `screen` session, because it can take a little while to finish. To run `flocs-run` for a LINC calibrator data set, our command starts with
+For this tutorial, we will need the data available under SAS ID `L767847`. You can download the required data sets from the LTA. The simplest way to find and stage the data is to go to "Search data" -> "Advanced search" -> "Averaging pipeline" and then search for `767847` (i.e. without the `L`).
+
+Once you have downloaded the data, we will be using the `flocs-run` command to run this first part of the processing. We recommend running this command within a `screen` session, because it can take a little while to finish. To run `flocs-run` for a LINC calibrator data set, our command starts with
 
 `flocs-run linc calibrator`
 
@@ -55,9 +57,11 @@ The joint bandpass calibration solutions for one polarization: **L767847_bandpas
 And the bandpass plotted separately for both polarizations: **L767847_bandpass_time5087249202.00278.png**
 <img width="894" height="616" alt="L767847_bandpass_time5087249202 00278" src="https://github.com/user-attachments/assets/534e767b-70fa-48c9-967a-b5c75f987d60" />
 
-The bandpasses should be relatively smooth as a function of frequency, although above 168 MHz there is a step-like pattern expected due to gaps between subbands. The Dutch stations should all show a relatively low sensitivity. Most of the international stations should be more sensitive as they are physically larger. Two of the Polish stations, however, are not full-size international stations.
+The bandpasses should be relatively smooth as a function of frequency, although above 168 MHz there is a step-like pattern expected due to gaps between subbands. The Dutch stations should all show a relatively low sensitivity. Most of the international stations should be more sensitive as they are physically larger. Two of the Polish stations, however, are not full-size international stations. Therefore, they are typically of intermediate sensitivity. The two polarizations should also not show large differences.
 
 ### Clock offsets
+
+Finally, there is the clock/TEC separation. LINC calibrator will first derive phase solutions 
 
 ***
 
