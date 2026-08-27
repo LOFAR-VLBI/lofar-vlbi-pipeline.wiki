@@ -9,4 +9,4 @@ Before you begin LOFAR-VLBI processing, you will need to make sure that you have
 
 ***
 
-[Main tutorial menu](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Complex-structure-in-an-FRII-source-revealed-by-LOFAR%E2%80%90VLBI)
+[Main tutorial menu](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Complex-structure-in-an-FRII-source-revealed-by-LOFAR-VLBI)
