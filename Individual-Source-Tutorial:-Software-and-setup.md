@@ -5,7 +5,7 @@ Before you begin LOFAR-VLBI processing, you will need to make sure that you have
 
 ***
 
-[Next step](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-LINC-Calibrator)
+[Next step](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Data-download)
 
 ***
 
