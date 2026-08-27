@@ -46,10 +46,10 @@ If all goes well, the first two plots should look like each other. The first plo
 Next, we get to the bandpass. There are a few different visualizations of the same solutions here, but the two most useful are probably:
 
 The joint bandpass calibration solutions for one polarization: **L767847_bandpass_time5087249202.00278_polXX.png**
-<img width="1124" height="861" alt="L767847_bandpass_time5087249202 00278_polXX" src="https://github.com/user-attachments/assets/8283d4f8-acbe-4ba6-9120-64153d665a4c" />
+<img width="894" height="684" alt="L767847_bandpass_time5087249202 00278_polXX" src="https://github.com/user-attachments/assets/8283d4f8-acbe-4ba6-9120-64153d665a4c" />
 
 And the bandpass plotted separately for both polarizations: **L767847_bandpass_time5087249202.00278.png**
-<img width="2983" height="2093" alt="L767847_bandpass_time5087249202 00278" src="https://github.com/user-attachments/assets/534e767b-70fa-48c9-967a-b5c75f987d60" />
+<img width="894" height="616" alt="L767847_bandpass_time5087249202 00278" src="https://github.com/user-attachments/assets/534e767b-70fa-48c9-967a-b5c75f987d60" />
 
 ***
 
