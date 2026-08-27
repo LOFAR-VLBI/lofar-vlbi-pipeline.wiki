@@ -5,8 +5,8 @@ Before you begin LOFAR-VLBI processing, you will need to make sure that you have
 
 ***
 
-[Next step](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Data-download)
+[Next step](Individual-Source-Tutorial%3A-Data-download)
 
 ***
 
-[Main tutorial menu](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Complex-structure-in-an-FRII-source-revealed-by-LOFAR%E2%80%90VLBI)
+[Main tutorial menu](Individual-Source-Tutorial%sA-Complex-structure-in-an-FRII-source-revealed-by-LOFAR%E2%80%90VLBI)
