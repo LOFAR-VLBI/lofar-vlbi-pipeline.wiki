@@ -37,7 +37,7 @@ Once your data have been staged successfully, you will be able to download them 
 <img width="850" height="400" alt="Screenshot 2026-08-25 at 17 09 34" src="https://github.com/user-attachments/assets/878a794c-5023-4140-ad95-d15bc1140836" />
 </p>
 
-Copy this text file to the directory on your cluster or personal computer in which you wish to download the data. You can download the data using the following command:
+Copy this text file to the directory on your cluster or personal computer in which you wish to download the data. You can download the data using a command like the following (note that the number preceding `_urllist_macaroons.txt` will differ here):
 
 `wget -i 969459_urllist_macaroons.txt --no-check-certificate`
 
@@ -54,7 +54,10 @@ Once the data are unpacked, you will be ready to move onto the next step: [LINC 
 
 ***
 
-[Main tutorial menu](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Complex-structure-in-an-FRII-source-revealed-by-LOFAR%E2%80%90VLBI)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Next step](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-LINC-Calibrator)
+[Previous step](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Software-and-setup) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Next step](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-LINC-Calibrator)
 
+***
+
+[Main tutorial menu](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Individual-Source-Tutorial:-Complex-structure-in-an-FRII-source-revealed-by-LOFAR%E2%80%90VLBI)
 
 <!--"For details on how to stage and download the relevant data, please refer to our page on [downloading data](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/download)."--->
