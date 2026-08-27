@@ -6,9 +6,9 @@ The target data for the field have the obsid L767841, and the calibrator data (f
 
 
 <p align="center">
-<img width="550" height="400" alt="Screenshot 2026-08-25 at 16 03 32" src="https://github.com/user-attachments/assets/b6ccf273-e49c-4f0d-a0bd-402bb9e0fdb5">
+<img width="550" height="400" alt="Screenshot 2026-08-25 at 16 03 32" 
+src="https://github.com/user-attachments/assets/e93d1237-4e1f-4c62-b852-fd4330c32a0d">
 </p>
-
 
 After searching for the data, you will see the below. Click on the link below "Number Of Correlated DataProducts", then sort the data by "Central Frequency [MHz]" to order the subbands in order of decreasing frequency. Select only the subbands from 168.1641 MHz and below, as shown, and then click on "stage selected" above the table.
 
