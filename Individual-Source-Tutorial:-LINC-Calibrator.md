@@ -78,7 +78,7 @@ These can vary as a function of time, but should do so smoothly. Note that only 
 Phase residuals: **L767847_ion_ph-res.png**
 <img width="894" height="616" alt="L767847_ion_ph-res" src="https://github.com/user-attachments/assets/95a03ca3-c8cd-4e46-b659-e87dd738a484" />
 
-This should show uniform phases as a function of time and frequency per station. Unlike with the polarization alignment, they are not expected to be flat at a phase of zero. As long as they are constant, everything is in order. In this example, the three Polish stations clearly show some problems, but this is not critical.
+This should show uniform phases as a function of time and frequency per station. Unlike with the polarization alignment, they are not expected to be flat at a phase of zero. As long as they are constant, everything is in order. In this example, the three Polish stations clearly show some problems, but this is not critical as it will not strongly affect the derived clock offsets. However, you can subtle see that it causes some "curvature" in the plot, where the phases at low and high frequencies are higher than those at intermediate frequencies. You will likely be able to recognize this later in the processing.
 
 In this tutorial, we are only running LINC calibrator on one data set, but in most real scenarios you would run both of the available calibrator. In that case, inspect both of your LINC calibrator outputs and decide which one is best.
 
