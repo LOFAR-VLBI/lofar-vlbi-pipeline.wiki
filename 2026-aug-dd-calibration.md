@@ -6,7 +6,7 @@ The facetselfcal configs are being rewritten to use DP3 antenna groups instead o
 # Calibration strategy
 See https://github.com/LOFAR-VLBI/pilot/issues/170
 
-A new direction-dependent calibration strategy was explored. Currently, the workflow operates as
+A refinement to the direction-dependent calibration strategy was explored. Currently, the workflow operates as
 - split out all candidate sources (something ~120 for S > 25 mJy)
 - cut at phasediff score < 2.3 for promising candidates
 - attempt selfcal
