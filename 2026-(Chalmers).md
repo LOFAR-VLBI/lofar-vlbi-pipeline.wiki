@@ -17,3 +17,5 @@ Organized by: Jurjen de Jong, Cathy Horellou, Leah Morabito, Roland Timmerman
 [Tutorial - Individual source imaging](2026-individual-source-tutorial)
 
 [Direction-dependent calibration](2026-aug-dd-calibration)
+
+[Widefield](2026-aug-widefield)
