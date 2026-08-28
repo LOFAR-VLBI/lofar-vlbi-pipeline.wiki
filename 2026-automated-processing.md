@@ -18,7 +18,7 @@ In preparation for LoTSS-HR DR2, there are several improvements and bug-fixes wh
 
 **Bug fixes:**
 
-* There was something...
+* For the astrometry, point sources that were significantly offset from the main population were excluded from the fit. However, they were not excluded from the flux scale fit...
 
 These above items required substantial re-writes of `autoPILOT`. These have in part already been implemented in the weeks leading up to the busy week, and have now been tested on real data. In summary, the code now uses threading to run the `flocs` runners. We have tested a field and updated all the required bookkeeping to ensure the monitor script can manage the work. The code has now been tested and verified up to the Delay Calibration step.
 
