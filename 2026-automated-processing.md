@@ -19,7 +19,7 @@ In preparation for LoTSS-HR DR2, there are several improvements and bug-fixes wh
 
 ## Setting up LoTSS-HR processing on Herts
 
-In order to add to the available compute for carrying out the automated processing, we have been getting the latest version of the monitor script up and running on the University of Hertfordshire cluster. I am currently testing things with the field P192+25.
+In order to add to the available compute for carrying out the automated processing, we have been getting the latest version of the monitor script up and running on the University of Hertfordshire cluster. This is currently being tested with the field P192+25.
 
 All the initial setup has gone fine, and the script seems to run as expected. However, the LINC Target processing currently crashes at the `plot_demix` step from `prep.cwl`, where we have identified an error with the CWL logic for concatenating the log files (it expects only one log file) -- the pipeline decides that demixing is required due to proximity to Virgo A. We have set a run going with `--no-demix` option added to the `flocs-run` command for now, but a broader question is whether we want to add this to the autoPILOT scripts since demixing has been problematic in other ways before. 
 
