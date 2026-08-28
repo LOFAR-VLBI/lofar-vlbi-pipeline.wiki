@@ -12,9 +12,9 @@ A new direction-dependent calibration strategy was explored. Currently, the work
 - attempt selfcal
 - validate images and solutions
 
-This in principle wastes some time and compute on
+This in principle wastes time and compute on
 - phaseshifting to sources that ultimately are phasediff score > 2.3 (which can't be known beforehand)
-- trying to calibrate sources that may not be strong enough on their own
+- trying to calibrate sources that may not be strong enough on their own and thus will be rejected
 
 Here we revised the strategy with three layers of calibrators:
 - strong calibrators with score < 1.5
