@@ -45,6 +45,7 @@ This overrides DR2 catalog download
 `--pulsar_catalogue PULSAR_CATALOGUE`
 Pulsars ignored if catalog not provided
 - Util added to handle different column names in different catalogs
+
 More information/examples on ticket:https://github.com/LOFAR-VLBI/pilot/issues/166
 
 Example:
