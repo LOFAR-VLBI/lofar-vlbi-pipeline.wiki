@@ -1,6 +1,6 @@
 # Polarisation calibration and imaging
 
-Team: Vijay, Rishi, Jurjen
+Team: Vijay, Hrishi, Jurjen
 
 ### Polarisation imaging
 During this busy week, we have completed the polarisation imaging workflow and merged it to `master` in `pilot`. This was left from the [last busy week in February 2026](https://github.com/LOFAR-VLBI/lofar-vlbi-pipeline/wiki/Feb2026--Polarization). This required reviewing, testing, and optimising the workflow, steps, and Python scripts.
@@ -22,17 +22,33 @@ These settings are based on experience with brighter (higher S/N) calibrators.
 
 ### Delay-calibrator selection with polarisation information
 To select a delay-calibrator for leakage calibration, we need to find a calibrator that is unpolarised. To do this, we have updated the plot_field script by adding information from the LoTSS RM Grid. The updated version now also:
-1. Searches for polarized sources from the `DR3_RMGrid_v2.fits` catalog in the FoV and plots it.
+1. Searches for polarized sources from the DR3 RMGrid catalog and pulsar catalog in the FoV and plots it.
 2. Of these, looks for the polarized sources near delay cals in the field and adds basic information for these in the lbcs_catalogue.csv (default search radius around the delay cal: 0.3deg)
+
 New arguments in the script are
 ```
   --rmgrid_catalogue RMGRID_CATALOGUE
-                        input file for rmgrid_catalog [ToDO: URL for downloade]
+                        input file for rmgrid_catalog [will be downloaded if does not exist]
+  --pulsar_catalogue PULSAR_CATALOGUE
+                        input file for pulsar_catalogue [will be downloaded if does not exist]
   --pol2delay_radius POL2DELAY_RADIUS
-                        Radius around delay calibrators to select polarized sources. Examples: 0.3deg, 30arcmin [default: 0.3deg]
+                        Radius around delay calibrators to select polarized sources. Examples: 0.3deg, 30arcmin
+                        [default: 0.3deg]
 ```
+
+Notes:
+- Since DR3 RM grid not hosted online yet, by default retrieves the DR2 RM grid catalog from https://lofar-mksp.org/wp-content/uploads/2022/08/LoTSS_DR2_RMGrid_v1_RMTable.fits_.gz
+- DR3 RM grid can be provided by:
+`--rmgrid_catalogue RMGRID_CATALOGUE`
+This overrides DR2 catalog download
+- pulsar catalog not online, can be provided by:
+`--pol2delay_radius POL2DELAY_RADIUS`
+Pulsars ignored if catalog not provided
+- Util added to handle different column names in different catalogs
+More information/examples on ticket:https://github.com/LOFAR-VLBI/pilot/issues/166
+
 Example:
-`python3 plot_field.py --RA 0.37 --DEC 24.25`
+`python3 plot_field.py  --RA 0.37 --DEC 24.25 ../DR3_RMGrid_v2.fits --pulsar_catalogue ../DR3_pulsars_known_v2.fits`
 With printed output:
 ```
 Attempting to find or download LBCS catalogue.
@@ -53,11 +69,16 @@ Querying GAIA quasars for ./image_catalogue.csv
 Found 7 quasar cross-matches
 Querying GAIA quasars for ./delay_calibrators.csv
 Found 1 quasar cross-matches
-Found 2 polarized sources within 1.24 deg (74.4 arcmin) of RA=0.370000, DEC=24.250000
+Using user-supplied RM-grid catalogue: ../DR3_RMGrid_v2.fits
+Found 2 LoTSS polarized 1.24 deg (74.4 arcmin) of RA=0.370000, DEC=24.250000
+Found 0 pulsars 1.24 deg (74.4 arcmin) of RA=0.370000, DEC=24.250000
 Assumed averaging - nchannels: 16; time averaging: 1.0
 ```
-<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/efce15ce-2792-41c6-b705-ef416955e642" />
-<img width="707" height="130" alt="image" src="https://github.com/user-attachments/assets/973fefca-e7c5-4d6f-9737-1dc2880c543d" />
+<img width="1000" height="1000" alt="Image" src="https://github.com/user-attachments/assets/562542ad-689b-4e08-840b-e3c39c102eb8" />
+<img width="1000" height="200" alt="Image" src="https://github.com/user-attachments/assets/a27467b6-8d97-4155-83dd-70ac9ecc7545" />
+
+Example with pulsar present in the field:
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/68b2b137-6dbd-437e-bc27-4103c3abc863" />
 
 
 ### Next steps
