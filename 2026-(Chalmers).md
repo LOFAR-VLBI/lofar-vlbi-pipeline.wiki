@@ -15,3 +15,5 @@ Organized by: Jurjen de Jong, Cathy Horellou, Leah Morabito, Roland Timmerman
 [Facet-imaging](2026-facet-imaging)
 
 [Tutorial - Individual source imaging](2026-individual-source-tutorial)
+
+[Direction-dependent calibration](2026-aug-dd-calibration)
