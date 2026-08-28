@@ -34,6 +34,9 @@ The workflow has been tested on LockmanB, giving the following candidate layout 
 
 <img width="1175" height="998" alt="phasediff_spatial" src="https://github.com/user-attachments/assets/1bf9d3b2-c3d6-43cb-9e60-659c5cee4946" />
 
+<img width="946" height="932" alt="phasediff_scores" src="https://github.com/user-attachments/assets/f5b7f1c6-8947-48da-9ea9-67a4872d2ec1" />
+
+
 Todo
 - tweak the score thresholds to minimise rejection at each stage
 - propagate rejected sources from strong -> weak and weak -> unreliable
