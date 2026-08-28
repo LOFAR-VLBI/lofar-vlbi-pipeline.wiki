@@ -34,7 +34,7 @@ The LOFAR processing pipelines are organised by the Common Workflow Language (CW
 
 All initial processing of the Dutch station data is carried out by the **LOFAR INitial Calibration (LINC)** pipeline. This is split into two parts: (i) LINC Calibrator, which uses a bright, well-characterised calibrator source to derive direction-independent instrumental and ionospheric corrections for all Dutch and international LOFAR stations and (ii) LINC Target, which applies the calibration solutions derived by LINC Calibrator to the target data.
 
-The calibration specific to LOFAR international station data is handled by the PILOT pipeline.
+The calibration and processing specific to LOFAR international station data is handled by the PILOT pipeline.
 
 - LINC
 - PILOT
