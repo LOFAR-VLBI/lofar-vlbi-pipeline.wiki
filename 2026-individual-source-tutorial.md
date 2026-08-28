@@ -8,7 +8,7 @@ The tutorial will be guide the users through the processing using a standard obs
 
 We have been working on running the pipelines on a LOFAR observation and uploading the reference material to this wiki along with detailed steps to follow and explanations about what each step is doing, with sufficient detail that the user should in principle be able to write up a data reduction section in a paper after having read it.
 
-The tutorial consists of several pages, accessible via a main menu: [Individual Source Tutorial](Individual-Source-Tutorial%3A-Complex-structure-in-an-FRII-source-revealed-by-LOFAR%E2%80%90VLBI). We have mainly worked on the first four chapters: software, data downloads, LINC calibrator and LINC target.
+The tutorial consists of several pages, accessible via a main menu: [Individual Source Tutorial](Individual-Source-Tutorial%3A-Complex-structure-in-an-FRII-source-revealed-by-LOFAR%E2%80%90VLBI). We have mainly worked on the first four chapters: software (in progress), data downloads (first draft completed), LINC calibrator (first draft completed) and LINC target (in progress).
 
 ## Next steps
 
