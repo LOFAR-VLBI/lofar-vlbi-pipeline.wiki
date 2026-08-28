@@ -6,7 +6,7 @@ To help novice LOFAR-VLBI users, we are aiming to set up a tutorial similar to t
 
 The tutorial will be guide the users through the processing using a standard observation such that the users can directly compare their outputs to the tutorial reference outputs.
 
-We have been working on running the pipelines on a LOFAR observation and uploading the reference material to this wiki along with detailed steps to follow and explanations about what each step is doing, with sufficient detail that the user should in principle be able to write up a data reduction section in a paper after having read it.
+We have been working on running the pipelines on a LOFAR observation (P147+52) and uploading the reference material to this wiki along with detailed steps to follow and explanations about what each step is doing, with sufficient detail that the user should in principle be able to write up a data reduction section in a paper after having read it. The object is a bright FRII source for which complex structure not visible in LoTSS is revealed by the LOFAR-VLBI imaging.
 
 The tutorial consists of several pages, accessible via a main menu: [Individual Source Tutorial](Individual-Source-Tutorial%3A-Complex-structure-in-an-FRII-source-revealed-by-LOFAR%E2%80%90VLBI). We have mainly worked on the first four chapters: software (in progress), data downloads (first draft completed), LINC calibrator (first draft completed) and LINC target (in progress).
 
