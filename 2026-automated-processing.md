@@ -1,5 +1,7 @@
 ## LoTSS-HR DR2 updates
 
+Group members: **Roland Timmerman, Jonny Pierce**
+
 In preparation for LoTSS-HR DR2, there are several improvements and bug-fixes which we aim to implement before running DR2 processing at scale:
 
 **Improvements:**
@@ -17,7 +19,14 @@ In preparation for LoTSS-HR DR2, there are several improvements and bug-fixes wh
 
 ## Setting up LoTSS-HR processing on Herts
 
+In order to add to the available compute for carrying out the automated processing, we have been getting the latest version of the monitor script up and running on the University of Hertfordshire cluster. I am currently testing things with the field P192+25.
+
+All the initial setup has gone fine, and the script seems to run as expected. However, the LINC Target processing currently crashes at the `plot_demix` step from `prep.cwl`, where we have identified an error with the CWL logic for concatenating the log files (it expects only one log file) -- the pipeline decides that demixing is required due to proximity to Virgo A. We have set a run going with `--no-demix` option added to the `flocs-run` command for now, but a broader question is whether we want to add this to the autoPILOT scripts since demixing has been problematic in other ways before. 
+
+The good news is that the monitor script structure seems to be working fine, and we should be able to continue processing LoTSS-HR on the Herts cluster if we iron out pipeline-specific bugs.
+
 ## Next steps
 
 * We are looking forward to testing if the new `dd-calibration` workflow can be used for LoTSS-HR, which would be a more efficient way to run the final imaging and self-calibration
 * There is apparently an outstanding bug report on the use of SkyNet for generating sky models from VLASS. On the test field, we noticed that SkyNet produced a low-quality sky model based on the VLASS cutout, which severely affected the calibration quality. We would like to bring attention to this issue again and recommend using PyBDSF for the sky model generation instead.
+* Continue testing LoTSS-HR processing on the Herts cluster and debugging any cluster-specific issues.
