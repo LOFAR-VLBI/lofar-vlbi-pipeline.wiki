@@ -75,11 +75,15 @@ Found 2 LoTSS polarized 1.24 deg (74.4 arcmin) of RA=0.370000, DEC=24.250000
 Found 0 pulsars 1.24 deg (74.4 arcmin) of RA=0.370000, DEC=24.250000
 Assumed averaging - nchannels: 16; time averaging: 1.0
 ```
-<img width="1000" height="1000" alt="Image" src="https://github.com/user-attachments/assets/562542ad-689b-4e08-840b-e3c39c102eb8" />
-<img width="1000" height="200" alt="Image" src="https://github.com/user-attachments/assets/a27467b6-8d97-4155-83dd-70ac9ecc7545" />
+
+<img width="600" height="600" alt="Image" src="https://github.com/user-attachments/assets/562542ad-689b-4e08-840b-e3c39c102eb8" />
+
+
+<img width="600" height="120" alt="Image" src="https://github.com/user-attachments/assets/a27467b6-8d97-4155-83dd-70ac9ecc7545" />
 
 Example with pulsar present in the field:
-<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/68b2b137-6dbd-437e-bc27-4103c3abc863" />
+
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/68b2b137-6dbd-437e-bc27-4103c3abc863" />
 
 
 ### Next steps
