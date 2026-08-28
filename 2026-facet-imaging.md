@@ -9,3 +9,6 @@ We updated and tested the facet-imaging workflow. This includes:
 * A fix for warnings when returning PSF images.
 * A bug fix for running `swarp` for mosaicing, where the image-pb FITS files were not provided to `swarp`.
 * In an additional merge request, we have also made from `steps/dp3_prep_phasediff.cwl` a more general DP3 averaging step, which is now also being used in this facet-imaging workflow.
+
+### Future
+* Testing this on a full dataset to confirm everything works as it should
