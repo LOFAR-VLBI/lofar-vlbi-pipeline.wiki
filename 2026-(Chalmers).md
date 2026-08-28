@@ -13,3 +13,5 @@ Organized by: Jurjen de Jong, Cathy Horellou, Leah Morabito, Roland Timmerman
 [Automated processing](2026-automated-processing)
 
 [Facet-imaging](2026-facet-imaging)
+
+[Tutorial - Individual source imaging](2026-individual-source-tutorial)
