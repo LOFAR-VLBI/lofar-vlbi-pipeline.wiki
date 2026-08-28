@@ -7,3 +7,7 @@ The LoTSS subtraction had issues matching files with each other due to the ddf-p
 
 Todo
 - Not process frequency chunks that are not in the ddf-pipeline SOLSDIR (TBD depending on whether we really do want a LoTSS subtract, or just a 6" subtract at the end of dd-calibration)
+
+
+# Test data set
+We now have a 6 MHz test set for end-to-end testing.
