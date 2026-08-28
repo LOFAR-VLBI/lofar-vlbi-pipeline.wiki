@@ -2,6 +2,8 @@
 
 Group members: **Roland Timmerman, Jonny Pierce**
 
+***
+
 In preparation for LoTSS-HR DR2, there are several improvements and bug-fixes which we aim to implement before running DR2 processing at scale:
 
 **Improvements:**
