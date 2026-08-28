@@ -19,3 +19,5 @@ Organized by: Jurjen de Jong, Cathy Horellou, Leah Morabito, Roland Timmerman
 [Direction-dependent calibration](2026-aug-dd-calibration)
 
 [Widefield](2026-aug-widefield)
+
+[General maintenance](2026-aug-maintenance)
