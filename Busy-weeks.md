@@ -2,6 +2,7 @@
 
 |year|busy week|
 |----|---------|
+|2026|[August](2026-(Chalmers)) (Chalmers)|
 |2026|[February](2026-2) (virtual)|
 |2025|[August](2025-(ASTRON)) (ASTRON)|
 |2025|[February](2025-2) (virtual)|
