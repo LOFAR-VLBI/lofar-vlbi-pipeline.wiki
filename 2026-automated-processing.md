@@ -9,15 +9,18 @@ In preparation for LoTSS-HR DR2, there are several improvements and bug-fixes wh
 **Improvements:**
 
 * We want to switch to using FLoCs runners to reduce the amount of custom logic in `autoPILOT` and automatically benefit from updates.
-* We re-organized the repository to ease future maintenance
+* We re-structured the code to ease future maintenance
 * We updated to the latest version of `PILOT` to improve the quality of the automatic DI calibration
 * We need to revise the self-calibration of the targeted sources to be more efficient with core hours
 * We incorporated the cataloguing in the fully automated processing
 * We are looking at improving the strategy used for the DD-calibration, to also include peeling of bright nearby sources, which are particularly problematic for postage-stamp imaging like in LoTSS-HR
+* We needed to update the priority of fields in the database to align with our DR2 goals
 
 **Bug fixes:**
 
 * There was something...
+
+These above items required substantial re-writes of `autoPILOT`. These have in part already been implemented in the weeks leading up to the busy week, and have now been tested on real data. In summary, the code now uses threading to run the `flocs` runners. We have tested a field and updated all the required bookkeeping to ensure the monitor script can manage the work. The code has now been tested and verified up to the Delay Calibration step.
 
 ## Setting up LoTSS-HR processing on Herts
 
