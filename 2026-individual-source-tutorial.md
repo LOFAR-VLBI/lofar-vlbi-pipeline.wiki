@@ -12,6 +12,5 @@ The tutorial consists of several pages, accessible via a main menu: [Individual 
 
 ## Next steps
 
-* We will finish the remaining chapters. This will involve further running of the pipelines to obtain reference outputs.
-* We need to not forget to add in a plot_field.py run somewhere in the tutorial as well.
+* We will finish the remaining chapters. This will involve further running of the pipelines to obtain reference outputs -- we need to not forget to add in a plot_field.py run somewhere in the tutorial as well.
 * Novice users should test this tutorial to help find any shortcomings
