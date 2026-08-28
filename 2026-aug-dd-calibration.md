@@ -1,3 +1,9 @@
+# General pipeline
+See https://github.com/LOFAR-VLBI/pilot/issues/173
+
+The facetselfcal configs are being rewritten to use DP3 antenna groups instead of resets where possible. This should be a small optimisation, reducing the need for multiple solves when different solution intervals etc. are used for different groups of stations.
+
+# Calibration strategy
 See https://github.com/LOFAR-VLBI/pilot/issues/170
 
 A new direction-dependent calibration strategy was explored. Currently, the workflow operates as
