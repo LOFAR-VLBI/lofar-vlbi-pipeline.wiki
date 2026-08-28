@@ -1,5 +1,7 @@
 # Facet-imaging
 
+By: Jurjen
+
 We updated and tested the facet-imaging workflow. This includes:
 * The addition of an option to provide extra averaging of the input MS, which is useful for lower resolution imaging. This needed a ValueFrom fix in the `sort_mses` step, because if the averaging is not used it returns an array with `[null, null, ...]`, which `first_non_null` does not pick up as null.
 * The addition of an option to provide the Briggs weighting to the facet-imaging workflow, so a user can play around with different imaging weights.
