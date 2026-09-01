@@ -13,6 +13,16 @@ Here we report:
 
 Toil separately tracks used core hours and the time that jobs spend waiting, but not doing anything. The actually billed hours should be the sum of these two. A high wait-to-total ratio can be an indication of an inefficient job/workflow or that jobs are waiting on big I/O tasks, for example.
 
+# Data footprint
+| Pipeline | raw output volume | products | notes |
+|-|-|-|-|
+| LINC calibrator | 600 MB | calibration solutions | 5 GB if raw solutions stored |
+| LINC target | 5 TB | visibilities + calibration solutions |
+| DDF pipeline | 600 GB | |
+| PILOT delay-calibration | 8 GB | calibration solutions | 5 TB if delay solutions applied |
+| PILOT dd-calibration | 300 GB | images + calibration solutions | | PILOT intermediate resolution imaging | 200 GB | image | not all producs necessarily need keeping |
+
+# Compute cost
 ## LINC-Calibrator
 
 | Pipeline version/commit | Cluster | Container | CPU hours used | CPU hours waited | CPU hours billed | Maximum memory | Largest number of CPUs reserved | Wall time | Observation | Notes |
