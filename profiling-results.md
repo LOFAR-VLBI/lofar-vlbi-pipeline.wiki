@@ -21,6 +21,7 @@ Toil separately tracks used core hours and the time that jobs spend waiting, but
 | DDF pipeline | 600 GB | |
 | PILOT delay-calibration | 8 GB | calibration solutions | 5 TB if delay solutions applied |
 | PILOT dd-calibration | 300 GB | images + calibration solutions | | PILOT intermediate resolution imaging | 200 GB | image | not all producs necessarily need keeping |
+| Approximate total | 6 TB | |
 
 # Compute cost
 ## LINC-Calibrator
