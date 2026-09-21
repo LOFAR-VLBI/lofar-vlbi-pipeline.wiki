@@ -58,7 +58,11 @@ As the XX and YY solutions should in principle be very similar, the poldif plot 
 
 <img width="894" height="633" alt="L767841_ph_freq143894958 49609375" src="https://github.com/user-attachments/assets/64491102-f407-4483-b41b-e5b88726b84e" />
 
+This plot shows the phase solution as a function of time for both the polarizations (blue and orange). In general, as long as you can follow the solutions by eye, you can assume that the solutions are valid. Again, it can be useful to inspect the corresponding polarization difference plot, in this case **L767841_ph_poldif_freq143894958.49609375.png**:
 
+<img width="894" height="633" alt="L767841_ph_poldif_freq143894958 49609375" src="https://github.com/user-attachments/assets/48eca33e-2e9f-48d1-be4e-7f80b09a6f47" />
+
+Here, we see that the same stations as before are slightly noisier: RS210, RS310, RS409, RS508 and RS509. The same excess noise at around 1-2 hours into the observation can also be recognized. Once you are happy with the solutions, you can consider LINC Target to be successful and proceed to the next part of the processing, where we will start with VLBI.
 
 ***
 
