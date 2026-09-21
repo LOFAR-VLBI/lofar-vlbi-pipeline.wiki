@@ -32,7 +32,19 @@ Finally, because LINC is very I/O intensive, it is beneficial to run LINC on hig
 
 `flocs-run linc target /path/to/folder/with/data/ --cal-solutions=/path/to/LINC_calibrator_L*/results_LINC_calibrator/cal_solutions.h5 --output-fullres-data --scheduler slurm --slurm-time 24:00:00 --slurm-queue <your_queues> --slurm-account <your_account> --runner toil --rundir /path/to/scratch/dir`
 
+Once you have prepared the command, run it inside of a `screen` session and wait for it to complete. Like with LINC calibrator, you should see `Success: True` at the end of the output. Also, a folder should be made titled `LINC_target_L767841...` followed by the current date. Note that if you run LINC target on separate storage, the final copy of the output data back to the output directory can take a substantial amount of time, so be sure to wait for it to fully complete before closing the `screen` session or accessing the outputs.
+
 ## Inspection of results
+
+LINC Target will start off by running A-team clipping. This step essentially predicts, based on the position of the bright ``A-team'' sources on the sky, which target data visibilities are strongly affected by these bright sources. Next, any visibilities that are predicted to contain a substantial amount of signal are flagged. The first plot LINC Target produces, which can be useful to inspect, is the **L767841_Ateam_separation.png**:
+
+<img width="640" height="480" alt="L767841_Ateam_separation" src="https://github.com/user-attachments/assets/97620eb5-74ad-4c4f-965d-d519a127e719" />
+
+This plot shows the elevation of both your target as well as a selection of A-team sources and Solar system objects. Most important information can be obtained from the legend of this plot, which lists the angular separation between your target and these sources. As a rule of thumb, A-team sources within 30 degrees are considered to be nearby and can be expected to affect your data. For these particular data, there are no nearby sources, so we can also expect the A-team clipping to be relatively minor. We can confirm this by inspecting the **L767841_Ateamclipper.png** plot:
+
+<img width="640" height="480" alt="L767841_Ateamclipper" src="https://github.com/user-attachments/assets/bc429a69-a833-487a-a6dd-a0191d7b9157" />
+
+From this plot, we can see that less than 1% of the data are flagged, meaning that the data are indeed largely unaffected. Next, LINC Target will obtain a direction-independent set of phase solutions for the Dutch part of the array.
 
 ***
 
