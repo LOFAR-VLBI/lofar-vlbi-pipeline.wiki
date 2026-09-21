@@ -44,7 +44,21 @@ This plot shows the elevation of both your target as well as a selection of A-te
 
 <img width="640" height="480" alt="L767841_Ateamclipper" src="https://github.com/user-attachments/assets/bc429a69-a833-487a-a6dd-a0191d7b9157" />
 
-From this plot, we can see that less than 1% of the data are flagged, meaning that the data are indeed largely unaffected. Next, LINC Target will obtain a direction-independent set of phase solutions for the Dutch part of the array.
+From this plot, we can see that less than 1% of the data are flagged, meaning that the data are indeed largely unaffected. Next, LINC Target will obtain a direction-independent set of phase solutions for the Dutch part of the array. There are only two sets of solutions here: one set of phase solutions per polarization. However, multiple plots are generated from these solutions. The most complete plots, which you probably prefer to inspect, are the **L767841_ph_polXX.png** and **L767841_ph_polYY.png** plots:
+
+<img width="894" height="618" alt="L767841_ph_polXX" src="https://github.com/user-attachments/assets/d2b5a22c-65b2-4561-a9de-2d82927e9f5f" />
+
+<img width="894" height="618" alt="L767841_ph_polYY" src="https://github.com/user-attachments/assets/40642806-1e46-4b37-a082-f9842d62d951" />
+
+Typically, you expect these to show relatively flat solutions for the core stations and to show some ``rainbow''-like structures for the remote stations. For our data, we see that most of the core stations are uniformly "blue", meaning that our phase solutions are close to 0 radians. The stations have different averages, which is normal. The remote stations can be difficult to evaluate as they show substantial variations and there is not a lot of space to plot these solutions. This is why it can be helpful to inspect the **L767841_ph_poldif.png** plot, which shows the difference between the XX and YY plots:
+
+<img width="894" height="618" alt="L767841_ph_poldif" src="https://github.com/user-attachments/assets/9b432965-fa44-4629-9737-b88d2d42184f" />
+
+As the XX and YY solutions should in principle be very similar, the poldif plot should show phase differences close to zero. Any problematic solutions will quickly become visible as deviations from zero. In this plot, we see that the core stations indeed show very flat solutions close to zero. There are a few sections for the remote stations where we see temporay deviations from zero. The clearest deviations are visible for RS210, RS310, RS409, RS508 and RS509. For now, these deviations do not appear very substantial, so we can simply proceed. If you prefer, LINC Target also produces plots of the solutions at a particular frequency. For example: **L767841_ph_freq143894958.49609375.png**:
+
+<img width="894" height="633" alt="L767841_ph_freq143894958 49609375" src="https://github.com/user-attachments/assets/64491102-f407-4483-b41b-e5b88726b84e" />
+
+
 
 ***
 
